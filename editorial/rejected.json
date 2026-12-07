@@ -1,0 +1,130 @@
+[
+ {
+  "id": "L10-electric-train-smoke",
+  "batch": "A",
+  "why": [
+   "Duplicate trick of L09: an impossible element hidden in the setup, then a which-direction question. Two in one pack is repetition.",
+   "The word 'elétrico' sits right next to the decoy and gives it away fast.",
+   "he why: 'לחשוב על חישובים' is odd; should be 'לחשוב על כיוונים'."
+  ],
+  "note": "Duplicate of L09's trick and weaker."
+ },
+ {
+  "id": "L11-feathers-iron",
+  "batch": "A",
+  "why": [
+   "Probably the best-known trick question there is; a clever 9 year old almost surely knows it, so no surprise.",
+   "Science quibble: on a real scale in air, the kilo of feathers reads slightly less because of buoyancy, so 'pesa mais' is not strictly equal; a pedantic adult can argue iron."
+  ],
+  "note": "Too familiar and has a real buoyancy quibble."
+ },
+ {
+  "id": "L12-dog-into-forest",
+  "batch": "A",
+  "why": [
+   "Answer hinges on a convention about 'para dentro' / 'לתוך': running on inside the forest after the middle is still running in the forest, so 'to the other side' is defensible.",
+   "Only exactly 'halfway' if he passes through the centre; along a chord it is the middle of his path, not the middle of the forest.",
+   "Kids tend to feel cheated by this one; cannot be fixed without changing the trick."
+  ],
+  "note": "Semantic trick with a defensible alternative answer."
+ },
+ {
+  "id": "L28-jump-higher-than-house",
+  "batch": "A",
+  "why": [
+   "Pun with a groan answer: the natural reading is 'higher than the height of a house', so 'no' is the honest answer and 'yes' feels arbitrary (WRITING.md: no jokes with arbitrary answers).",
+   "'Sem trampolim e sem superpoderes' pushes even harder toward the height reading."
+  ],
+  "note": "Joke riddle; the expected answer 'no' is equally valid."
+ },
+ {
+  "id": "L30-haystacks",
+  "batch": "A",
+  "why": [
+   "'mistura tudo' in the question gives the answer away; without it 'seven piles in one place' would be valid, so it cannot be fixed.",
+   "Hint 2 (seven sand piles in one place) is essentially the same puzzle with the answer.",
+   "Answer is a semantic quibble rather than a real aha."
+  ],
+  "note": "Too obvious as worded, ambiguous if softened."
+ },
+ {
+  "id": "L42-butcher-weighs",
+  "batch": "B",
+  "why": [
+   "The misdirection does not survive translation: in European Portuguese body weight is asked with 'Quanto pesa?', so 'O que é que ele pesa?' reads directly as 'what does he put on the scale' and the trick is visible at once. Same in Hebrew: weight is 'כמה הוא שוקל', so 'מה הוא שוקל' telegraphs the answer.",
+   "he: 'מה הוא שוקל' also means 'what is he considering', a second unintended reading.",
+   "Hint 1 states the trick outright. Low surprise; feels like a joke more than a riddle."
+  ],
+  "note": "English-only misdirection ('What does he weigh?'); in pt and he the question gives the trick away."
+ },
+ {
+  "id": "L66-melted-snowman",
+  "batch": "B",
+  "why": [
+   "Far too obvious: carrot, scarf, hat and two black stones after snow is the snowman kit, recognised in seconds with no misdirection.",
+   "Hint 1 adds a fact not in the question ('postas ali juntas de propósito')."
+  ],
+  "note": "No trick to discover; the clue list spells out the answer."
+ },
+ {
+  "id": "D07-train-stops",
+  "batch": "E",
+  "why": [
+   "Duplicate trick: it uses the same 'people get on and off a vehicle, then the question is about something else' setup as D02 (both come from the same traditional bus riddle). Once D02 has been played, D07 has no surprise left.",
+   "Small ambiguity: a child may count arriving in Porto as a stop (4). 'Pelo caminho' mostly rules it out, but alts don't cover it."
+  ],
+  "note": "Same bus/train counting distraction as D02; keep D02 only."
+ },
+ {
+  "id": "D08-cat-names",
+  "batch": "E",
+  "why": [
+   "Far too obvious: the question says outright that Tigre is 'todo preto, do nariz à ponta da cauda', then asks for the black cat. The names barely pull the wrong way (unlike the real priming in D01), so there is no moment of surprise and no 'aha'."
+  ],
+  "note": "Correct but no real trap; a clever 9 year old answers in one second with no 'aha'."
+ },
+ {
+  "id": "V01-squares-3x3",
+  "batch": "E",
+  "why": [
+   "Duplicate trick with V02: both are 'count shapes of every size in a subdivided figure, don't forget the middle size'. V02 is the richer one (upside-down triangles too), so only one should survive."
+  ],
+  "note": "Same trick as V02 (count all sizes); keep V02."
+ },
+ {
+  "id": "V03-gears-row",
+  "batch": "E",
+  "why": [
+   "Low surprise: once you know gears alternate, it's just odd/even counting. No trap.",
+   "It uses the same principle as V04, which is the far stronger riddle (and whose hint 1 already teaches the rule)."
+  ],
+  "note": "Correct but a parity drill; V04 covers the same gear rule with a real surprise."
+ },
+ {
+  "id": "V07-ebbinghaus",
+  "batch": "E",
+  "why": [
+   "Duplicate trick with V06 (and V13): context makes two equal things look different, the question asks 'which is bigger', and the answer is 'neither'. After one of these the child just answers 'iguais' and the surprise is gone.",
+   "Art: in art.js the leftmost big blue circle of group A (centre x 26, radius 38) is cut off by the left edge of the picture, and group A's big circles almost touch group B's small ones."
+  ],
+  "note": "Same 'looks different, actually equal' size illusion as V06."
+ },
+ {
+  "id": "V11-die-bottom",
+  "batch": "E",
+  "why": [
+   "Far too obvious: the question gives the rule (opposite faces add to 7), so the answer is just 7 minus 2. That's an arithmetic drill with no trap and no 'aha'.",
+   "The side faces in the picture (1 and 3) play no part."
+  ],
+  "note": "Drill, not a riddle: 7 - 2 with the rule given in the question."
+ },
+ {
+  "id": "V13-same-grey",
+  "batch": "E",
+  "why": [
+   "Duplicate meta-answer with V06/V07: 'which one is more X? neither, they are the same'. After V06 the child answers 'iguais' without looking.",
+   "pt 'cada um com coisas diferentes à sua volta' is vague; the picture just has a dark-to-light background."
+  ],
+  "note": "Same 'looks different, actually equal' trick as V06; if a brightness illusion is wanted instead of V06, this one could replace it."
+ }
+]

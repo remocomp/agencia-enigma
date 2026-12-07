@@ -1,0 +1,1828 @@
+[
+ {
+  "id": "L36-north-pole-bear",
+  "cat": "lateral",
+  "mech": "unusual-perspective",
+  "level": 4,
+  "sticker": "🏠",
+  "family": "all-walls-face-south",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "A casa virada a sul",
+   "he": "הבית שפונה דרומה"
+  },
+  "q": {
+   "pt": "Um homem constrói uma casa quadrada, com uma janela em cada uma das quatro paredes. Quando acaba, repara numa coisa estranha: as quatro janelas estão todas viradas para sul. De repente, passa um urso lá fora. De que cor é o urso?",
+   "he": "איש בונה בית מרובע, עם חלון בכל אחד מארבעת הקירות. כשהוא מסיים, הוא שם לב לדבר מוזר: כל ארבעת החלונות פונים דרומה. פתאום עובר דוב בחוץ. באיזה צבע הדוב?"
+  },
+  "hints": [
+   {
+    "pt": "Esquece o urso por agora. Pensa primeiro: onde pode estar uma casa com as quatro janelas viradas para sul?",
+    "he": "תעזוב רגע את הדוב. תחשוב קודם: איפה יכול לעמוד בית שכל ארבעת החלונות שלו פונים דרומה?"
+   },
+   {
+    "pt": "Só há um sítio na Terra onde, para qualquer lado que olhes, olhas para sul. E é muito frio.",
+    "he": "יש רק מקום אחד על כדור הארץ שממנו, לאן שלא תסתכל, אתה מסתכל דרומה. ושם קר מאוד."
+   }
+  ],
+  "answer": {
+   "pt": "Branco: a casa está no Polo Norte, e o urso é um urso-polar.",
+   "he": "לבן: הבית נמצא בקוטב הצפוני, והדוב הוא דוב קוטב."
+  },
+  "why": {
+   "pt": "Normalmente, as paredes de uma casa apontam para lados diferentes. Só no Polo Norte é que tudo à tua volta é sul, porque é o ponto mais a norte que existe. E os ursos que vivem lá em cima são ursos-polares, brancos.",
+   "he": "בדרך כלל הקירות של בית פונים לכיוונים שונים. רק בקוטב הצפוני כל מה שמסביבך הוא דרום, כי זו הנקודה הכי צפונית שיש. והדובים שחיים שם הם דובי קוטב, לבנים."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Branco (urso polar) — a casa está no Polo Norte, o único sítio onde todas as paredes ficam viradas para sul.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Very well-known classic, so originality is low; a sharp kid may already know it.",
+    "Pedantic only: polar bears rarely reach the exact pole and their fur is not truly white; not a problem at this age."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L37-ducks-in-a-row",
+  "cat": "lateral",
+  "mech": "careful-reading",
+  "level": 2,
+  "sticker": "🦆",
+  "family": "ducks-in-a-row",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Patos em fila",
+   "he": "ברווזים בטור"
+  },
+  "q": {
+   "pt": "Um grupo de patos vai a passear. Há dois patos à frente de um pato, dois patos atrás de um pato e um pato no meio. Qual é o número mais pequeno de patos que pode haver neste grupo?",
+   "he": "קבוצת ברווזים יוצאת לטייל. יש שני ברווזים לפני ברווז, שני ברווזים אחרי ברווז, וברווז אחד באמצע. מה המספר הכי קטן של ברווזים שיכול להיות בקבוצה?"
+  },
+  "hints": [
+   {
+    "pt": "Não precisas de patos diferentes para cada frase. O mesmo pato pode contar mais do que uma vez.",
+    "he": "לא צריך ברווזים אחרים לכל משפט. אותו ברווז יכול להיספר יותר מפעם אחת."
+   },
+   {
+    "pt": "Desenha patos numa fila, um atrás do outro. Experimenta com poucos e vê se as três frases ficam verdadeiras.",
+    "he": "תצייר ברווזים בטור, אחד אחרי השני. תנסה עם מעט ברווזים ותבדוק אם שלושת המשפטים נכונים."
+   }
+  ],
+  "answer": {
+   "pt": "Três patos, em fila.",
+   "he": "שלושה ברווזים בטור."
+  },
+  "why": {
+   "pt": "Parece que são precisos cinco ou mais, mas as frases falam dos mesmos patos. Com três em fila, os dois da frente estão à frente do último, os dois de trás estão atrás do primeiro, e o do meio está no meio.",
+   "he": "נדמה שצריך חמישה או יותר, אבל המשפטים מדברים על אותם ברווזים. עם שלושה בטור, שני הראשונים נמצאים לפני האחרון, שני האחרונים נמצאים אחרי הראשון, והאמצעי נמצא באמצע."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "3 patos em fila.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 1 ('the same duck can count more than once') is close to the whole trick, but still leaves the arrangement to find."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L38-not-twins",
+  "cat": "lateral",
+  "mech": "simple-explanation",
+  "level": 3,
+  "sticker": "🎂",
+  "family": "triplets-not-twins",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Irmãos, mas não gémeos",
+   "he": "אחים, אבל לא תאומים"
+  },
+  "q": {
+   "pt": "O Tiago e o Rui são irmãos. Nasceram no mesmo dia do mesmo ano e são filhos da mesma mãe. Mas quando alguém lhes pergunta se são gémeos, respondem sempre que não. E estão a dizer a verdade. Como é possível?",
+   "he": "איתי ויואב אחים. הם נולדו באותו יום, באותה שנה, לאותה אמא. אבל כששואלים אותם אם הם תאומים, הם תמיד עונים שלא. והם אומרים את האמת. איך זה ייתכן?"
+  },
+  "hints": [
+   {
+    "pt": "A história só fala de dois irmãos. Mas será que foram os únicos bebés a nascer naquele dia?",
+    "he": "הסיפור מדבר רק על שני אחים. אבל האם רק הם נולדו לאמא באותו יום?"
+   },
+   {
+    "pt": "Quando nascem dois bebés de uma vez, chamam-se gémeos. E quando nascem mais?",
+    "he": "כשנולדים שני תינוקות ביחד, קוראים להם תאומים. ואם נולדים יותר?"
+   }
+  ],
+  "answer": {
+   "pt": "São trigémeos: nasceu um terceiro bebé com eles.",
+   "he": "הם שלישייה: נולד איתם עוד תינוק שלישי."
+  },
+  "why": {
+   "pt": "Pensamos logo em dois bebés, porque a história só fala de dois. Mas a mãe teve três bebés de uma vez. Três bebés que nascem juntos não são gémeos, são trigémeos.",
+   "he": "אנחנו חושבים מיד על שני תינוקות, כי הסיפור מדבר רק על שניים. אבל לאמא נולדו שלושה תינוקות ביחד. שלושה תינוקות שנולדים ביחד הם לא תאומים, הם שלישייה."
+  },
+  "alts": [
+   {
+    "pt": "São quadrigémeos, ou ainda mais irmãos nascidos juntos.",
+    "he": "הם רביעייה, או אפילו יותר אחים שנולדו ביחד."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "São trigémeos (há mais um irmão ou irmã nascido no mesmo parto).",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt: 'Nasceram no mesmo dia, do mesmo ano, e da mesma mãe' has awkward commas and reads oddly aloud.",
+    "Quadruplets or more also fit; should be in alts."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L39-twins-two-years",
+  "cat": "lateral",
+  "mech": "simple-explanation",
+  "level": 3,
+  "sticker": "👭",
+  "family": "twins-across-new-year",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Gémeas de anos diferentes",
+   "he": "תאומות משנים שונות"
+  },
+  "q": {
+   "pt": "A Inês e a Leonor são gémeas. Nasceram no mesmo hospital, da mesma mãe, com poucos minutos de diferença. Mas a Inês nasceu em 2025 e a Leonor nasceu em 2026. Como é possível?",
+   "he": "נועה ומאיה תאומות. הן נולדו באותו בית חולים, לאותה אמא, בהפרש של כמה דקות. אבל נועה נולדה ב-2025, ומאיה נולדה ב-2026. איך זה ייתכן?"
+  },
+  "hints": [
+   {
+    "pt": "Poucos minutos podem fazer uma grande diferença. Pensa em que dia do ano podem ter nascido.",
+    "he": "כמה דקות יכולות לעשות הבדל גדול. תחשוב באיזה יום בשנה הן יכלו להיוולד."
+   },
+   {
+    "pt": "Há uma noite especial em que, à meia-noite, toda a gente faz a contagem decrescente.",
+    "he": "יש לילה מיוחד אחד בשנה, שבו בחצות כולם סופרים לאחור."
+   }
+  ],
+  "answer": {
+   "pt": "Nasceram na passagem de ano: a Inês pouco antes da meia-noite de 31 de dezembro, e a Leonor pouco depois, já a 1 de janeiro.",
+   "he": "הן נולדו בלילה שבין 31 בדצמבר ל-1 בינואר: נועה קצת לפני חצות, ומאיה קצת אחרי חצות, כבר בשנה החדשה."
+  },
+  "why": {
+   "pt": "Achamos que gémeas fazem sempre anos no mesmo dia. Mas se nascerem mesmo na passagem de ano, uma nasce no último minuto de um ano e a outra no primeiro minuto do ano seguinte. Até fazem anos em dias diferentes!",
+   "he": "אנחנו חושבים שלתאומות תמיד יש יום הולדת באותו יום. אבל אם הן נולדות בדיוק כשהשנה מתחלפת, אחת נולדת בדקה האחרונה של שנה אחת, והשנייה בדקה הראשונה של השנה הבאה. אפילו יום ההולדת שלהן בימים שונים!"
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Uma nasceu pouco antes da meia-noite de 31 de dezembro de 2025 e a outra logo depois, a 1 de janeiro de 2026.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 (midnight countdown night) is very strong, but still leaves the last step."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L40-shirts-drying",
+  "cat": "lateral",
+  "mech": "intuition-trap",
+  "level": 2,
+  "sticker": "👕",
+  "family": "parallel-drying",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "T-shirts ao sol",
+   "he": "חולצות על החבל"
+  },
+  "q": {
+   "pt": "A mãe do Rui estende uma t-shirt molhada ao sol, e ela demora uma hora a secar. No dia seguinte, estende três t-shirts iguais, lado a lado e sem se tocarem, no mesmo estendal e com o mesmo sol. Quanto tempo demoram as três a secar?",
+   "he": "אמא של יואב תולה חולצה רטובה בשמש, והיא מתייבשת תוך שעה. למחרת היא תולה שלוש חולצות זהות, אחת ליד השנייה בלי שייגעו, על אותו חבל ובאותה שמש. כמה זמן לוקח לשלושתן להתייבש?"
+  },
+  "hints": [
+   {
+    "pt": "Será que as t-shirts esperam umas pelas outras para começar a secar?",
+    "he": "האם החולצות מחכות אחת לשנייה כדי להתחיל להתייבש?"
+   },
+   {
+    "pt": "Imagina que és o sol. Consegues aquecer as três t-shirts ao mesmo tempo, ou só uma de cada vez?",
+    "he": "תדמיין שאתה השמש. אתה יכול לחמם את שלוש החולצות באותו זמן, או רק אחת בכל פעם?"
+   }
+  ],
+  "answer": {
+   "pt": "Uma hora: secam todas ao mesmo tempo.",
+   "he": "שעה אחת: כולן מתייבשות באותו זמן."
+  },
+  "why": {
+   "pt": "A cabeça faz logo a conta: três t-shirts, três horas. Mas as t-shirts não secam à vez, como numa fila. O sol e o vento secam as três juntas, por isso demoram o mesmo que uma só.",
+   "he": "הראש עושה מיד חשבון: שלוש חולצות, שלוש שעות. אבל החולצות לא מתייבשות בתור, אחת אחרי השנייה. השמש והרוח מייבשות את שלושתן ביחד, אז זה לוקח בדיוק כמו חולצה אחת."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Uma hora — secam todas ao mesmo tempo.",
+   "blindMatched": true,
+   "flawsFound": [
+    "he: 'כמה זמן לוקח לשלוש להתייבש?' is unnatural; spoken Hebrew says 'לשלושתן'.",
+    "Well-known trap; a clever 9 year old may have seen it."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 10,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L43-three-days-no-names",
+  "cat": "lateral",
+  "mech": "unusual-perspective",
+  "level": 2,
+  "sticker": "📅",
+  "family": "yesterday-today-tomorrow",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Três dias sem nome",
+   "he": "שלושה ימים בלי שמות"
+  },
+  "q": {
+   "pt": "Consegues dizer três dias seguidos, um a seguir ao outro, sem dizer o nome de nenhum dia da semana, nem números, nem datas?",
+   "he": "אתה יכול להגיד שלושה ימים ברצף, אחד אחרי השני, בלי להגיד את השם של אף יום בשבוע, בלי מספרים ובלי תאריכים?"
+  },
+  "hints": [
+   {
+    "pt": "Não precisas de nomes. Há palavras que usas todos os dias para falar de dias.",
+    "he": "לא צריך שמות. יש מילים שאתה משתמש בהן כל יום כדי לדבר על ימים."
+   },
+   {
+    "pt": "A palavra hoje é um bom começo. Como chamas ao dia antes dele e ao dia depois?",
+    "he": "המילה היום היא התחלה טובה. איך אתה קורא ליום שלפניו וליום שאחריו?"
+   }
+  ],
+  "answer": {
+   "pt": "Ontem, hoje e amanhã.",
+   "he": "אתמול, היום ומחר."
+  },
+  "why": {
+   "pt": "Procuramos logo nomes de dias ou datas. Mas há palavras que dizem dias sem lhes dar nome: ontem, hoje e amanhã são sempre três dias seguidos, seja que dia for.",
+   "he": "אנחנו מחפשים מיד שמות של ימים או תאריכים. אבל יש מילים שאומרות ימים בלי לתת להם שם: אתמול, היום ומחר הם תמיד שלושה ימים ברצף, לא משנה איזה יום היום."
+  },
+  "alts": [
+   {
+    "pt": "Anteontem, ontem e hoje.",
+    "he": "שלשום, אתמול והיום."
+   },
+   {
+    "pt": "Hoje, amanhã e depois de amanhã.",
+    "he": "היום, מחר ומחרתיים."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Ontem, hoje e amanhã.",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt 'três dias seguidos, um a seguir ao outro' is redundant, harmless read aloud.",
+    "Hint 2 leaves only a trivial last step."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L44-driver-on-foot",
+  "cat": "lateral",
+  "mech": "false-assumption",
+  "level": 3,
+  "sticker": "🚚",
+  "family": "driver-on-foot",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Contra o trânsito",
+   "he": "נגד הכיוון"
+  },
+  "q": {
+   "pt": "Um camionista vai por uma rua de sentido único, contra o sentido do trânsito. Um polícia está na esquina, a trabalhar, e vê tudo com atenção. Mas não faz nada e não lhe diz uma única palavra. Porquê?",
+   "he": "נהג משאית עובר ברחוב חד-סטרי, נגד כיוון התנועה. שוטר עומד בפינה, באמצע העבודה, ורואה הכול. אבל הוא לא עושה כלום ולא אומר לו אף מילה. למה?"
+  },
+  "hints": [
+   {
+    "pt": "Lê outra vez. O que é que a história diz, de verdade, sobre o camião?",
+    "he": "תקרא שוב. מה הסיפור באמת אומר על המשאית?"
+   },
+   {
+    "pt": "Um camionista não passa o dia todo ao volante. Às vezes anda pela rua tal como tu.",
+    "he": "נהג משאית לא יושב כל היום מאחורי ההגה. לפעמים הוא עובר ברחוב בדיוק כמוך."
+   }
+  ],
+  "answer": {
+   "pt": "O camionista ia a pé, e quem anda a pé pode ir nos dois sentidos.",
+   "he": "נהג המשאית הלך ברגל, ומי שהולך ברגל יכול ללכת לשני הכיוונים."
+  },
+  "why": {
+   "pt": "A palavra camionista faz-nos imaginar logo um camião. Mas a história nunca diz que ele ia a conduzir. Ia a pé, e os peões podem andar para onde quiserem numa rua de sentido único.",
+   "he": "המילים נהג משאית גורמות לנו לדמיין מיד משאית. אבל הסיפור לא אומר שהוא נהג בה. הוא הלך ברגל, והולכי רגל יכולים ללכת לאיזה כיוון שהם רוצים, גם ברחוב חד-סטרי."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "O camionista vai a pé (não está a conduzir o camião).",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt 'no sentido proibido' asserts the direction is forbidden; for a pedestrian it is not, so a pedantic reader can say the question contradicts the answer. 'Contra o sentido do trânsito' is true for both readings (Hebrew 'נגד כיוון התנועה' already does this).",
+    "Title repeats 'sentido proibido'; align it with the new wording."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L45-charcoal",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 3,
+  "sticker": "🎨",
+  "family": "black-red-grey",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Preto, vermelho, cinzento",
+   "he": "שחור, אדום, אפור"
+  },
+  "q": {
+   "pt": "Quando me compras, sou preto. Quando me usas, fico vermelho e muito quente. Quando me deitas fora, já estou cinzento. O que sou?",
+   "he": "כשקונים אותי, אני שחור. כשמשתמשים בי, אני נהיה אדום ולוהט. וכשזורקים אותי, אני כבר אפור. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Fico vermelho porque estou a arder. Mas não sou madeira, nem papel.",
+    "he": "אני נהיה אדום כי אני בוער. אבל אני לא עץ, וגם לא נייר."
+   },
+   {
+    "pt": "Pensa nas sardinhas assadas no verão, no grelhador do quintal.",
+    "he": "תחשוב על המנגל ביום העצמאות."
+   }
+  ],
+  "answer": {
+   "pt": "Carvão.",
+   "he": "פחם."
+  },
+  "why": {
+   "pt": "As três cores parecem não ter nada em comum. Mas são a vida do carvão: preto no saco, vermelho e quente a arder no grelhador, e cinzento quando já só resta cinza.",
+   "he": "שלושת הצבעים נראים בלי שום קשר ביניהם. אבל הם כל החיים של הפחם: שחור בשקית, אדום ולוהט כשהוא בוער במנגל, ואפור כשנשאר ממנו רק אפר."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Carvão (para o churrasco).",
+   "blindMatched": true,
+   "flawsFound": [
+    "Sticker 🎨 is unrelated (fine, does not leak, but could hint 'art charcoal').",
+    "Fairly easy for a Portuguese kid used to churrascos."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 8,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L46-comb",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 1,
+  "sticker": "🦷",
+  "family": "teeth-no-bite",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Dentes que não mordem",
+   "he": "שיניים שלא נושכות"
+  },
+  "q": {
+   "pt": "Tenho muitos dentes, mas nunca mordi ninguém. Não como, não mastigo e nunca vou ao dentista. Quase todas as manhãs passeio pela tua cabeça. O que sou?",
+   "he": "יש לי הרבה שיניים, אבל אף פעם לא נשכתי אף אחד. אני לא אוכל, לא לועס ולא הולך לרופא שיניים. כמעט כל בוקר אני מטייל לך על הראש. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Nem todos os dentes estão numa boca. Há objetos que também têm dentes.",
+    "he": "לא כל השיניים נמצאות בפה. יש גם חפצים שיש להם שיניים."
+   },
+   {
+    "pt": "Pensa no que usas em frente ao espelho para arrumar o cabelo.",
+    "he": "תחשוב במה אתה משתמש מול המראה כדי לסדר את השיער."
+   }
+  ],
+  "answer": {
+   "pt": "Um pente.",
+   "he": "מסרק."
+  },
+  "why": {
+   "pt": "Ouvimos dentes e pensamos logo numa boca. Mas o pente também tem dentes, aquelas pontinhas todas em fila. E passeia pela tua cabeça sempre que te penteias.",
+   "he": "אנחנו שומעים שיניים וחושבים מיד על פה. אבל גם למסרק יש שיניים, כל החודים הקטנים האלה בשורה. והוא מטייל לך על הראש בכל פעם שאתה מסתרק."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Um pente.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Easy (level 1 fits). Hairbrush is a weak alternative, excluded because brushes have bristles not teeth."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 10,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 10,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L47-darkness",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "👀",
+  "family": "more-of-it-see-less",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Quanto mais, menos",
+   "he": "כמה שיותר, פחות"
+  },
+  "q": {
+   "pt": "Quanto mais há de mim, menos consegues ver. Não molho, não tenho cheiro e ninguém me consegue agarrar. O que sou?",
+   "he": "ככל שיש ממני יותר, אתה רואה פחות. אני לא מרטיב, אין לי ריח, ואף אחד לא יכול לתפוס אותי. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Não sou nevoeiro nem fumo: esses molham ou cheiram. Pensa no que aparece todas as noites.",
+    "he": "אני לא ערפל ולא עשן: הם מרטיבים או מריחים. תחשוב מה מגיע כל לילה."
+   },
+   {
+    "pt": "Basta acenderes uma luz pequenina para eu começar a fugir.",
+    "he": "מספיק שתדליק אור קטנטן, ואני מתחיל לברוח."
+   }
+  ],
+  "answer": {
+   "pt": "A escuridão.",
+   "he": "החושך."
+  },
+  "why": {
+   "pt": "Normalmente, quanto mais há de uma coisa, mais se vê. Com a escuridão é ao contrário: quanto mais escuro está, menos vês. E não molha, não cheira e não se agarra.",
+   "he": "בדרך כלל, ככל שיש יותר ממשהו, רואים אותו יותר. עם החושך זה הפוך: ככל שיש יותר חושך, אתה רואה פחות. והוא לא מרטיב, לא מריח ואי אפשר לתפוס אותו."
+  },
+  "alts": [
+   {
+    "pt": "O escuro.",
+    "he": "האפלה."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "A escuridão.",
+   "blindMatched": true,
+   "flawsFound": [
+    "A kid may answer 'a noite'; it is close but weaker. The exclusions for fog and smoke are well chosen."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L48-your-name",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "🎁",
+  "family": "your-name",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "É teu, mas...",
+   "he": "זה שלך, אבל..."
+  },
+  "q": {
+   "pt": "É teu desde que nasceste. Mas as outras pessoas usam-no muito mais do que tu: em casa, na escola e no recreio. O que é?",
+   "he": "זה שלך מאז שנולדת. אבל אנשים אחרים משתמשים בזה הרבה יותר ממך: בבית, בבית הספר ובהפסקה. מה זה?"
+  },
+  "hints": [
+   {
+    "pt": "Não é uma coisa que se pegue com as mãos.",
+    "he": "זה לא משהו שאפשר להחזיק ביד."
+   },
+   {
+    "pt": "Quando um amigo te quer chamar do outro lado do recreio, o que é que ele grita?",
+    "he": "כשחבר רוצה לקרוא לך מהצד השני של החצר, מה הוא צועק?"
+   }
+  ],
+  "answer": {
+   "pt": "O teu nome.",
+   "he": "השם שלך."
+  },
+  "why": {
+   "pt": "Achamos que o que é nosso é usado sobretudo por nós. Mas o teu nome dizem-no quase sempre os outros, quando te chamam ou falam de ti. Tu raramente dizes o teu próprio nome.",
+   "he": "אנחנו חושבים שמה ששלנו משמש בעיקר אותנו. אבל את השם שלך אומרים כמעט תמיד אחרים, כשהם קוראים לך או מדברים עליך. אתה כמעט אף פעם לא אומר את השם של עצמך."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O teu nome.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Very famous riddle; originality low."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 9
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L49-map",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "🌲",
+  "family": "cities-without-houses",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Cidades sem casas",
+   "he": "ערים בלי בתים"
+  },
+  "q": {
+   "pt": "Tenho cidades sem casas, florestas sem árvores e rios sem uma gota de água. Às vezes dobram-me, outras vezes penduram-me na parede da sala de aula. O que sou?",
+   "he": "יש לי ערים בלי בתים, יערות בלי עצים ונהרות בלי טיפת מים. לפעמים מקפלים אותי, ולפעמים תולים אותי על הקיר בכיתה. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Tenho tudo isso, mas em ponto pequenino e desenhado.",
+    "he": "יש בי את כל זה, אבל קטן קטן ומצויר."
+   },
+   {
+    "pt": "Se te perderes numa viagem, posso ajudar-te a encontrar o caminho.",
+    "he": "אם תלך לאיבוד בטיול, אפשר להיעזר בי כדי למצוא את הדרך."
+   }
+  ],
+  "answer": {
+   "pt": "Um mapa.",
+   "he": "מפה."
+  },
+  "why": {
+   "pt": "Imaginamos cidades, florestas e rios a sério. Mas num mapa estão todos desenhados: a cidade é um ponto, a floresta é uma mancha verde e o rio é uma linha azul.",
+   "he": "אנחנו מדמיינים ערים, יערות ונהרות אמיתיים. אבל במפה כולם מצוירים: העיר היא נקודה, היער הוא כתם ירוק והנהר הוא קו כחול."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Um mapa.",
+   "blindMatched": true,
+   "flawsFound": [
+    "he hint 2 'אני יכולה לעזור' uses feminine and narrows to feminine nouns (מפה), while the question carefully stays gender-neutral."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L50-light",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "🪟",
+  "family": "fills-room-no-space",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Enche a sala toda",
+   "he": "ממלא את כל החדר"
+  },
+  "q": {
+   "pt": "Consigo encher uma sala inteira num segundo, mas não ocupo espaço nenhum. Entro pela janela fechada sem partir o vidro e sem fazer barulho. O que sou?",
+   "he": "אני יכול למלא חדר שלם בשנייה, אבל אני לא תופס שום מקום. אני נכנס דרך חלון סגור בלי לשבור את הזכוכית ובלי לעשות רעש. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Não sou um som nem um cheiro. E não me consegues guardar dentro de uma caixa.",
+    "he": "אני לא קול ולא ריח. ואי אפשר לשמור אותי בתוך קופסה."
+   },
+   {
+    "pt": "De manhã entro pela janela. À noite, chamas-me com um interruptor.",
+    "he": "בבוקר אני נכנס דרך החלון. בלילה אתה קורא לי עם מתג."
+   }
+  ],
+  "answer": {
+   "pt": "A luz.",
+   "he": "האור."
+  },
+  "why": {
+   "pt": "Pensamos que tudo o que enche uma sala tem de ocupar lugar, como água ou caixas. Mas a luz enche a sala toda sem ocupar espaço nenhum, e atravessa o vidro sem o partir.",
+   "he": "אנחנו חושבים שכל מה שממלא חדר חייב לתפוס מקום, כמו מים או קופסאות. אבל האור ממלא את כל החדר בלי לתפוס שום מקום, ועובר דרך הזכוכית בלי לשבור אותה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "A luz.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L51-floating-ladder",
+  "cat": "lateral",
+  "mech": "physical-reasoning",
+  "level": 4,
+  "sticker": "⛵",
+  "family": "floating-ladder",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "A escada do barco",
+   "he": "הסולם של הסירה"
+  },
+  "q": {
+   "pt": "Um barco está no porto. Do lado do barco está pendurada uma escada de corda, e o degrau mais baixo toca mesmo na água. Os degraus estão a vinte centímetros uns dos outros. Com a maré, a água sobe meio metro. Quantos degraus ficam debaixo de água?",
+   "he": "סירה עומדת בנמל. מהצד של הסירה תלוי סולם חבלים, והשלב הכי נמוך שלו בדיוק נוגע במים. בין כל שלב לשלב יש עשרים סנטימטר. בגלל הגאות, המים עולים בחצי מטר. כמה שלבים נמצאים עכשיו מתחת למים?"
+  },
+  "hints": [
+   {
+    "pt": "Antes de fazeres contas, pensa: a escada está presa a quê?",
+    "he": "לפני שאתה עושה חשבון, תחשוב: למה הסולם קשור?"
+   },
+   {
+    "pt": "Um barco flutua. Quando a água sobe, o barco fica no mesmo sítio ou sobe também?",
+    "he": "סירה צפה. כשהמים עולים, הסירה נשארת במקום או עולה גם היא?"
+   }
+  ],
+  "answer": {
+   "pt": "Nenhum: o barco sobe com a água, e a escada sobe com ele.",
+   "he": "אף שלב: הסירה עולה עם המים, והסולם עולה איתה."
+  },
+  "why": {
+   "pt": "Os números fazem-te pensar logo em contas com centímetros. Mas o barco flutua: quando a água sobe, ele sobe também e leva a escada com ele. O degrau mais baixo continua só a tocar na água.",
+   "he": "המספרים גורמים לך לחשוב מיד על חשבון עם סנטימטרים. אבל הסירה צפה: כשהמים עולים, היא עולה גם, ולוקחת איתה את הסולם. השלב הכי נמוך ממשיך רק לגעת במים."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Nenhum — o barco flutua e sobe com a maré, por isso a escada sobe também.",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt 'pende' is literary for a 9 year old; 'está pendurada' is the everyday form.",
+    "Pedantic only: a boat aground at low tide would not rise; 'no porto' implies afloat."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L52-before-everest",
+  "cat": "lateral",
+  "mech": "careful-reading",
+  "level": 2,
+  "sticker": "🏔️",
+  "family": "before-discovered",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Antes do Evereste",
+   "he": "לפני האוורסט"
+  },
+  "q": {
+   "pt": "O Evereste é a montanha mais alta do mundo. Antes de alguém o descobrir, qual era a montanha mais alta do mundo?",
+   "he": "האוורסט הוא ההר הכי גבוה בעולם. לפני שמישהו גילה אותו, מה היה ההר הכי גבוה בעולם?"
+  },
+  "hints": [
+   {
+    "pt": "Descobrir uma coisa não é o mesmo que construí-la.",
+    "he": "לגלות משהו זה לא אותו דבר כמו לבנות אותו."
+   },
+   {
+    "pt": "Antes de alguém o ver e lhe dar um nome, onde estava o Evereste?",
+    "he": "לפני שמישהו ראה אותו ונתן לו שם, איפה היה האוורסט?"
+   }
+  ],
+  "answer": {
+   "pt": "O Evereste: já lá estava, só que ninguém sabia.",
+   "he": "האוורסט: הוא כבר היה שם, רק שאף אחד לא ידע."
+  },
+  "why": {
+   "pt": "A palavra descobrir engana-nos, como se a montanha tivesse aparecido nesse dia. Mas o Evereste já existia há milhões de anos. As pessoas só ficaram a saber que era o mais alto.",
+   "he": "המילה לגלות מבלבלת אותנו, כאילו ההר הופיע באותו יום. אבל האוורסט היה שם כבר מיליוני שנים. אנשים רק גילו שהוא הכי גבוה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O Evereste — já era a mais alta, só ninguém o sabia.",
+   "blindMatched": true,
+   "flawsFound": [
+    "A sharp kid may object 'before the Himalayas existed, another mountain was highest'; the question is about discovery, and the why covers 'milhões de anos'.",
+    "Locals always knew the mountain; the why correctly reframes it as finding out it was the highest."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L53-cake-three-cuts",
+  "cat": "lateral",
+  "mech": "unusual-perspective",
+  "level": 4,
+  "sticker": "🎂",
+  "family": "cake-horizontal-cut",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Oito fatias, três cortes",
+   "he": "שמונה חתיכות, שלושה חיתוכים"
+  },
+  "q": {
+   "pt": "Tens um bolo redondo e alto, e uma faca comprida. Tens de o dividir em oito pedaços iguais, mas só podes fazer três cortes direitos. E não podes mexer nos pedaços entre os cortes. Como fazes?",
+   "he": "יש לך עוגה עגולה וגבוהה, וסכין ארוכה. אתה צריך לחלק אותה לשמונה חתיכות שוות, אבל מותר לך לעשות רק שלושה חיתוכים ישרים. ואסור להזיז את החתיכות בין החיתוכים. איך תעשה את זה?"
+  },
+  "hints": [
+   {
+    "pt": "Quem disse que todos os cortes têm de ser de cima para baixo?",
+    "he": "מי אמר שכל החיתוכים צריכים להיות מלמעלה למטה?"
+   },
+   {
+    "pt": "Com dois cortes em cruz já tens quatro pedaços. O bolo é alto: e se o cortasses como uma sanduíche?",
+    "he": "עם שני חיתוכים בצורת פלוס יש לך כבר ארבע חתיכות. העוגה גבוהה: ואם תחתוך אותה כמו סנדוויץ'?"
+   }
+  ],
+  "answer": {
+   "pt": "Fazes dois cortes em cruz, de cima para baixo, e um terceiro corte deitado, a meio da altura do bolo.",
+   "he": "עושים שני חיתוכים בצורת פלוס, מלמעלה למטה, וחיתוך שלישי לרוחב, באמצע הגובה של העוגה."
+  },
+  "why": {
+   "pt": "Toda a gente imagina cortes de cima para baixo, e com três assim nunca chegas a oito pedaços iguais. Mas o bolo tem altura: um corte deitado, a meio, divide os quatro pedaços em oito.",
+   "he": "כולם מדמיינים חיתוכים מלמעלה למטה, ועם שלושה כאלה אף פעם לא מגיעים לשמונה חתיכות שוות. אבל לעוגה יש גובה: חיתוך אחד לרוחב, באמצע, הופך את ארבע החתיכות לשמונה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Dois cortes de cima para baixo em cruz (4 fatias) e um terceiro corte na horizontal, a meio da altura do bolo.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 ('como uma sanduíche') is close to the answer but still leaves combining the cuts.",
+    "he answer 'לרוחב' is slightly ambiguous for a cake; acceptable with 'באמצע הגובה'."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L55-baby-cant-speak",
+  "cat": "lateral",
+  "mech": "false-assumption",
+  "level": 2,
+  "sticker": "🗣️",
+  "family": "baby-cant-speak",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Não fala português",
+   "he": "לא מדבר עברית"
+  },
+  "q": {
+   "pt": "O Tiago nasceu em Portugal. Os pais são portugueses, ele vive em Lisboa e nunca saiu do país. Mas não sabe dizer uma única frase em português, nem em nenhuma outra língua. Daqui a uns anos vai falar muito bem. Como é possível?",
+   "he": "איתי נולד בישראל. ההורים שלו ישראלים, הוא גר בתל אביב ואף פעם לא יצא מהארץ. אבל הוא לא יודע להגיד אף משפט בעברית, וגם לא בשום שפה אחרת. בעוד כמה שנים הוא ידבר מצוין. איך זה ייתכן?"
+  },
+  "hints": [
+   {
+    "pt": "A história não diz quantos anos tem o Tiago.",
+    "he": "הסיפור לא אומר בן כמה איתי."
+   },
+   {
+    "pt": "Toda a gente, um dia, não sabia dizer uma única palavra. Tu também.",
+    "he": "כל אחד, פעם, לא ידע להגיד אף מילה. גם אתה."
+   }
+  ],
+  "answer": {
+   "pt": "O Tiago é um bebé: ainda não aprendeu a falar.",
+   "he": "איתי הוא תינוק: הוא עוד לא למד לדבר."
+  },
+  "why": {
+   "pt": "Quando ouvimos um nome, imaginamos logo alguém crescido. Mas o Tiago ainda é bebé. Ainda não fala língua nenhuma, mas vai aprender português, tal como tu aprendeste.",
+   "he": "כשאנחנו שומעים שם, אנחנו מדמיינים מיד מישהו גדול. אבל איתי עוד תינוק. הוא עדיין לא מדבר אף שפה, אבל הוא ילמד עברית, בדיוק כמו שאתה למדת."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O Tiago é um bebé.",
+   "blindMatched": true,
+   "flawsFound": [
+    "'Daqui a uns anos vai falar muito bem' makes it fairly easy."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "L59-handrail",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "🏢",
+  "family": "goes-up-stairs-without-moving",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Sobe sem sair do lugar",
+   "he": "עולה בלי לזוז"
+  },
+  "q": {
+   "pt": "Sobe e desce as escadas o dia inteiro, mas nunca sai do lugar. Muitas pessoas agarram-se a ele enquanto sobem. O que é?",
+   "he": "הוא עולה ויורד במדרגות כל היום, אבל אף פעם לא זז ממקומו. הרבה אנשים מחזיקים בו כשהם עולים. מה זה?"
+  },
+  "hints": [
+   {
+    "pt": "Não anda nem rola. Sobe e desce pode querer dizer só que vai de baixo até cima.",
+    "he": "הוא לא הולך ולא מתגלגל. עולה ויורד יכול להיות פשוט שהוא מתחיל למטה ונגמר למעלה."
+   },
+   {
+    "pt": "Olha para o lado de uma escada. O que está lá, comprido, à altura da tua mão?",
+    "he": "תסתכל על הצד של המדרגות. מה יש שם, ארוך, בגובה של היד שלך?"
+   }
+  ],
+  "answer": {
+   "pt": "O corrimão.",
+   "he": "המעקה."
+  },
+  "why": {
+   "pt": "Subir e descer fazem-nos pensar em algo que se mexe. Mas o corrimão sobe e desce de outra maneira: começa em baixo e acaba em cima, sem nunca sair do sítio.",
+   "he": "עולה ויורד גורמים לנו לחשוב על משהו שזז. אבל המעקה עולה ויורד בדרך אחרת: הוא מתחיל למטה ונגמר למעלה, בלי לזוז אף פעם."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O corrimão.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N01-silence",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "📚",
+  "family": "breaks-when-named",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Tão frágil",
+   "he": "כל כך שביר"
+  },
+  "q": {
+   "pt": "Sou tão frágil que basta dizeres o meu nome para me quebrares. Na biblioteca, toda a gente tem muito cuidado comigo. O que sou?",
+   "he": "אני כל כך שביר, שמספיק שתגיד את השם שלי כדי לשבור אותי. בספרייה כולם נזהרים מאוד לא לשבור אותי. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Não sou feito de vidro, nem de nada que possas segurar.",
+    "he": "אני לא עשוי מזכוכית, ולא ממשהו שאפשר להחזיק ביד."
+   },
+   {
+    "pt": "Quando a professora pede para ninguém fazer barulho nenhum, é a mim que está a pedir.",
+    "he": "כשהמורה מבקשת שאף אחד לא יעשה שום רעש, היא מבקשת אותי."
+   }
+  ],
+  "answer": {
+   "pt": "O silêncio.",
+   "he": "השקט."
+  },
+  "why": {
+   "pt": "Quebrar faz-nos pensar em vidro ou em pratos. Mas o silêncio quebra-se sem ninguém lhe tocar: acaba no instante em que fazes um som, até quando dizes a palavra silêncio.",
+   "he": "לשבור גורם לנו לחשוב על זכוכית או צלחות. אבל את השקט שוברים בלי לגעת בו: הוא נגמר ברגע שאתה משמיע קול, אפילו כשאתה אומר את המילה שקט."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O silêncio.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Very famous riddle.",
+    "Shares a broad theme with N02 (something abstract undone by speaking), though the tricks differ."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N02-secret",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "🗝️",
+  "family": "secret-gone-when-shared",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Partilhar é perder",
+   "he": "לשתף זה לאבד"
+  },
+  "q": {
+   "pt": "Quando me tens, ficas com uma enorme vontade de me contar a alguém. Mas, assim que me contas, desapareço. O que sou?",
+   "he": "כשאני אצלך, בא לך מאוד לספר אותי למישהו. אבל ברגע שאתה מספר אותי, אני נעלם. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Não sou uma coisa que se segure. Sou uma coisa que se sabe.",
+    "he": "אני לא משהו שמחזיקים ביד. אני משהו שיודעים."
+   },
+   {
+    "pt": "Muitas vezes começo assim: não contes a ninguém, mas...",
+    "he": "הרבה פעמים מתחילים אותי ככה: אל תספר לאף אחד, אבל..."
+   }
+  ],
+  "answer": {
+   "pt": "Um segredo.",
+   "he": "סוד."
+  },
+  "why": {
+   "pt": "Normalmente, partilhar uma coisa é só dar um bocadinho. Mas um segredo só é segredo enquanto ninguém mais sabe. Assim que o contas, a história continua a existir, mas o segredo acabou.",
+   "he": "בדרך כלל, לשתף משהו זה רק לתת חתיכה ממנו. אבל סוד הוא סוד רק כל עוד אף אחד אחר לא יודע. ברגע שסיפרת אותו, הסיפור עדיין קיים, אבל הסוד נגמר."
+  },
+  "alts": [
+   {
+    "pt": "Uma surpresa.",
+    "he": "הפתעה."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Um segredo.",
+   "blindMatched": true,
+   "flawsFound": [
+    "'Surpresa' fits as well, but it is already in alts.",
+    "he 'לספר אותי' is slightly awkward but acceptable.",
+    "Close in theme to N01; worth not placing them next to each other."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N03-echo",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "⛰️",
+  "family": "echo-answers",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Quem me responde?",
+   "he": "מי עונה לי?"
+  },
+  "q": {
+   "pt": "Ninguém me consegue ver e não tenho boca. Mas, se gritares nas montanhas ou dentro de uma gruta, respondo-te logo, e sempre com as tuas próprias palavras. O que sou?",
+   "he": "אף אחד לא יכול לראות אותי, ואין לי פה. אבל אם תצעק בהרים או בתוך מערה, אני עונה לך מיד, ותמיד במילים שלך. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Não sou um animal nem uma pessoa escondida. Só existo quando tu fazes barulho.",
+    "he": "אני לא חיה ולא בן אדם שמתחבא. אני קיים רק כשאתה עושה רעש."
+   },
+   {
+    "pt": "O teu grito bate na rocha e volta para trás, até aos teus ouvidos.",
+    "he": "הצעקה שלך פוגעת בסלע וחוזרת אחורה, עד האוזניים שלך."
+   }
+  ],
+  "answer": {
+   "pt": "O eco.",
+   "he": "ההד."
+  },
+  "why": {
+   "pt": "Parece que alguém te responde lá ao longe. Mas é a tua própria voz: o som bate nas rochas e volta para ti, por isso diz exatamente o que disseste.",
+   "he": "נדמה שמישהו עונה לך מרחוק. אבל זה הקול שלך: הקול פוגע בסלעים וחוזר אליך, ולכן הוא אומר בדיוק מה שאמרת."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O eco.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Easy: 'montanhas' and 'gruta' almost give it away."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 10,
+    "surprise": 7,
+    "originality": 6,
+    "clarity": 10,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N04-candle",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 2,
+  "sticker": "🌬️",
+  "family": "shrinks-with-age",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Encolhe com a idade",
+   "he": "מתקצר עם השנים"
+  },
+  "q": {
+   "pt": "Quando sou nova, sou alta. Quando sou velha, sou baixinha. Enquanto vivo, brilho. E o meu maior inimigo é um sopro. O que sou?",
+   "he": "כשאני צעיר, אני גבוה. כשאני זקן, אני נמוך. כל עוד אני חי, אני מאיר. והאויב הכי גדול שלי הוא נשיפה. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Fico mais pequena porque, enquanto trabalho, me vou gastando.",
+    "he": "אני נהיה קטן יותר כי בזמן שאני עובד, אני נגמר לאט לאט."
+   },
+   {
+    "pt": "Costumo aparecer em cima dos bolos de aniversário.",
+    "he": "בדרך כלל שמים אותי על עוגות יום הולדת."
+   }
+  ],
+  "answer": {
+   "pt": "Uma vela.",
+   "he": "נר."
+  },
+  "why": {
+   "pt": "Ao ouvir nova e velha, pensamos numa pessoa, que cresce com a idade. A vela faz o contrário: começa alta e, enquanto arde e dá luz, vai derretendo e ficando mais baixa. E basta um sopro para a apagar.",
+   "he": "כשאנחנו שומעים צעיר וזקן, אנחנו חושבים על בן אדם, שגדל עם השנים. הנר עושה הפוך: הוא מתחיל גבוה, ובזמן שהוא בוער ומאיר הוא נמס ונהיה נמוך יותר. ומספיקה נשיפה אחת כדי לכבות אותו."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Uma vela.",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt feminine persona (nova, alta, velha) narrows to feminine nouns; unavoidable in a first-person riddle and doesn't give the answer away."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N05-tomorrow",
+  "cat": "lateral",
+  "mech": "hidden-meaning",
+  "level": 3,
+  "sticker": "⏳",
+  "family": "tomorrow-never-comes",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Sempre quase a chegar",
+   "he": "תמיד כמעט מגיע"
+  },
+  "q": {
+   "pt": "Estou sempre a chegar, mas nunca chego. Quando pensas que finalmente cheguei, já me chamam por outro nome. O que sou?",
+   "he": "אני תמיד עומד להגיע, אבל אף פעם לא מגיע. וכשנדמה לך שסוף סוף הגעתי, כבר קוראים לי בשם אחר. מה אני?"
+  },
+  "hints": [
+   {
+    "pt": "Não sou uma pessoa nem um comboio. Tem a ver com o calendário.",
+    "he": "אני לא בן אדם ולא רכבת. זה קשור ללוח השנה."
+   },
+   {
+    "pt": "Sou um dia. Quando finalmente chego, passo a chamar-me hoje.",
+    "he": "אני יום. כשאני סוף סוף מגיע, קוראים לי היום."
+   }
+  ],
+  "answer": {
+   "pt": "O amanhã.",
+   "he": "מחר."
+  },
+  "why": {
+   "pt": "Esperamos que o amanhã chegue, mas quando chega já não se chama amanhã: chama-se hoje. E há sempre um novo amanhã à frente. Por isso o amanhã nunca chega de verdade.",
+   "he": "אנחנו מחכים שמחר יגיע, אבל כשהוא מגיע קוראים לו כבר היום. ותמיד יש מחר חדש קדימה. לכן מחר אף פעם לא באמת מגיע."
+  },
+  "alts": [
+   {
+    "pt": "O futuro.",
+    "he": "העתיד."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O amanhã.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 ('Sou um dia... passo a chamar-me hoje') leaves only a very small last step."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N06-coin-in-bottle",
+  "cat": "lateral",
+  "mech": "unusual-perspective",
+  "level": 3,
+  "sticker": "🪙",
+  "family": "push-cork-in",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "A moeda na garrafa",
+   "he": "המטבע בבקבוק"
+  },
+  "q": {
+   "pt": "O Rui pôs uma moeda dentro de uma garrafa vazia e tapou-a com uma rolha de cortiça. Como é que tiras a moeda, sem partir a garrafa, sem estragar a rolha e sem puxar a rolha para fora?",
+   "he": "יואב שם מטבע בתוך בקבוק ריק וסגר אותו בפקק שעם. איך תוציא את המטבע, בלי לשבור את הבקבוק, בלי להרוס את הפקק ובלי למשוך את הפקק החוצה?"
+  },
+  "hints": [
+   {
+    "pt": "Lê bem as regras. O que é que elas não te proíbem de fazer à rolha?",
+    "he": "תקרא טוב את הכללים. מה הם לא אוסרים עליך לעשות עם הפקק?"
+   },
+   {
+    "pt": "Uma rolha pode sair do gargalo por dois lados, não só por um.",
+    "he": "פקק יכול לצאת מהצוואר של הבקבוק לשני כיוונים, לא רק לאחד."
+   }
+  ],
+  "answer": {
+   "pt": "Empurras a rolha para dentro da garrafa e depois despejas a moeda.",
+   "he": "דוחפים את הפקק פנימה לתוך הבקבוק, ואז מנערים את המטבע החוצה."
+  },
+  "why": {
+   "pt": "Pensamos que uma rolha só pode sair para fora. Mas nada te impede de a empurrar para dentro. A rolha cai lá para dentro, o gargalo fica livre e a moeda sai quando viras a garrafa.",
+   "he": "אנחנו חושבים שפקק יכול לצאת רק החוצה. אבל שום דבר לא מונע ממך לדחוף אותו פנימה. הפקק נופל לתוך הבקבוק, הפתח מתפנה, והמטבע יוצא כשהופכים את הבקבוק."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Empurras a rolha para dentro da garrafa e depois despejas a moeda pelo gargalo.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N07-stopped-clock",
+  "cat": "lateral",
+  "mech": "intuition-trap",
+  "level": 4,
+  "sticker": "⏰",
+  "family": "stopped-clock-twice-a-day",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Dois relógios",
+   "he": "שני שעונים"
+  },
+  "q": {
+   "pt": "Tens dois relógios de ponteiros. Um atrasa um minuto por dia. O outro está parado, porque ficou sem pilha. Qual dos dois mostra a hora certa mais vezes?",
+   "he": "יש לך שני שעונים עם מחוגים. אחד מאחר בדקה אחת כל יום. השני עומד, כי נגמרה לו הסוללה. איזה מהם מראה את השעה הנכונה יותר פעמים?"
+  },
+  "hints": [
+   {
+    "pt": "Não penses em qual é o melhor relógio. Pensa em quando é que cada um acerta mesmo na hora.",
+    "he": "אל תחשוב איזה שעון יותר טוב. תחשוב מתי כל אחד מהם מראה בדיוק את השעה הנכונה."
+   },
+   {
+    "pt": "Um relógio parado mostra sempre a mesma hora. Quantas vezes por dia passa a hora verdadeira por ela?",
+    "he": "שעון עומד מראה תמיד את אותה שעה. כמה פעמים ביום השעה האמיתית עוברת בדיוק בה?"
+   }
+  ],
+  "answer": {
+   "pt": "O relógio parado: acerta duas vezes por dia.",
+   "he": "השעון העומד: הוא צודק פעמיים ביום."
+  },
+  "why": {
+   "pt": "O relógio que atrasa parece melhor, mas depois de se atrasar só volta a acertar daqui a quase dois anos. O parado mostra sempre a mesma hora, e o dia passa duas vezes por ela: uma de manhã e outra à noite.",
+   "he": "השעון שמאחר נראה יותר טוב, אבל אחרי שהוא מתחיל לאחר, הוא יצדק שוב רק בעוד כמעט שנתיים. השעון העומד מראה תמיד את אותה שעה, והיום עובר בה פעמיים: פעם בבוקר ופעם בערב."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "O relógio parado — acerta duas vezes por dia; o que atrasa só volta a acertar ao fim de 720 dias.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 9.0,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N08-back-to-back",
+  "cat": "lateral",
+  "mech": "unusual-perspective",
+  "level": 2,
+  "sticker": "🧍",
+  "family": "back-to-back",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Atrás um do outro",
+   "he": "אחד מאחורי השני"
+  },
+  "q": {
+   "pt": "O Tiago está atrás da Inês e, ao mesmo tempo, a Inês está atrás do Tiago. Não há espelhos, e os dois estão parados, de pé, no mesmo chão. Como é possível?",
+   "he": "איתי עומד מאחורי נועה, ובאותו זמן נועה עומדת מאחורי איתי. אין מראות, ושניהם עומדים בלי לזוז, על אותה רצפה. איך זה ייתכן?"
+  },
+  "hints": [
+   {
+    "pt": "Atrás de alguém depende do lado para onde essa pessoa está virada.",
+    "he": "מאחורי מישהו תלוי לאיזה צד הוא מסתכל."
+   },
+   {
+    "pt": "E se os dois não estiverem virados para o mesmo lado, como numa fila?",
+    "he": "ואם הם לא מסתכלים לאותו צד, כמו בתור?"
+   }
+  ],
+  "answer": {
+   "pt": "Estão de costas um para o outro.",
+   "he": "הם עומדים גב אל גב."
+  },
+  "why": {
+   "pt": "Imaginamos os dois virados para o mesmo lado, como numa fila, e aí só um pode estar atrás. Mas se estiverem costas com costas, cada um tem o outro atrás de si.",
+   "he": "אנחנו מדמיינים את שניהם מסתכלים לאותו צד, כמו בתור, ואז רק אחד יכול להיות מאחור. אבל אם הם עומדים גב אל גב, לכל אחד מהם השני נמצא מאחוריו."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Estão de costas um para o outro.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N09-pencil-against-wall",
+  "cat": "lateral",
+  "mech": "unusual-perspective",
+  "level": 3,
+  "sticker": "✏️",
+  "family": "pencil-against-wall",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "O lápis que ninguém salta",
+   "he": "העיפרון שאי אפשר לקפוץ מעליו"
+  },
+  "q": {
+   "pt": "Consegues pôr um lápis no chão, bem à vista e sem nada por cima dele, de maneira que ninguém, nem o melhor saltador do mundo, consiga saltar por cima dele?",
+   "he": "אתה יכול לשים עיפרון על הרצפה, כך שרואים אותו ואין עליו כלום, ושאף אחד, אפילו הקופץ הכי טוב בעולם, לא יצליח לקפוץ מעליו?"
+  },
+  "hints": [
+   {
+    "pt": "O segredo não está no lápis. Está no que fica à volta dele.",
+    "he": "הסוד הוא לא בעיפרון. הוא במה שנמצא מסביבו."
+   },
+   {
+    "pt": "Saltar por cima é passar para o outro lado. E se do outro lado não houver espaço nenhum?",
+    "he": "כדי לקפוץ מעל משהו, צריך לעבור לצד השני שלו. ואם בצד השני אין מקום?"
+   }
+  ],
+  "answer": {
+   "pt": "Encostas o lápis a uma parede: para o saltar, era preciso saltar a parede.",
+   "he": "שמים את העיפרון צמוד לקיר: כדי לקפוץ מעליו, צריך לקפוץ מעל הקיר."
+  },
+  "why": {
+   "pt": "Pensamos só no lápis, que é tão pequenino. Mas saltar por cima é passar de um lado para o outro, e com o lápis encostado à parede o outro lado é a própria parede.",
+   "he": "אנחנו חושבים רק על העיפרון, שהוא כל כך קטן. אבל לקפוץ מעל משהו זה לעבור מצד אחד שלו לצד השני, וכשהעיפרון צמוד לקיר, הצד השני הוא הקיר עצמו."
+  },
+  "alts": [
+   {
+    "pt": "Pões o lápis num canto da sala, encostado às paredes.",
+    "he": "שמים את העיפרון בפינה של החדר, צמוד לקירות."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Pões o lápis no chão encostado à parede (ou num canto).",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedantic objection: a pencil lying along a wall can still be jumped lengthwise, parallel to the wall. Acceptable because 'saltar por cima' normally means crossing it, and the why defines it that way; the corner alt is sturdier."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "N10-eighty-minutes",
+  "cat": "lateral",
+  "mech": "careful-reading",
+  "level": 2,
+  "sticker": "🚲",
+  "family": "same-time-different-words",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "O regresso mais longo",
+   "he": "הדרך חזרה"
+  },
+  "q": {
+   "pt": "A Leonor vai de bicicleta a casa da avó e demora oitenta minutos. No regresso, faz o mesmo caminho, à mesma velocidade e sem paragens, e demora uma hora e vinte minutos. Porque é que o regresso demora tanto tempo a mais?",
+   "he": "מאיה רוכבת על אופניים לבית של סבתא, וזה לוקח לה שמונים דקות. בחזרה היא רוכבת באותה דרך, באותה מהירות ובלי עצירות, וזה לוקח לה שעה ועשרים דקות. למה החזרה לוקחת לה כל כך הרבה יותר זמן?"
+  },
+  "hints": [
+   {
+    "pt": "Antes de procurares uma razão, verifica se é mesmo verdade que demora mais.",
+    "he": "לפני שאתה מחפש סיבה, תבדוק אם זה באמת נכון שהחזרה לוקחת יותר זמן."
+   },
+   {
+    "pt": "Quantos minutos tem uma hora? Agora junta-lhe vinte.",
+    "he": "כמה דקות יש בשעה? עכשיו תוסיף עשרים."
+   }
+  ],
+  "answer": {
+   "pt": "Não demora mais: oitenta minutos e uma hora e vinte minutos são exatamente o mesmo tempo.",
+   "he": "זה לא לוקח יותר: שמונים דקות ושעה ועשרים דקות זה בדיוק אותו זמן."
+  },
+  "why": {
+   "pt": "Os números diferentes fazem-nos procurar uma explicação, como vento ou subidas. Mas uma hora tem sessenta minutos, e sessenta mais vinte dá oitenta. É o mesmo tempo, dito de outra maneira.",
+   "he": "המספרים השונים גורמים לנו לחפש הסבר, כמו רוח או עליות. אבל בשעה יש שישים דקות, ושישים ועוד עשרים זה שמונים. זה אותו זמן, רק אמרו אותו אחרת."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Não demora mais nada — oitenta minutos é exatamente uma hora e vinte.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 8,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  }
+ }
+]
