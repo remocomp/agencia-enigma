@@ -1,0 +1,170 @@
+[
+ {
+  "id": "D01-white-cows",
+  "blindAnswer": "Água (מים). The trap answer is milk.",
+  "otherAnswers": ["Pedantic: calves drink milk, but 'vacas' means adult cows, so water stands"],
+  "firstImpression": "Classic and fun. The 'branco/לבן' priming works in both languages. Very short, good as an opener."
+ },
+ {
+  "id": "D02-bus-driver-eyes",
+  "blindAnswer": "The colour of MY own eyes, because I am the driver ('imagina que és tu a conduzir').",
+  "otherAnswers": ["'Impossible to know' (only if the child forgets the first sentence, which is the point of the trap)"],
+  "firstImpression": "Good. The counting is a nice distraction. pt and he both clearly say 'you are driving'. The answer is personal, so the app has to accept any eye colour or an answer like 'the colour of mine'."
+ },
+ {
+  "id": "D03-moses-ark",
+  "blindAnswer": "None. It was Noah who built the ark, not Moses.",
+  "otherAnswers": ["'Two of each' (the trap answer)", "Pedantic: in Genesis Noah took seven pairs of the clean animals, so 'two' is wrong for Noah anyway", "Hebrew-specific: Moses WAS in a תיבה himself (תיבת משה, the basket on the Nile), with no animals, so 'zero' still works, but a Hebrew listener may get confused, or think of the basket"],
+  "firstImpression": "Depends on cultural knowledge: a 9 year old in Portugal may not know Noah and Moses well enough to catch the swap, and then it just feels like a 'gotcha'. In Hebrew, משה and נח sound nothing alike, so the illusion is weaker, and 'תיבה' is also the word for Moses's own basket, which adds confusion."
+ },
+ {
+  "id": "D05-month-initials",
+  "blindAnswer": "pt: D (Dezembro). he: ד (דלת), for דצמבר.",
+  "otherAnswers": ["Pedantic: any letter, if you don't assume the months rule"],
+  "firstImpression": "Nice. The Hebrew transliterated month initials (ינואר, פברואר, מרץ...) work. Listening to 11 letter names in a row is a lot to hold in memory, but it is doable. 'פא' is fine as the letter name. pt is easy to spot once you see J F M A."
+ },
+ {
+  "id": "D06-repeated-word",
+  "blindAnswer": "pt: 'Lisboa na na primavera' (the word 'na' appears twice). he: 'טיול אל אל הים' (the word 'אל' appears twice).",
+  "otherAnswers": ["'Lisboa na primavera' / 'טיול אל הים' (the trap answer, which is what most people read)"],
+  "firstImpression": "pt is a good classic. Two problems: (1) the PICTURE DESCRIPTION CONTRADICTS ITSELF for Hebrew: it says 'יום הולדת / הולדת שמח' and then the exact text says 'טיול אל / אל הים'. (2) BIG: the boy CANNOT READ Hebrew, and the Hebrew version asks him to read the phrase aloud, so the Hebrew version doesn't work for him. Also slightly odd: after reading it aloud he has already 'said' it. Maybe 'conta as palavras'?"
+ },
+ {
+  "id": "D07-train-stops",
+  "blindAnswer": "3 stops.",
+  "otherAnswers": ["4, if you count arriving in Porto as a stop (the wording 'entre Lisboa e o Porto' / 'בדרך' should exclude it, but a child may count it)", "The trap is to track the passenger count (10+4-3-6+2 = 7)"],
+  "firstImpression": "OK, but very close to D02 (same pattern: count passengers, then a different question). If both appear near each other, the second one gets weak. 'Mais à frente, noutra paragem' makes it clear that it's a third stop."
+ },
+ {
+  "id": "D08-cat-names",
+  "blindAnswer": "O Tigre (הנמר), the cat that is actually black.",
+  "otherAnswers": ["Carvão / פחם (the trap answer, the name means coal)", "Cheeky answer: 'Which one does grandma mean, the one NAMED black?'"],
+  "firstImpression": "Cute and easy. Works in both languages. Maybe too easy for a clever 9 year old, since it says 'todo preto' plainly. Fine as a warm-up."
+ },
+ {
+  "id": "D09-ten-hands",
+  "blindAnswer": "50.",
+  "otherAnswers": ["100 (the trap answer)"],
+  "firstImpression": "Works, quick. A clever 9 year old will probably catch it, but the setup ('dez dedos nas duas mãos') primes 100 nicely."
+ },
+ {
+  "id": "D10-painter-nines",
+  "blindAnswer": "20 (9, 19, ..., 89 and 90 to 99, where 99 counts twice).",
+  "otherAnswers": ["10 or 11 or 19 (the common wrong answers)", "Pedantic: real street numbers are odd on one side and even on the other, but the wording says each door from 1 to 100, so 20 stands"],
+  "firstImpression": "Good, solid maths puzzle. In Hebrew the painter is יוסי and in pt it's senhor Rui, which is fine. 'הספרה תשע' / 'algarismo nove' are both precise."
+ },
+ {
+  "id": "D11-impossible-race",
+  "blindAnswer": "Nobody, it's impossible: the order goes round in a circle (Rui > Tiago > Inês > Rui), so someone is lying or got it wrong.",
+  "otherAnswers": ["'They ran laps on a circular track' (not really possible, since the race is 'até à árvore')", "'They didn't all start at the same time / one cheated'"],
+  "firstImpression": "Good logic puzzle, and the answer 'impossible' is satisfying. Make sure the app accepts 'ninguém' / 'é impossível' / 'someone is lying'."
+ },
+ {
+  "id": "D12-thousands-sum",
+  "blindAnswer": "4100.",
+  "otherAnswers": ["5000 (the trap answer in the classic version)"],
+  "firstImpression": "This is the classic sequence: the last step, 4090 + 10, makes people say 5000. It works best spoken aloud and fast (good for the Hebrew audio). Reading it in pt lets the child slow down and get 4100 easily, so the 'depressa' instruction matters."
+ },
+ {
+  "id": "D13-meeting-point",
+  "blindAnswer": "Neither. When they meet they are at the same place, so equally close to Sintra.",
+  "otherAnswers": ["Pedantic: the bike and grandma are side by side on the road, a metre apart, not exactly at one point"],
+  "firstImpression": "Good. The speed details are a nice red herring. Note the name mismatch is fine (Tiago / יואב)."
+ },
+ {
+  "id": "D14-score-before-kickoff",
+  "blindAnswer": "Before the game starts, the score is always 0-0, so that's what he 'guesses'.",
+  "otherAnswers": ["'He says there will be a result' (vague trick answer)", "'He watches recorded games'", "'He guesses the score as 0-0 at that moment'"],
+  "firstImpression": "A classic, and a football-loving boy in Portugal will like it. The wording 'adivinhar o resultado de qualquer jogo antes de o jogo começar' is ambiguous on purpose. Fine in pt. In he 'לנחש את התוצאה' is the same. A sharp kid may find it a bit of a 'cheat'."
+ },
+ {
+  "id": "D15-ice-cream-queue",
+  "blindAnswer": "9.",
+  "otherAnswers": ["10 (the common mistake, counting Leonor/Maya twice)"],
+  "firstImpression": "Clear, good difficulty for 9. Fine in both languages."
+ },
+ {
+  "id": "D16-road-to-sintra",
+  "blindAnswer": "1, only me. The man and his cats were coming from Sintra.",
+  "otherAnswers": ["0, if you count only the people I met (none of them were going to Sintra)", "10 or 13 (people who add up everyone)"],
+  "firstImpression": "Nice local version of the St Ives riddle. pt 'cruzei-me com um senhor que vinha de lá' and he 'איש שחזר משם' are both clear. A little easy since 'vinha de lá' says it outright. 'Quantos iam' could also be read as 'how many cats' by a child, which gives 0."
+ },
+ {
+  "id": "V01-squares-3x3",
+  "blindAnswer": "14 (9 small, 4 of 2x2, 1 big).",
+  "otherAnswers": ["9 or 10 (the common low answers)"],
+  "firstImpression": "Good. A classic counting puzzle, right level."
+ },
+ {
+  "id": "V02-triangles-3",
+  "blindAnswer": "13 (9 small, 3 medium made of 4 small, 1 big).",
+  "otherAnswers": ["10 (9 + 1, forgetting the medium ones)", "Pedantic: some people also try to count upside-down medium triangles, but there are none at this size"],
+  "firstImpression": "Good, a little harder than V01. Tidy wording."
+ },
+ {
+  "id": "V03-gears-row",
+  "blindAnswer": "Clockwise (gears 1, 3, 5 turn the same way).",
+  "otherAnswers": [],
+  "firstImpression": "Clear and solid. Maybe too easy for a sharp 9 year old, but a nice concept to learn."
+ },
+ {
+  "id": "V04-gears-ring",
+  "blindAnswer": "No. They jam, because an odd number of gears in a loop can't all turn.",
+  "otherAnswers": ["Pedantic: they could turn if the teeth slip or break, or if they don't really mesh"],
+  "firstImpression": "Great follow-up to V03 and best if it comes right after it. The yes/no answer is clean."
+ },
+ {
+  "id": "V05-mirror-clock",
+  "blindAnswer": "9:00 (nine o'clock).",
+  "otherAnswers": ["3:00 (the trap answer)", "21:00 (same thing)"],
+  "firstImpression": "Good. The picture (clock without numbers) makes it fair. Slightly hard for a child to picture without seeing a real mirror, but that's the fun."
+ },
+ {
+  "id": "V06-muller-lyer",
+  "blindAnswer": "They are the same length.",
+  "otherAnswers": ["The line with arrows pointing outwards looks longer (the trap answer)"],
+  "firstImpression": "Classic optical illusion. The wording 'pontinhas viradas para dentro / para fora' is a bit vague and may not match the picture ('arrow heads inward', 'arrow tails outward'). Since it's a picture puzzle, that's fine. Note that kids who know the trick will just answer 'iguais'."
+ },
+ {
+  "id": "V07-ebbinghaus",
+  "blindAnswer": "They are the same size.",
+  "otherAnswers": ["The one surrounded by small circles (the trap answer)"],
+  "firstImpression": "Works. Same pattern as V06 and V13. Three 'they are equal' illusions in one batch is too many, since the child will learn to just answer 'iguais'."
+ },
+ {
+  "id": "V08-nine-dots",
+  "blindAnswer": "Go OUTSIDE the square of dots: start at a corner, go along one side and past the last dot, come back diagonally, and so on (the classic 'think outside the box' solution).",
+  "otherAnswers": ["Pedantic tricks: a very thick pencil does it in 1 line; fold or roll the paper; 3 lines if you can go far enough out with slightly slanted lines through the dots' width"],
+  "firstImpression": "Hard for a 9 year old but very rewarding. Answering 'como?' needs a drawing or a step-by-step reveal, not a typed answer. 'As linhas podem cruzar-se' is a helpful hint."
+ },
+ {
+  "id": "V09-six-glasses",
+  "blindAnswer": "Pick up glass 2, pour its juice into glass 5, and put it back.",
+  "otherAnswers": ["Pedantic: 'only touch one glass', but pouring means glass 2 touches glass 5, which is fine since your hand only touches glass 2"],
+  "firstImpression": "Good classic. pt 'Como fazes para ficarem cheio, vazio, ...' is a bit clunky (plural verb, singular list); 'para os copos ficarem assim: cheio, vazio, ...' reads better. The Hebrew 'מלאה, ריקה...' is fine. The answer needs a description, not a single word."
+ },
+ {
+  "id": "V10-half-of-eight",
+  "blindAnswer": "Cut the 8 in half horizontally (across the middle): the top half (and the bottom half) look like a 0.",
+  "otherAnswers": ["Cut it vertically: each half looks like a 3 (or an epsilon)"],
+  "firstImpression": "Fun and visual. The answer needs a demonstration, not a word."
+ },
+ {
+  "id": "V11-die-bottom",
+  "blindAnswer": "5.",
+  "otherAnswers": [],
+  "firstImpression": "Too easy: the rule is given in the question, so it's just 7 - 2. The side faces in the picture are not needed. Maybe ask about a hidden side face instead to make it a puzzle."
+ },
+ {
+  "id": "V12-coin-roll",
+  "blindAnswer": "2 full turns.",
+  "otherAnswers": ["1 (the intuitive / trap answer; also 'correct' if you count turns relative to the fixed coin rather than the table)"],
+  "firstImpression": "Great, counter-intuitive. Best if the app suggests trying it with two real coins. A child will almost surely say 1 and needs a good explanation."
+ },
+ {
+  "id": "V13-same-grey",
+  "blindAnswer": "Neither, they are the same grey.",
+  "otherAnswers": ["The one on the light background looks darker (the trap answer)"],
+  "firstImpression": "Works, but third 'equal' illusion in the batch (with V06, V07). The pt wording 'cada um com coisas diferentes à sua volta' is a little vague; 'com um fundo diferente' would be clearer."
+ }
+]

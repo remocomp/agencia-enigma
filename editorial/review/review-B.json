@@ -1,0 +1,334 @@
+[
+ {
+  "id": "L36-north-pole-bear",
+  "blindMatched": true,
+  "flaws": ["Very well-known classic, so originality is low; a sharp kid may already know it.", "Pedantic only: polar bears rarely reach the exact pole and their fur is not truly white; not a problem at this age."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Solid two-step deduction; both languages clean, title and sticker safe."
+ },
+ {
+  "id": "L37-ducks-in-a-row",
+  "blindMatched": true,
+  "flaws": ["Hint 1 ('the same duck can count more than once') is close to the whole trick, but still leaves the arrangement to find."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "'Número mais pequeno' makes three the single answer; nice trap toward five."
+ },
+ {
+  "id": "L38-not-twins",
+  "blindMatched": true,
+  "flaws": ["pt: 'Nasceram no mesmo dia, do mesmo ano, e da mesma mãe' has awkward commas and reads oddly aloud.", "Quadruplets or more also fit; should be in alts."],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "O Tiago e o Rui são irmãos. Nasceram no mesmo dia do mesmo ano e são filhos da mesma mãe. Mas quando alguém lhes pergunta se são gémeos, respondem sempre que não. E estão a dizer a verdade. Como é possível?",
+    "he": "איתי ויואב אחים. הם נולדו באותו יום, באותה שנה, לאותה אמא. אבל כששואלים אותם אם הם תאומים, הם תמיד עונים שלא. והם אומרים את האמת. איך זה ייתכן?"
+   },
+   "alts": [{"pt": "São quadrigémeos, ou ainda mais irmãos nascidos juntos.", "he": "הם רביעייה, או אפילו יותר אחים שנולדו ביחד."}]
+  },
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Good classic; smoother pt sentence and quadruplets accepted."
+ },
+ {
+  "id": "L39-twins-two-years",
+  "blindMatched": true,
+  "flaws": ["Hint 2 (midnight countdown night) is very strong, but still leaves the last step."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 9, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.8,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Same hospital rules out time zones; satisfying aha, bonus that birthdays differ too."
+ },
+ {
+  "id": "L40-shirts-drying",
+  "blindMatched": true,
+  "flaws": ["he: 'כמה זמן לוקח לשלוש להתייבש?' is unnatural; spoken Hebrew says 'לשלושתן'.", "Well-known trap; a clever 9 year old may have seen it."],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "A mãe do Rui estende uma t-shirt molhada ao sol, e ela demora uma hora a secar. No dia seguinte, estende três t-shirts iguais, lado a lado e sem se tocarem, no mesmo estendal e com o mesmo sol. Quanto tempo demoram as três a secar?",
+    "he": "אמא של יואב תולה חולצה רטובה בשמש, והיא מתייבשת תוך שעה. למחרת היא תולה שלוש חולצות זהות, אחת ליד השנייה בלי שייגעו, על אותו חבל ובאותה שמש. כמה זמן לוקח לשלושתן להתייבש?"
+   }
+  },
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 10, "age": 10, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Clean intuition trap; 'sem se tocarem' closes the loophole. Hebrew wording smoothed."
+ },
+ {
+  "id": "L42-butcher-weighs",
+  "blindMatched": true,
+  "flaws": ["The misdirection does not survive translation: in European Portuguese body weight is asked with 'Quanto pesa?', so 'O que é que ele pesa?' reads directly as 'what does he put on the scale' and the trick is visible at once. Same in Hebrew: weight is 'כמה הוא שוקל', so 'מה הוא שוקל' telegraphs the answer.", "he: 'מה הוא שוקל' also means 'what is he considering', a second unintended reading.", "Hint 1 states the trick outright. Low surprise; feels like a joke more than a riddle."],
+  "verdict": "reject",
+  "scores": {"validity": 8, "fairness": 8, "surprise": 5, "originality": 6, "clarity": 7, "age": 8, "satisfaction": 6},
+  "overall": 7.4,
+  "pass": {"logic": true, "fairness": true, "translation": false},
+  "note": "English-only misdirection ('What does he weigh?'); in pt and he the question gives the trick away."
+ },
+ {
+  "id": "L43-three-days-no-names",
+  "blindMatched": true,
+  "flaws": ["pt 'três dias seguidos, um a seguir ao outro' is redundant, harmless read aloud.", "Hint 2 leaves only a trivial last step."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 7, "originality": 7, "clarity": 9, "age": 10, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Alts cover the other consecutive trios; 'sem números' works especially well in Hebrew."
+ },
+ {
+  "id": "L44-driver-on-foot",
+  "blindMatched": true,
+  "flaws": ["pt 'no sentido proibido' asserts the direction is forbidden; for a pedestrian it is not, so a pedantic reader can say the question contradicts the answer. 'Contra o sentido do trânsito' is true for both readings (Hebrew 'נגד כיוון התנועה' already does this).", "Title repeats 'sentido proibido'; align it with the new wording."],
+  "verdict": "fix",
+  "fix": {
+   "title": {"pt": "Contra o trânsito", "he": "נגד הכיוון"},
+   "q": {
+    "pt": "Um camionista vai por uma rua de sentido único, contra o sentido do trânsito. Um polícia está na esquina, a trabalhar, e vê tudo com atenção. Mas não faz nada e não lhe diz uma única palavra. Porquê?",
+    "he": "נהג משאית עובר ברחוב חד-סטרי, נגד כיוון התנועה. שוטר עומד בפינה, באמצע העבודה, ורואה הכול. אבל הוא לא עושה כלום ולא אומר לו אף מילה. למה?"
+   }
+  },
+  "scores": {"validity": 9, "fairness": 9, "surprise": 9, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Strong false-assumption riddle; 'a trabalhar' blocks the off-duty escape."
+ },
+ {
+  "id": "L45-charcoal",
+  "blindMatched": true,
+  "flaws": ["Sticker 🎨 is unrelated (fine, does not leak, but could hint 'art charcoal').", "Fairly easy for a Portuguese kid used to churrascos."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 7, "originality": 8, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Correct science (black, glowing red, grey ash); nice local hints in each language."
+ },
+ {
+  "id": "L46-comb",
+  "blindMatched": true,
+  "flaws": ["Easy (level 1 fits). Hairbrush is a weak alternative, excluded because brushes have bristles not teeth."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 10, "surprise": 7, "originality": 7, "clarity": 10, "age": 10, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Cute warm-up; the dentist line adds charm. Gender agrees in both languages."
+ },
+ {
+  "id": "L47-darkness",
+  "blindMatched": true,
+  "flaws": ["A kid may answer 'a noite'; it is close but weaker. The exclusions for fog and smoke are well chosen."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Good inversion riddle; alts already accept 'o escuro'."
+ },
+ {
+  "id": "L48-your-name",
+  "blindMatched": true,
+  "flaws": ["Very famous riddle; originality low."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 10, "satisfaction": 9},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Classic, still satisfying for a kid who has not heard it."
+ },
+ {
+  "id": "L49-map",
+  "blindMatched": true,
+  "flaws": ["he hint 2 'אני יכולה לעזור' uses feminine and narrows to feminine nouns (מפה), while the question carefully stays gender-neutral."],
+  "verdict": "fix",
+  "fix": {
+   "hints": [
+    {"pt": "Tenho tudo isso, mas em ponto pequenino e desenhado.", "he": "יש בי את כל זה, אבל קטן קטן ומצויר."},
+    {"pt": "Se te perderes numa viagem, posso ajudar-te a encontrar o caminho.", "he": "אם תלך לאיבוד בטיול, אפשר להיעזר בי כדי למצוא את הדרך."}
+   ]
+  },
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Folding plus classroom wall pins it to a map; Hebrew hint made gender-neutral."
+ },
+ {
+  "id": "L50-light",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Fair; sound and smell excluded by the clues, science fine at this level."
+ },
+ {
+  "id": "L51-floating-ladder",
+  "blindMatched": true,
+  "flaws": ["pt 'pende' is literary for a 9 year old; 'está pendurada' is the everyday form.", "Pedantic only: a boat aground at low tide would not rise; 'no porto' implies afloat."],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Um barco está no porto. Do lado do barco está pendurada uma escada de corda, e o degrau mais baixo toca mesmo na água. Os degraus estão a vinte centímetros uns dos outros. Com a maré, a água sobe meio metro. Quantos degraus ficam debaixo de água?",
+    "he": "סירה עומדת בנמל. מהצד של הסירה תלוי סולם חבלים, והשלב הכי נמוך שלו בדיוק נוגע במים. בין כל שלב לשלב יש עשרים סנטימטר. בגלל הגאות, המים עולים בחצי מטר. כמה שלבים נמצאים עכשיו מתחת למים?"
+   }
+  },
+  "scores": {"validity": 9, "fairness": 9, "surprise": 9, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.8,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Great arithmetic trap (2.5 rungs) with a real physics idea."
+ },
+ {
+  "id": "L52-before-everest",
+  "blindMatched": true,
+  "flaws": ["A sharp kid may object 'before the Himalayas existed, another mountain was highest'; the question is about discovery, and the why covers 'milhões de anos'.", "Locals always knew the mountain; the why correctly reframes it as finding out it was the highest."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Clean careful-reading trick; explanation is accurate."
+ },
+ {
+  "id": "L53-cake-three-cuts",
+  "blindMatched": true,
+  "flaws": ["Hint 2 ('como uma sanduíche') is close to the answer but still leaves combining the cuts.", "he answer 'לרוחב' is slightly ambiguous for a cake; acceptable with 'באמצע הגובה'."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 9, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.8,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Unique solution (three vertical cuts give at most 7 pieces); 'alto' is a fair clue."
+ },
+ {
+  "id": "L55-baby-cant-speak",
+  "blindMatched": true,
+  "flaws": ["'Daqui a uns anos vai falar muito bem' makes it fairly easy."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Good localisation (Lisboa / Tel Aviv); the padding misdirects well."
+ },
+ {
+  "id": "L59-handrail",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 8, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "'Agarram-se a ele' rules out stairs and carpet; gender agrees in both languages."
+ },
+ {
+  "id": "L66-melted-snowman",
+  "blindMatched": true,
+  "flaws": ["Far too obvious: carrot, scarf, hat and two black stones after snow is the snowman kit, recognised in seconds with no misdirection.", "Hint 1 adds a fact not in the question ('postas ali juntas de propósito')."],
+  "verdict": "reject",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 4, "originality": 6, "clarity": 9, "age": 9, "satisfaction": 6},
+  "overall": 7.2,
+  "pass": {"logic": true, "fairness": false, "translation": true},
+  "note": "No trick to discover; the clue list spells out the answer."
+ },
+ {
+  "id": "N01-silence",
+  "blindMatched": true,
+  "flaws": ["Very famous riddle.", "Shares a broad theme with N02 (something abstract undone by speaking), though the tricks differ."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "'Quebrar o silêncio' and 'לשבור את השקט' are both natural idioms, so it works in both languages."
+ },
+ {
+  "id": "N02-secret",
+  "blindMatched": true,
+  "flaws": ["'Surpresa' fits as well, but it is already in alts.", "he 'לספר אותי' is slightly awkward but acceptable.", "Close in theme to N01; worth not placing them next to each other."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 10, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Relatable for a kid; hint 2 ('não contes a ninguém, mas...') is a nice touch."
+ },
+ {
+  "id": "N03-echo",
+  "blindMatched": true,
+  "flaws": ["Easy: 'montanhas' and 'gruta' almost give it away."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 10, "surprise": 7, "originality": 6, "clarity": 10, "age": 10, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Clean, correct science; fine as an easy one."
+ },
+ {
+  "id": "N04-candle",
+  "blindMatched": true,
+  "flaws": ["pt feminine persona (nova, alta, velha) narrows to feminine nouns; unavoidable in a first-person riddle and doesn't give the answer away."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 10, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Classic with a strong 'sopro' clue; gender consistent in each language."
+ },
+ {
+  "id": "N05-tomorrow",
+  "blindMatched": true,
+  "flaws": ["Hint 2 ('Sou um dia... passo a chamar-me hoje') leaves only a very small last step."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Nice paradox; 'o futuro' already accepted in alts."
+ },
+ {
+  "id": "N06-coin-in-bottle",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 9, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "The rules nicely leave one loophole; physically realistic."
+ },
+ {
+  "id": "N07-stopped-clock",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 9, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 9.0,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Math checks: 720 minutes of drift is about 720 days, so 'quase dois anos' is right; analog 12h clock is specified."
+ },
+ {
+  "id": "N08-back-to-back",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Mirrors and different floors excluded; single clean answer."
+ },
+ {
+  "id": "N09-pencil-against-wall",
+  "blindMatched": true,
+  "flaws": ["Pedantic objection: a pencil lying along a wall can still be jumped lengthwise, parallel to the wall. Acceptable because 'saltar por cima' normally means crossing it, and the why defines it that way; the corner alt is sturdier."],
+  "verdict": "pass",
+  "scores": {"validity": 8, "fairness": 9, "surprise": 9, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "'Sem nada por cima' cleverly rules out the low-ceiling escape; corner accepted as alt."
+ },
+ {
+  "id": "N10-eighty-minutes",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 9, "originality": 8, "clarity": 9, "age": 10, "satisfaction": 9},
+  "overall": 8.8,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "False-premise question works well read aloud; hints are well graded."
+ }
+]

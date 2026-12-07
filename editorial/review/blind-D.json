@@ -1,0 +1,182 @@
+[
+ {
+  "id": "G01-dark-drawer-socks",
+  "pt": "Numa gaveta há 10 meias pretas e 10 meias brancas, todas misturadas. A luz está apagada e não vês nada. Quantas meias tens de tirar, no mínimo, para teres a certeza de que ficas com duas da mesma cor?",
+  "he": "במגירה יש 10 גרביים שחורים ו־10 גרביים לבנים, כולם מעורבבים. האור כבוי ואתה לא רואה כלום. כמה גרביים אתה צריך להוציא לפחות, כדי להיות בטוח שיש לך שניים באותו צבע?"
+ },
+ {
+  "id": "G02-tower-clock-strikes",
+  "pt": "Às seis horas, o relógio da torre dá 6 badaladas. Da primeira à última badalada passam 5 segundos, e o espaço entre badaladas é sempre igual. Ao meio-dia dá 12 badaladas. Quanto tempo passa, então, da primeira à última?",
+  "he": "בשעה שש, שעון המגדל מצלצל 6 צלצולים. מהצלצול הראשון עד האחרון עוברות 5 שניות, וההפסקה בין הצלצולים תמיד שווה. בשתים עשרה בצהריים הוא מצלצל 12 צלצולים. כמה זמן עובר אז מהצלצול הראשון עד האחרון?"
+ },
+ {
+  "id": "G03-only-child-photo",
+  "pt": "O Pedro não tem irmãos nem irmãs. Ele olha para a fotografia de um homem e diz: «O pai deste homem é o filho do meu pai.» Quem é o homem da fotografia?",
+  "he": "לגיל אין אחים ואין אחיות. הוא מסתכל על תמונה של איש ואומר: \"אבא של האיש הזה הוא הבן של אבא שלי.\" מי האיש בתמונה?"
+ },
+ {
+  "id": "G04-river-dog-goat-cabbage",
+  "pt": "Um agricultor tem de levar um cão, uma cabra e uma couve para o outro lado do rio. O barco só leva o agricultor e mais uma coisa. Se ficarem sozinhos sem ele, o cão assusta a cabra e a cabra come a couve. O cão não liga à couve. Como é que ele passa tudo?",
+  "he": "חקלאי צריך להעביר כלב, עז וכרוב לצד השני של הנהר. בסירה יש מקום רק לחקלאי ועוד דבר אחד. אם הם נשארים לבד בלעדיו, הכלב מפחיד את העז והעז אוכלת את הכרוב. לכלב לא אכפת מהכרוב. איך הוא מעביר את הכול?"
+ },
+ {
+  "id": "G05-jugs-four-litres",
+  "pt": "Tens uma torneira, um jarro de 3 litros e um jarro de 5 litros. Os jarros não têm marcas. Podes enchê-los, despejá-los no lava-loiça e passar água de um para o outro. Como consegues ficar com exatamente 4 litros num jarro?",
+  "he": "יש לך ברז, כד של 3 ליטר וכד של 5 ליטר. אין על הכדים שום סימנים. מותר למלא אותם, לשפוך אותם לכיור ולמזוג מים מכד לכד. איך תשיג בדיוק 4 ליטר בכד אחד?"
+ },
+ {
+  "id": "G06-nine-marbles-two-weighings",
+  "pt": "Tens 9 berlindes que parecem iguais, mas um deles é um pouco mais pesado. Tens uma balança de dois pratos, sem pesos. Só a podes usar duas vezes. Como descobres o berlinde pesado?",
+  "he": "יש לך 9 גולות שנראות אותו דבר, אבל אחת מהן קצת יותר כבדה. יש לך מאזניים עם שתי כפות, בלי משקולות. מותר לך להשתמש בהם רק פעמיים. איך תמצא את הגולה הכבדה?"
+ },
+ {
+  "id": "G07-three-coins-one-weighing",
+  "pt": "Tens 3 moedas que parecem iguais, mas uma é falsa e pesa um pouco menos. Tens uma balança de dois pratos e só a podes usar uma vez. Como descobres a moeda falsa?",
+  "he": "יש לך 3 מטבעות שנראים אותו דבר, אבל אחד מהם מזויף והוא קצת יותר קל. יש לך מאזניים עם שתי כפות, ומותר לך לשקול רק פעם אחת. איך תמצא את המטבע המזויף?"
+ },
+ {
+  "id": "G08-snail-in-the-well",
+  "pt": "Um caracol está no fundo de um poço com 10 metros de altura. Durante o dia sobe 3 metros. Durante a noite escorrega 2 metros. Assim que chega lá acima, sai do poço. Em que dia é que sai?",
+  "he": "שבלול נמצא בתחתית של באר בעומק 10 מטרים. במשך היום הוא מטפס 3 מטרים. במשך הלילה הוא מחליק 2 מטרים למטה. ברגע שהוא מגיע למעלה, הוא יוצא מהבאר. באיזה יום הוא יוצא?"
+ },
+ {
+  "id": "G09-water-lilies-half",
+  "pt": "Num lago há uma mancha de nenúfares que fica com o dobro do tamanho todos os dias. Ao fim de 30 dias, o lago está todo coberto. Em que dia é que o lago estava coberto até metade?",
+  "he": "באגם יש כתם של שושני מים, והוא גדל פי שניים כל יום. אחרי 30 יום כל האגם מכוסה. באיזה יום חצי מהאגם היה מכוסה?"
+ },
+ {
+  "id": "G10-notebook-and-pencil",
+  "pt": "Um caderno e um lápis custam, juntos, 1 euro e 10 cêntimos. O caderno custa mais 1 euro do que o lápis. Quanto custa o lápis?",
+  "he": "מחברת ועיפרון עולים ביחד 1 אירו ו־10 סנט. המחברת עולה 1 אירו יותר מהעיפרון. כמה עולה העיפרון?"
+ },
+ {
+  "id": "G11-elves-wrapping-presents",
+  "pt": "Cinco duendes embrulham cinco presentes em cinco minutos. Todos trabalham sempre ao mesmo ritmo. Quantos duendes são precisos para embrulhar 100 presentes em 100 minutos?",
+  "he": "חמישה גמדים עוטפים חמש מתנות בחמש דקות. כולם עובדים תמיד באותו קצב. כמה גמדים צריך כדי לעטוף 100 מתנות ב־100 דקות?"
+ },
+ {
+  "id": "G12-sawing-the-log",
+  "pt": "O avô demora 2 minutos a fazer um corte num tronco. Ele faz um corte de cada vez e nunca põe pedaços uns em cima dos outros. Quanto tempo demora a cortar o tronco em 5 pedaços?",
+  "he": "לסבא לוקח 2 דקות לנסר בול עץ פעם אחת. הוא מנסר כל פעם במקום אחד, ואף פעם לא שם חתיכות אחת על השנייה. כמה זמן ייקח לו לחתוך את הבול ל־5 חתיכות?"
+ },
+ {
+  "id": "G13-sister-half-age",
+  "pt": "O tio Rui diz: «Quando eu tinha 6 anos, a minha irmã tinha metade da minha idade. Agora tenho 40 anos.» Quantos anos tem agora a irmã dele?",
+  "he": "הדוד איתי אומר: \"כשהייתי בן 6, אחותי הייתה בדיוק בחצי מהגיל שלי. עכשיו אני בן 40.\" בת כמה אחותו עכשיו?"
+ },
+ {
+  "id": "G14-sum-equals-product",
+  "pt": "Que três números inteiros diferentes, todos maiores do que zero, dão o mesmo resultado quando os somas e quando os multiplicas?",
+  "he": "אילו שלושה מספרים שלמים שונים, כולם גדולים מאפס, נותנים אותה תוצאה כשמחברים אותם וכשכופלים אותם?"
+ },
+ {
+  "id": "G15-eight-eights-make-1000",
+  "pt": "Escreve o algarismo 8 exatamente oito vezes. Podes pôr oitos lado a lado para fazer números como 88 ou 888, e só podes usar o sinal de mais. Como chegas a 1000?",
+  "he": "תכתוב את הספרה 8 בדיוק שמונה פעמים. מותר לכתוב כמה ספרות 8 צמודות, כדי ליצור מספרים כמו 88 או 888, ומותר להשתמש רק בפלוס. איך תגיע ל־1000?"
+ },
+ {
+  "id": "G16-birthday-at-new-year",
+  "pt": "A Leonor diz: «Anteontem eu tinha 9 anos, e para o ano vou fazer 12.» Ela está a dizer a verdade. Em que dia do ano disse isto, e quando faz ela anos?",
+  "he": "מאיה אומרת: \"שלשום הייתי בת 9, ובשנה הבאה יהיה לי יום הולדת 12.\" היא אומרת את האמת. באיזה יום בשנה היא אמרה את זה, ומתי יום ההולדת שלה?"
+ },
+ {
+  "id": "G17-leap-day-birthdays",
+  "pt": "A Marta nasceu a 29 de fevereiro de 2012. Esse dia só existe de quatro em quatro anos. Quantos dias 29 de fevereiro houve depois do dia em que ela nasceu, até ao dia em que fez 12 anos, contando esse dia?",
+  "he": "תמר נולדה ב־29 בפברואר 2012. היום הזה קיים רק פעם בארבע שנים. כמה ימי 29 בפברואר היו אחרי היום שבו היא נולדה, עד היום שבו היא חגגה 12, כולל היום הזה?"
+ },
+ {
+  "id": "G18-island-i-am-a-liar",
+  "pt": "Numa ilha, cada pessoa ou diz sempre a verdade ou mente sempre. Um habitante da ilha olha para ti e diz: «Eu sou mentiroso.» Isto pode acontecer?",
+  "he": "באי מסוים, כל אחד או תמיד אומר אמת או תמיד משקר. אחד מתושבי האי מסתכל עליך ואומר: \"אני שקרן.\" זה יכול לקרות?"
+ },
+ {
+  "id": "G19-bridge-and-torch",
+  "pt": "De noite, quatro pessoas têm de atravessar uma ponte. Só há uma lanterna e ninguém atravessa sem ela. Passam no máximo duas de cada vez, ao ritmo da mais lenta. O Rui demora 1 minuto, a Inês 2, o Tiago 5 e o avô 10. Qual é o tempo mínimo para passarem todos?",
+  "he": "בלילה, ארבעה אנשים צריכים לעבור גשר. יש רק פנס אחד, ואף אחד לא עובר בלי הפנס. עוברים לכל היותר שניים בכל פעם, בקצב של האיטי מביניהם. לאיתי לוקח דקה אחת, לנועה 2, ליואב 5 ולסבא 10. מה הזמן הכי קצר שבו כולם יכולים לעבור?"
+ },
+ {
+  "id": "G20-as-many-brothers-as-sisters",
+  "pt": "O Rui diz: «Tenho tantos irmãos como irmãs.» A irmã dele, a Inês, diz: «Eu tenho o dobro de irmãos do que de irmãs.» Quantos rapazes e quantas raparigas há nesta família?",
+  "he": "איתי אומר: \"יש לי אותו מספר של אחים ושל אחיות.\" אחותו נועה אומרת: \"יש לי פי שניים אחים מאשר אחיות.\" כמה בנים וכמה בנות יש במשפחה הזאת?"
+ },
+ {
+  "id": "G21-handshakes",
+  "pt": "Quatro amigos encontram-se no parque. Cada um aperta a mão a cada um dos outros, uma vez só. Quantos apertos de mão há ao todo?",
+  "he": "ארבעה חברים נפגשים בפארק. כל אחד לוחץ יד לכל אחד מהאחרים, רק פעם אחת. כמה לחיצות ידיים יש בסך הכול?"
+ },
+ {
+  "id": "G22-day-after-tomorrow",
+  "pt": "Se anteontem foi sábado, que dia da semana vai ser depois de amanhã?",
+  "he": "אם שלשום היה יום שבת, איזה יום בשבוע יהיה מחרתיים?"
+ },
+ {
+  "id": "G23-heads-and-legs",
+  "pt": "Num quintal há galinhas e coelhos. Contei 10 cabeças e 28 patas. Quantas galinhas e quantos coelhos há no quintal?",
+  "he": "בחצר יש תרנגולות וארנבים. ספרתי 10 ראשים ו־28 רגליים. כמה תרנגולות וכמה ארנבים יש בחצר?"
+ },
+ {
+  "id": "G24-stairs-to-sixth-floor",
+  "pt": "A Leonor sobe a pé do primeiro andar ao terceiro andar em 30 segundos. Todos os andares têm a mesma altura e ela sobe sempre ao mesmo ritmo. Quanto tempo demora do primeiro andar ao sexto andar?",
+  "he": "מאיה עולה ברגל מהקומה הראשונה לקומה השלישית ב־30 שניות. כל הקומות באותו גובה, והיא עולה תמיד באותו קצב. כמה זמן ייקח לה לעלות מהקומה הראשונה לקומה השישית?"
+ },
+ {
+  "id": "G25-coin-has-no-memory",
+  "pt": "Atiras uma moeda normal ao ar cinco vezes, e sai sempre cara. Agora vais atirá-la mais uma vez. O que é mais provável desta vez: cara, coroa, ou é igual?",
+  "he": "אתה זורק מטבע רגיל חמש פעמים, ובכל הפעמים יוצא עץ. עכשיו אתה זורק אותו עוד פעם. מה יותר סביר הפעם: עץ, פלי, או שזה שווה?"
+ },
+ {
+  "id": "G26-three-pancakes",
+  "pt": "Na frigideira só cabem duas panquecas de cada vez. Cada lado de uma panqueca demora 1 minuto a fazer. Queres fazer 3 panquecas, dos dois lados. Virar e trocar panquecas não demora nada. Qual é o tempo mínimo?",
+  "he": "במחבת יש מקום רק לשני פנקייקים בכל פעם. כל צד של פנקייק לוקח דקה אחת. אתה רוצה להכין 3 פנקייקים, משני הצדדים. להפוך ולהחליף פנקייקים לא לוקח זמן בכלל. מה הזמן הכי קצר?"
+ },
+ {
+  "id": "G27-ice-cream-queue",
+  "pt": "Cinco amigos estão numa fila para os gelados. A Inês está no meio da fila. O Rui não é o primeiro nem o último. A Leonor está à frente da Inês. A Marta está logo atrás do Tiago. Qual é a ordem da fila, do primeiro ao último?",
+  "he": "חמישה חברים עומדים בתור לגלידה. נועה עומדת באמצע התור. איתי לא ראשון ולא אחרון. מאיה עומדת לפני נועה. תמר עומדת מיד אחרי יואב. מה הסדר בתור, מהראשון עד האחרון?"
+ },
+ {
+  "id": "G29-twice-as-old",
+  "pt": "O primo Tiago diz: «Daqui a 2 anos, vou ter o dobro da idade que tinha há 5 anos.» Quantos anos tem o Tiago agora?",
+  "he": "בן הדוד יואב אומר: \"בעוד שנתיים, הגיל שלי יהיה פי שניים מהגיל שהיה לי לפני 5 שנים.\" בן כמה יואב עכשיו?"
+ },
+ {
+  "id": "G30-three-wrong-labels",
+  "pt": "Há três caixas fechadas: uma só com maçãs, uma só com bananas e uma com maçãs e bananas. As etiquetas dizem «maçãs», «bananas» e «maçãs e bananas», mas nenhuma está certa. Podes tirar uma fruta de uma caixa, sem espreitar. De que caixa tiras, para depois acertares todas as etiquetas?",
+  "he": "יש שלוש קופסאות סגורות: באחת יש רק תפוחים, בשנייה רק בננות, ובשלישית תפוחים ובננות. על הקופסאות כתוב \"תפוחים\", \"בננות\" ו\"תפוחים ובננות\", אבל אף שלט לא נכון. מותר לך להוציא פרי אחד מקופסה אחת, בלי להציץ. מאיזו קופסה תוציא, כדי לתקן אחר כך את כל השלטים?"
+ },
+ {
+  "id": "G31-flip-two-cups",
+  "pt": "Em cima da mesa há três copos: dois de boca para cima e um de boca para baixo. Em cada jogada tens de virar exatamente dois copos diferentes. Consegues, com as jogadas que quiseres, deixar os três copos de boca para cima?",
+  "he": "על השולחן יש שלוש כוסות: שתיים עם הפה למעלה ואחת עם הפה למטה. בכל תור אתה חייב להפוך בדיוק שתי כוסות שונות. אתה יכול, בכמה תורות שתרצה, לגרום לכך ששלוש הכוסות יהיו עם הפה למעלה?"
+ },
+ {
+  "id": "G32-knockout-tournament",
+  "pt": "Num torneio de futebol entram 25 equipas. Em cada jogo, quem perde vai para casa e quem ganha continua. Não há empates. Se numa ronda uma equipa ficar sem adversário, passa à ronda seguinte sem jogar. Quantos jogos são precisos até haver um campeão?",
+  "he": "בטורניר כדורגל משתתפות 25 קבוצות. בכל משחק, הקבוצה שמפסידה הולכת הביתה והקבוצה שמנצחת ממשיכה. אין תיקו. אם בסיבוב מסוים לקבוצה אין יריבה, היא עולה לסיבוב הבא בלי לשחק. כמה משחקים צריך עד שיש אלופה?"
+ },
+ {
+  "id": "G33-brick-and-a-half",
+  "pt": "Um tijolo pesa 1 quilo mais meio tijolo. Quanto pesa um tijolo inteiro?",
+  "he": "לבנה שוקלת 1 קילו ועוד חצי לבנה. כמה שוקלת לבנה שלמה?"
+ },
+ {
+  "id": "G34-train-through-tunnel",
+  "pt": "Um comboio com 200 metros de comprimento entra num túnel com 200 metros. O comboio anda 200 metros por minuto. Quanto tempo passa desde que a frente do comboio entra no túnel até o último vagão sair de lá todo?",
+  "he": "רכבת באורך 200 מטרים נכנסת למנהרה באורך 200 מטרים. הרכבת נוסעת 200 מטרים בדקה. כמה זמן עובר מהרגע שהחזית של הרכבת נכנסת למנהרה ועד שהקרון האחרון יוצא ממנה לגמרי?"
+ },
+ {
+  "id": "G35-even-out-the-marbles",
+  "pt": "A Inês tem mais 6 berlindes do que o Rui. Quantos berlindes tem ela de dar ao Rui para os dois ficarem com o mesmo número?",
+  "he": "לנועה יש 6 גולות יותר מאשר לאיתי. כמה גולות היא צריכה לתת לאיתי כדי שלשניהם יהיה אותו מספר?"
+ },
+ {
+  "id": "G36-everyone-has-brother-and-sister",
+  "pt": "Numa família, cada um dos filhos, seja rapaz ou rapariga, tem pelo menos um irmão e pelo menos uma irmã. Qual é o menor número de filhos que esta família pode ter?",
+  "he": "במשפחה אחת, לכל אחד מהילדים, בן או בת, יש לפחות אח אחד ולפחות אחות אחת. מה המספר הכי קטן של ילדים שיכול להיות במשפחה הזאת?"
+ },
+ {
+  "id": "G37-folded-rope-cut",
+  "pt": "Dobras uma corda ao meio, de forma que as duas pontas fiquem juntas. Depois, com uma tesoura, dás um só corte a meio caminho entre a dobra e as pontas, cortando as duas partes ao mesmo tempo. Com quantos pedaços de corda ficas?",
+  "he": "אתה מקפל חבל לשניים, כך ששני הקצוות נפגשים. אחר כך, עם מספריים, אתה גוזר פעם אחת בדיוק באמצע בין הקיפול לקצוות, דרך שני החלקים ביחד. כמה חתיכות חבל יש לך?"
+ }
+]

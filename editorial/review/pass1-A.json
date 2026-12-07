@@ -1,0 +1,194 @@
+[
+ {
+  "id": "L02-two-dentists",
+  "blindAnswer": "The one with the crooked, damaged teeth, because he is the one who made the other dentist's teeth perfect (and the one with perfect teeth did the bad job).",
+  "otherAnswers": ["Neither: go to another village", "Pedantic: the pretty-teeth dentist may just have good genes and never needed work, and the crooked-teeth one may have refused treatment, so the teeth prove nothing"],
+  "firstImpression": "Good, satisfying aha. Wording issue in he: 'אתה צריך לטפל בשן' reads as if YOU are going to treat a tooth; better 'אתה צריך טיפול בשן' or 'צריך לטפל לך בשן'. pt 'Precisas de tratar um dente' is natural enough."
+ },
+ {
+  "id": "L03-flat-spare",
+  "blindAnswer": "The flat tyre was the spare tyre in the boot, not one of the four on the road.",
+  "otherAnswers": ["The car was carried on a tow truck or trailer", "Run-flat tyres (pedantic: these can run flat, though 100 km may be near or past their rated limit)", "The flat tyre was some other tyre being carried inside the car (bike tyre etc.)"],
+  "firstImpression": "Fair and fun once the 'no damage' clauses close the run-flat route. he: 'בלי לקפץ' is a bit odd; 'בלי לקפוץ' or 'בלי להיטלטל' reads more naturally."
+ },
+ {
+  "id": "L04-three-fishers",
+  "blindAnswer": "There were only three people: a grandfather, his son and his grandson (the middle one is both a father and a son).",
+  "otherAnswers": [],
+  "firstImpression": "Classic, well closed by 'no lost/eaten/given'. Medium for a 9 year old. Wording fine in both."
+ },
+ {
+  "id": "L05-overtake-second",
+  "blindAnswer": "Second place.",
+  "otherAnswers": [],
+  "firstImpression": "Classic quick trap (kids say first). Clean in both languages; a bit easy if he has heard it."
+ },
+ {
+  "id": "L06-overtake-last",
+  "blindAnswer": "Impossible: nobody is behind the last runner, so you cannot overtake him.",
+  "otherAnswers": ["Pedantic: if you were behind him then he was not last, you were; after passing him you'd be second-to-last relative to the field minus... i.e. the question's premise is self-contradictory"],
+  "firstImpression": "Nice follow-up to L05; 'straight 100 m' sensibly blocks lapping. Wording fine."
+ },
+ {
+  "id": "L07-day-28",
+  "blindAnswer": "All twelve months.",
+  "otherAnswers": [],
+  "firstImpression": "Good trap (kids say February). he: 'בכמה חודשים בשנה יש עשרים ושמונה בחודש' is slightly awkward; 'יש יום עשרים ושמונה' or 'יש עשרים ושמונה ימים' (but that changes the trick) - suggest 'יש יום עשרים ושמונה'."
+ },
+ {
+  "id": "L08-earth-in-hole",
+  "blindAnswer": "None: a hole is empty.",
+  "otherAnswers": ["One cubic metre (of earth that was removed), the naive answer", "Pedantic: some loose crumbs at the bottom"],
+  "firstImpression": "Classic, quick, fair. Wording fine."
+ },
+ {
+  "id": "L09-rooster-egg",
+  "blindAnswer": "Neither: roosters do not lay eggs.",
+  "otherAnswers": ["It stays balanced on the ridge / it breaks (if ignoring the trick)"],
+  "firstImpression": "Classic and fun. pt says just 'telhado' while he says 'גג משופע' - fine either way."
+ },
+ {
+  "id": "L10-electric-train-smoke",
+  "blindAnswer": "Nowhere: an electric train makes no smoke.",
+  "otherAnswers": [],
+  "firstImpression": "Classic; the word 'elétrico' gives it away for an alert reader but that's fair. Wording fine."
+ },
+ {
+  "id": "L11-feathers-iron",
+  "blindAnswer": "They weigh the same (one kilo each).",
+  "otherAnswers": ["Pedantic: on a scale in air the kilo of iron reads slightly heavier, because the bulky feathers get more buoyancy from the air"],
+  "firstImpression": "Very well known, probably too easy for a clever 9 year old. Wording fine."
+ },
+ {
+  "id": "L12-dog-into-forest",
+  "blindAnswer": "Halfway (to the middle); after that it is running out of the forest.",
+  "otherAnswers": ["Pedantic: if it does not run through the centre, it is still 'halfway along its path', not to the centre", "Pedantic: trees would stop it running straight"],
+  "firstImpression": "Nice concept but 'Até onde' is open; answer 'to the middle' is guessable only if the child gets the 'into vs out of' trick. Fine in both languages."
+ },
+ {
+  "id": "L13-one-match",
+  "blindAnswer": "The match.",
+  "otherAnswers": [],
+  "firstImpression": "Classic, quick, fun. Wording fine."
+ },
+ {
+  "id": "L14-dry-hair-rain",
+  "blindAnswer": "He is bald.",
+  "otherAnswers": [],
+  "firstImpression": "Clean, well closed. pt names him 'senhor Rui', he says 'האיש' - fine."
+ },
+ {
+  "id": "L15-two-coins",
+  "blindAnswer": "A 20-cent coin and a 10-cent coin: one of them is not a 10-cent coin (the 20), but the other one is.",
+  "otherAnswers": [],
+  "firstImpression": "Good and only answer with euro coins (1,2,5,10,20,50 c). Might be hard for a 9 year old; works best in Portugal where he knows the coins. Wording fine."
+ },
+ {
+  "id": "L16-apples-you-took",
+  "blindAnswer": "Two.",
+  "otherAnswers": ["One (naive: the one left on the table)"],
+  "firstImpression": "Classic, quick. Fine."
+ },
+ {
+  "id": "L17-all-but-nine",
+  "blindAnswer": "Nine.",
+  "otherAnswers": ["Eight (naive 17-9)"],
+  "firstImpression": "Classic trap; fine in both languages."
+ },
+ {
+  "id": "L18-four-sisters",
+  "blindAnswer": "Five: four sisters and one brother they all share.",
+  "otherAnswers": ["Eight (naive)", "Pedantic: half-siblings could break it, but 'family' implies shared"],
+  "firstImpression": "Clean, fair. Fine."
+ },
+ {
+  "id": "L19-short-man-lift",
+  "blindAnswer": "He is too short to reach the button for the 10th floor; he can reach the 6th. On rainy days he presses it with his umbrella, and when someone else is there he asks them to press it.",
+  "otherAnswers": ["He wants exercise (weak: does not explain the rain/other-person exceptions)"],
+  "firstImpression": "Classic lateral puzzle; 'muito baixinho' is a big hint, which is good for a 9 year old. Assumes buttons are in a vertical column - minor. Wording fine."
+ },
+ {
+  "id": "L20-glass-of-water",
+  "blindAnswer": "He had hiccups; the fright cured them, so he no longer needed the water.",
+  "otherAnswers": [],
+  "firstImpression": "Fun and kid-friendly; hard but the 'thank you, happy' clues make it fair. Wording fine."
+ },
+ {
+  "id": "L21-bottom-rung",
+  "blindAnswer": "He was standing on the bottom rung, so he only fell a few centimetres.",
+  "otherAnswers": [],
+  "firstImpression": "Classic, good. Wording fine in both."
+ },
+ {
+  "id": "L22-hold-left-hand",
+  "blindAnswer": "Your left hand (or left elbow).",
+  "otherAnswers": ["Your left elbow", "Your left wrist", "Your left forearm / left upper arm", "Your left thumb (arguably)"],
+  "firstImpression": "Several valid answers (left hand, elbow, wrist, forearm) - the app must accept more than one or narrow the wording. Wording otherwise fine."
+ },
+ {
+  "id": "L24-fourth-daughter",
+  "blindAnswer": "Rita (in he: Noa).",
+  "otherAnswers": ["Inverno / חורף (the naive trap answer)"],
+  "firstImpression": "Classic, good adaptation with local names. Fine."
+ },
+ {
+  "id": "L25-lorry-under-bridge",
+  "blindAnswer": "Let some air out of the tyres so the lorry sits lower.",
+  "otherAnswers": ["Load heavy things into the lorry so the suspension squashes down", "Remove/fold something on top (cab deflector, roof parts)"],
+  "firstImpression": "Good. 'Vazio' invites the 'load it with weight' answer, which is also valid. Logic quibble: if it is 2 cm taller than the passage it couldn't have got under it - 'entalado' covers it. he: 'גבוהה רק בשני סנטימטרים מדי' slightly clunky; 'גבוהה בשני סנטימטרים בלבד מהמעבר'."
+ },
+ {
+  "id": "L26-chess-three-wins",
+  "blindAnswer": "They did not only play against each other; some games were against other people.",
+  "otherAnswers": ["They each played against other opponents (or a computer) entirely"],
+  "firstImpression": "Nice, nontrivial logic: 5 games between the two would give only 5 wins, not 6. Wording fine."
+ },
+ {
+  "id": "L27-ball-comes-back",
+  "blindAnswer": "Throw it straight up; gravity brings it back down.",
+  "otherAnswers": [],
+  "firstImpression": "Classic, fair. Wording fine."
+ },
+ {
+  "id": "L28-jump-higher-than-house",
+  "blindAnswer": "Yes - a house can't jump at all.",
+  "otherAnswers": ["Pedantic: 'jump higher than the height of a house' = no"],
+  "firstImpression": "Classic pun; works in both languages but the wording leans toward 'higher than the house's height', so many kids will say 'no' and feel cheated. Acceptable as a joke riddle."
+ },
+ {
+  "id": "L30-haystacks",
+  "blindAnswer": "One (one big pile).",
+  "otherAnswers": ["Seven (naive)"],
+  "firstImpression": "Classic, fair since 'mistura tudo' in one place is stated. Fine."
+ },
+ {
+  "id": "L31-egg-yolk",
+  "blindAnswer": "Neither: the yolk is yellow.",
+  "otherAnswers": ["Pedantic: the first is grammatically correct (gema is feminine / חלמון is masculine, so 'לבן')"],
+  "firstImpression": "Fun trap; the 'Portuguese/Hebrew grammar question' framing makes the adult alternative ('the first is correct') genuinely defensible. Note he version correctly flips: first sentence 'לבן' is the grammatical one."
+ },
+ {
+  "id": "L32-towel",
+  "blindAnswer": "A towel.",
+  "otherAnswers": ["A dish cloth / tea towel", "A sponge", "Paper towel / napkin"],
+  "firstImpression": "Classic, fun. Should accept cloth/sponge variants. Wording fine."
+ },
+ {
+  "id": "L33-footprints",
+  "blindAnswer": "Footprints.",
+  "otherAnswers": ["Steps (passos / צעדים)", "Tracks / tyre tracks (rastos / עקבות)"],
+  "firstImpression": "Too easy: the sand/snow line almost gives it away. Accept 'pegadas', 'passos', 'rastos', 'עקבות', 'טביעות רגליים', 'צעדים'."
+ },
+ {
+  "id": "L34-fire",
+  "blindAnswer": "Fire.",
+  "otherAnswers": [],
+  "firstImpression": "Classic, fair, medium. Wording fine."
+ },
+ {
+  "id": "L35-barber",
+  "blindAnswer": "He is a barber: he shaves other people, not himself.",
+  "otherAnswers": ["He shaves his head or another part, not his chin"],
+  "firstImpression": "Classic. pt 'faz a barba' normally means shaving himself, which makes the trick a bit unfair; he 'מגלח' (transitive, vs reflexive 'מתגלח') actually hints at the answer. Both work."
+ }
+]

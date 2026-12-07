@@ -1,0 +1,356 @@
+[
+ {
+  "id": "D01-white-cows",
+  "blindMatched": true,
+  "flaws": ["Very well known; a clever 9 year old may already know it. Not a real flaw, since it works very well spoken aloud."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 7, "originality": 6, "clarity": 10, "age": 9, "satisfaction": 8},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Clean priming trap in both languages; good level 1 opener."
+ },
+ {
+  "id": "D02-bus-driver-eyes",
+  "blindMatched": true,
+  "flaws": ["The answer depends on the player, so any form of 'the colour of my eyes' or the child's real eye colour must count as right (the app self-check should allow it)."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 10, "satisfaction": 9},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Classic, well adapted; first sentence plainly says 'you drive' in both languages."
+ },
+ {
+  "id": "D03-moses-ark",
+  "blindMatched": true,
+  "flaws": [
+   "Needs cultural knowledge (Noah built the ark, not Moses). Most children know Noah's ark, but it is a slight stretch of the 'no trivia' rule.",
+   "Hebrew: 'תיבה' is also the word for baby Moses's basket on the Nile, so 'משה' and 'תיבה' really do go together in Hebrew. The answer 'none' still holds, and it even makes the illusion stronger, but an adult listener may object."
+  ],
+  "verdict": "pass",
+  "scores": {"validity": 8, "fairness": 8, "surprise": 9, "originality": 6, "clarity": 9, "age": 8, "satisfaction": 9},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Famous Moses illusion; the title 'Animais aos pares' is good misdirection without leaking the answer."
+ },
+ {
+  "id": "D05-month-initials",
+  "blindMatched": true,
+  "flaws": ["Hebrew: hearing 11 letter names in a row is a heavy memory load for a listener, but the pattern starts showing by the 4th or 5th letter. Check that TTS reads 'פא' as 'pe' and not 'pa'."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 8, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "The Hebrew month initials (ינואר...דצמבר) were checked and work; answer ד/D is unique."
+ },
+ {
+  "id": "D06-repeated-word",
+  "blindMatched": true,
+  "flaws": [
+   "The trick works best with a phrase the reader knows by heart. 'Lisboa na primavera' is not a set phrase for a Portuguese child, and 'טיול אל הים' is not a natural Hebrew phrase either ('טיול לים' is what people say), so the brain has less reason to skip the repeated word.",
+   "art.js already has a stronger built-in Hebrew version ('יום הולדת' / 'הולדת שמח'), but the candidate's visual.text overrides it with the weaker one. The blind picture description mixed both versions.",
+   "Hebrew version: the boy cannot read Hebrew, so in Hebrew it only works for adults (flag, not a reason to reject; the Portuguese works)."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "answer": {
+    "pt": "Diz «Era uma uma vez»: a palavra «uma» está escrita duas vezes.",
+    "he": "כתוב \"יום הולדת הולדת שמח\": המילה \"הולדת\" כתובה פעמיים."
+   },
+   "visual": {
+    "t": "repeated-word",
+    "text": {
+     "pt": ["Era uma", "uma vez"],
+     "he": ["יום הולדת", "הולדת שמח"]
+    }
+   }
+  },
+  "scores": {"validity": 9, "fairness": 8, "surprise": 9, "originality": 7, "clarity": 8, "age": 8, "satisfaction": 9},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Same trick with phrases every child knows by heart (story opening / birthday wish); the Hebrew version needs a reader, so for the boy it only works in Portuguese."
+ },
+ {
+  "id": "D07-train-stops",
+  "blindMatched": true,
+  "flaws": [
+   "Duplicate trick: it uses the same 'people get on and off a vehicle, then the question is about something else' setup as D02 (both come from the same traditional bus riddle). Once D02 has been played, D07 has no surprise left.",
+   "Small ambiguity: a child may count arriving in Porto as a stop (4). 'Pelo caminho' mostly rules it out, but alts don't cover it."
+  ],
+  "verdict": "reject",
+  "scores": {"validity": 8, "fairness": 8, "surprise": 5, "originality": 4, "clarity": 8, "age": 9, "satisfaction": 6},
+  "overall": 6.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Same bus/train counting distraction as D02; keep D02 only."
+ },
+ {
+  "id": "D08-cat-names",
+  "blindMatched": true,
+  "flaws": ["Far too obvious: the question says outright that Tigre is 'todo preto, do nariz à ponta da cauda', then asks for the black cat. The names barely pull the wrong way (unlike the real priming in D01), so there is no moment of surprise and no 'aha'."],
+  "verdict": "reject",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 4, "originality": 7, "clarity": 9, "age": 7, "satisfaction": 5},
+  "overall": 6.8,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Correct but no real trap; a clever 9 year old answers in one second with no 'aha'."
+ },
+ {
+  "id": "D09-ten-hands",
+  "blindMatched": true,
+  "flaws": ["Hint 2 ('Dez mãos não são dez pessoas') nearly gives the answer away, which is acceptable for a strong hint."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Quick spoken trap; '10 fingers on two hands' primes 100 well in both languages."
+ },
+ {
+  "id": "D10-painter-nines",
+  "blindMatched": true,
+  "flaws": ["The 'why' explains the 10 trap but not the also common wrong answer 19 (counting 99 only once). Minor."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 8, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "20 verified (10 units + 10 tens, 99 counted twice); good systematic-search puzzle."
+ },
+ {
+  "id": "D11-impossible-race",
+  "blindMatched": true,
+  "flaws": ["The answer is 'impossible', so a child who says 'someone is lying / got it wrong' is just as right. Alts should accept it."],
+  "verdict": "fix",
+  "fix": {
+   "alts": [
+    {"pt": "Alguém se enganou ou está a mentir: a corrida não pode ter sido assim.", "he": "מישהו טועה או משקר: המרוץ לא יכול היה להיות ככה."}
+   ]
+  },
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 8, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Clean circular-order contradiction; 'no ties' and 'até à árvore' close the loopholes."
+ },
+ {
+  "id": "D12-thousands-sum",
+  "blindMatched": true,
+  "flaws": ["In Portuguese the child reads the numbers on screen and can slow down, so the trap is weaker than when it is heard; it depends on the 'depressa' instruction. It is close to a mental arithmetic drill."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 8, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Classic 4090 + 10 to 5000 trap; strongest when listened to, which suits the Hebrew audio."
+ },
+ {
+  "id": "D13-meeting-point",
+  "blindMatched": true,
+  "flaws": ["Hebrew 'יוצא מליסבון באופניים' is fine, though 'על אופניים' is a little more natural. Not blocking."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "The speed details make a good red herring; local setting (Sintra) is a nice touch."
+ },
+ {
+  "id": "D14-score-before-kickoff",
+  "blindMatched": true,
+  "flaws": ["It rests on reading 'antes de o jogo começar' as describing the score, not the guessing. Some sharp kids find this kind of answer a bit of a cheat. 'Resultado' / 'תוצאה' are both used for the live score, so it works in both languages."],
+  "verdict": "pass",
+  "scores": {"validity": 8, "fairness": 8, "surprise": 9, "originality": 6, "clarity": 8, "age": 10, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Classic; a football-loving boy will want to try it on friends."
+ },
+ {
+  "id": "D15-ice-cream-queue",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 10, "surprise": 7, "originality": 6, "clarity": 10, "age": 9, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Clear counted-twice trap; gender agreement is consistent (Leonor/Maya, ילדה)."
+ },
+ {
+  "id": "D16-road-to-sintra",
+  "blindMatched": true,
+  "flaws": [
+   "'Vinha de lá' removes the classic St Ives ambiguity (good for validity) but also makes it fairly easy.",
+   "'Quantos iam' could be heard as 'how many cats', which gives 0. That's a weak alternative, since the answer 'only me' covers it."
+  ],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 9, "satisfaction": 8},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Nice local St Ives; the 3 x 3 multiplication is a good distraction."
+ },
+ {
+  "id": "V01-squares-3x3",
+  "blindMatched": true,
+  "flaws": ["Duplicate trick with V02: both are 'count shapes of every size in a subdivided figure, don't forget the middle size'. V02 is the richer one (upside-down triangles too), so only one should survive."],
+  "verdict": "reject",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 6, "originality": 4, "clarity": 10, "age": 9, "satisfaction": 7},
+  "overall": 7.4,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Same trick as V02 (count all sizes); keep V02."
+ },
+ {
+  "id": "V02-triangles-3",
+  "blindMatched": true,
+  "flaws": ["The question says 'nove triângulos pequenos', which gives away the upside-down small ones. That's acceptable, since the challenge is the medium triangles."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 8, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "13 checked against the art.js drawing (6 up + 3 down small, 3 medium, 1 big)."
+ },
+ {
+  "id": "V03-gears-row",
+  "blindMatched": true,
+  "flaws": [
+   "Low surprise: once you know gears alternate, it's just odd/even counting. No trap.",
+   "It uses the same principle as V04, which is the far stronger riddle (and whose hint 1 already teaches the rule)."
+  ],
+  "verdict": "reject",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 5, "originality": 5, "clarity": 10, "age": 9, "satisfaction": 6},
+  "overall": 7.2,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Correct but a parity drill; V04 covers the same gear rule with a real surprise."
+ },
+ {
+  "id": "V04-gears-ring",
+  "blindMatched": true,
+  "flaws": ["Hint 1 states the gear rule, which the child might not know. It's general physical knowledge rather than missing puzzle information, so acceptable."],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 8, "surprise": 9, "originality": 7, "clarity": 9, "age": 8, "satisfaction": 9},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Physics correct (odd ring of meshed gears locks); art.js gear spacing really does mesh."
+ },
+ {
+  "id": "V05-mirror-clock",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 7, "clarity": 9, "age": 8, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Picture matches (thick short hand right, long hand up, no numbers); 9:00 is correct."
+ },
+ {
+  "id": "V06-muller-lyer",
+  "blindMatched": true,
+  "flaws": [
+   "Direction words are ambiguous. In art.js the top line has arrowheads '<—>' whose tips point OUTWARD while the fins fold inward. The 'why' says 'quando apontam para fora, a linha parece esticar', but a child sees the top line's arrows pointing outward and that line looks SHORTER. So the explanation seems to contradict the picture.",
+   "The q describes the fins in words that a listener can't map onto the picture. It's simpler to name the lines by position."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Na imagem há duas linhas retas, uma em cima e outra em baixo, cada uma com pontinhas diferentes nas pontas. Qual das duas linhas é mais comprida?",
+    "he": "בתמונה יש שני קווים ישרים, אחד למעלה ואחד למטה, ולכל אחד יש קצוות קטנים אחרים בצדדים. איזה מהשניים ארוך יותר?"
+   },
+   "why": {
+    "pt": "As pontinhas enganam o cérebro. Na linha de baixo, as pontinhas abertas para fora fazem-na parecer mais comprida. Na de cima, as setas fechadas fazem-na parecer mais curta. Mas as linhas são iguais. É uma ilusão de ótica famosa: mesmo depois de saberes, continuas a vê-las diferentes!",
+    "he": "הקצוות הקטנים מבלבלים את המוח. בקו התחתון, הקצוות הפתוחים החוצה גורמים לו להיראות ארוך יותר. בקו העליון, החצים הסגורים גורמים לו להיראות קצר יותר. אבל הקווים שווים. זו אשליה אופטית מפורסמת: גם אחרי שאתה יודע, אתה ממשיך לראות אותם שונים!"
+   }
+  },
+  "scores": {"validity": 10, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Keep as the single 'they are equal' illusion of the batch; fix the inward/outward wording to match the drawing."
+ },
+ {
+  "id": "V07-ebbinghaus",
+  "blindMatched": true,
+  "flaws": [
+   "Duplicate trick with V06 (and V13): context makes two equal things look different, the question asks 'which is bigger', and the answer is 'neither'. After one of these the child just answers 'iguais' and the surprise is gone.",
+   "Art: in art.js the leftmost big blue circle of group A (centre x 26, radius 38) is cut off by the left edge of the picture, and group A's big circles almost touch group B's small ones."
+  ],
+  "verdict": "reject",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 5, "originality": 4, "clarity": 8, "age": 9, "satisfaction": 6},
+  "overall": 7.0,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Same 'looks different, actually equal' size illusion as V06."
+ },
+ {
+  "id": "V08-nine-dots",
+  "blindMatched": true,
+  "flaws": [
+   "The 'why' describes the mirror image of the drawn answer picture. The text starts on the top row and goes 'below the bottom corner', while nine-dots-solution starts on the bottom row and goes above the top-left corner. Read next to the answer picture ('como no desenho'), this confuses.",
+   "Pedantic: with dots as fat as drawn, a 3-line zigzag exists. It's irrelevant, since the question asks for 4."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "why": {
+    "pt": "Quase toda a gente imagina uma cerca à volta dos pontos e nunca sai dela. Mas ninguém disse isso! Segue a fila de baixo e passa para fora; sobe na diagonal até acima do canto de cima, à esquerda; desce pela coluna da esquerda; e sobe pela outra diagonal.",
+    "he": "כמעט כולם מדמיינים גדר מסביב לנקודות ולא יוצאים ממנה. אבל אף אחד לא אמר את זה! תעבור על השורה התחתונה ותמשיך החוצה, תעלה באלכסון עד מעל הפינה העליונה משמאל, תרד בטור השמאלי, ותעלה באלכסון השני."
+   }
+  },
+  "scores": {"validity": 10, "fairness": 8, "surprise": 9, "originality": 7, "clarity": 8, "age": 8, "satisfaction": 10},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "The solution polyline was checked and covers all 9 dots in 4 lines; just align the 'why' text with it."
+ },
+ {
+  "id": "V09-six-glasses",
+  "blindMatched": true,
+  "flaws": ["pt 'Como fazes para ficarem cheio, vazio, ...' is clunky: plural verb with a singular list and no subject. Moving one glass to another spot can't work (checked), so the pouring answer is unique."],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Na imagem há seis copos em fila. Os três da esquerda estão cheios de sumo e os três da direita estão vazios. Só podes tocar num copo. Como fazes para os copos ficarem assim: cheio, vazio, cheio, vazio, cheio, vazio?",
+    "he": "בתמונה יש שש כוסות בשורה. שלוש הכוסות משמאל מלאות במיץ, ושלוש הכוסות מימין ריקות. מותר לך לגעת רק בכוס אחת. איך תעשה שהכוסות יהיו ככה: מלאה, ריקה, מלאה, ריקה, מלאה, ריקה?"
+   }
+  },
+  "scores": {"validity": 10, "fairness": 9, "surprise": 9, "originality": 6, "clarity": 9, "age": 9, "satisfaction": 9},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Pour glass 2 into glass 5; the answer picture's arrow (x 96 to 264) matches."
+ },
+ {
+  "id": "V10-half-of-eight",
+  "blindMatched": true,
+  "flaws": ["Hebrew 'בקו שוכב' is understandable but childish; 'לרוחב' is more natural. Not blocking."],
+  "verdict": "pass",
+  "scores": {"validity": 9, "fairness": 9, "surprise": 8, "originality": 6, "clarity": 9, "age": 10, "satisfaction": 9},
+  "overall": 8.6,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Fun visual twist; the cut line in the answer picture (y 138) sits at the waist of the 8."
+ },
+ {
+  "id": "V11-die-bottom",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious: the question gives the rule (opposite faces add to 7), so the answer is just 7 minus 2. That's an arithmetic drill with no trap and no 'aha'.",
+   "The side faces in the picture (1 and 3) play no part."
+  ],
+  "verdict": "reject",
+  "scores": {"validity": 10, "fairness": 10, "surprise": 2, "originality": 3, "clarity": 10, "age": 7, "satisfaction": 3},
+  "overall": 5.5,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Drill, not a riddle: 7 - 2 with the rule given in the question."
+ },
+ {
+  "id": "V12-coin-roll",
+  "blindMatched": true,
+  "flaws": [
+   "answerVisual is the same coin-roll picture as the question, so it shows nothing new. It's harmless; it could be dropped or replaced by a picture that shows the figure upright at the halfway point.",
+   "Pedantic: relative to the fixed coin the rolling coin turns once, but 'voltas sobre si mesma' clearly means relative to the table, so 2 is right."
+  ],
+  "verdict": "pass",
+  "scores": {"validity": 10, "fairness": 8, "surprise": 10, "originality": 7, "clarity": 8, "age": 8, "satisfaction": 9},
+  "overall": 8.7,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Physics correct (2 turns); hint 2 (figure upright at halfway) is excellent and can be tried with real coins."
+ },
+ {
+  "id": "V13-same-grey",
+  "blindMatched": true,
+  "flaws": [
+   "Duplicate meta-answer with V06/V07: 'which one is more X? neither, they are the same'. After V06 the child answers 'iguais' without looking.",
+   "pt 'cada um com coisas diferentes à sua volta' is vague; the picture just has a dark-to-light background."
+  ],
+  "verdict": "reject",
+  "scores": {"validity": 10, "fairness": 9, "surprise": 5, "originality": 4, "clarity": 7, "age": 9, "satisfaction": 6},
+  "overall": 6.9,
+  "pass": {"logic": true, "fairness": true, "translation": true},
+  "note": "Same 'looks different, actually equal' trick as V06; if a brightness illusion is wanted instead of V06, this one could replace it."
+ }
+]

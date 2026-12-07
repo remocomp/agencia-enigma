@@ -1,0 +1,894 @@
+[
+ {
+  "id": "L02-two-dentists",
+  "blindMatched": true,
+  "flaws": [
+   "he: 'אתה צריך לטפל בשן' reads as if the boy is the one who will treat a tooth; pt 'Precisas de tratar um dente' is natural.",
+   "Pedantic: teeth can reflect genes or habits, not only the other dentist's skill; accepted convention of the classic, the question says each treats the other's teeth."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Numa aldeia só há dois dentistas, e cada um deles trata dos dentes do outro. Um tem os dentes bonitos e perfeitos. O outro tem os dentes tortos e estragados. Precisas de tratar um dente. Qual dos dois escolhes?",
+    "he": "בכפר קטן יש רק שני רופאי שיניים, וכל אחד מהם מטפל בשיניים של השני. לאחד יש שיניים יפות ומושלמות. לשני יש שיניים עקומות ומקולקלות. אתה צריך טיפול בשן. איזה רופא תבחר?"
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Strong reversal riddle; only the Hebrew patient/treater ambiguity needed fixing."
+ },
+ {
+  "id": "L03-flat-spare",
+  "blindMatched": true,
+  "flaws": [
+   "he: 'בלי לקפץ' is awkward spoken Hebrew.",
+   "Run-flat tyres and a tow truck were my other answers; 'nada se estragou: nem o pneu' and 'conduziu' close them well enough.",
+   "Some modern cars carry no spare (repair kit only), but a 9 year old in Portugal knows spare tyres; hint 2 covers it without adding facts."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "O pai da Inês conduziu o carro cem quilómetros com um pneu furado, completamente vazio. O carro andou normalmente, sem abanar, e nada se estragou: nem o pneu, nem a roda, nem o carro. Como é possível?",
+    "he": "אבא של מאיה נסע במכונית מאה קילומטר עם צמיג מפונצ'ר, ריק לגמרי מאוויר. המכונית נסעה רגיל, בלי לרעוד, ושום דבר לא נהרס: לא הצמיג, לא הגלגל ולא המכונית. איך זה יכול להיות?"
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 8,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Fair false-assumption riddle once the Hebrew wording is smoothed."
+ },
+ {
+  "id": "L04-three-fishers",
+  "blindMatched": true,
+  "flaws": [
+   "Very well known; a clever 9 year old may have heard it.",
+   "Related family-counting trick to L18 (one person in two roles vs one brother shared); different enough to keep both, but do not add more."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean classic, every escape route closed."
+ },
+ {
+  "id": "L05-overtake-second",
+  "blindMatched": true,
+  "flaws": [
+   "Very well known trick; level 1 is right."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean quick trap; pairs well before L06."
+ },
+ {
+  "id": "L06-overtake-last",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 2 almost states the answer; acceptable as the strong hint.",
+   "'Impossible' answers can feel cheap; here the reasoning is crisp and the straight 100 m closes lapping."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Works best shown after L05; logic sound in both languages."
+ },
+ {
+  "id": "L07-day-28",
+  "blindMatched": true,
+  "flaws": [
+   "he 'יש עשרים ושמונה בחודש' is colloquial but natural when spoken ('the 28th of the month')."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean; the pt 'um dia vinte e oito' removes the usual ambiguity of the classic."
+ },
+ {
+  "id": "L08-earth-in-hole",
+  "blindMatched": true,
+  "flaws": [
+   "Very well known."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean classic, numbers make a good decoy."
+ },
+ {
+  "id": "L09-rooster-egg",
+  "blindMatched": true,
+  "flaws": [
+   "Same core trick as L10 (a false premise hidden under a direction question); only one of the two should survive. Keep this one.",
+   "he adds 'משופע' (sloped) which pt does not; harmless."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Keep over L10: the premise is better hidden."
+ },
+ {
+  "id": "L10-electric-train-smoke",
+  "blindMatched": true,
+  "flaws": [
+   "Duplicate trick of L09: an impossible element hidden in the setup, then a which-direction question. Two in one pack is repetition.",
+   "The word 'elétrico' sits right next to the decoy and gives it away fast.",
+   "he why: 'לחשוב על חישובים' is odd; should be 'לחשוב על כיוונים'."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 7
+  },
+  "overall": 7.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": false
+  },
+  "note": "Duplicate of L09's trick and weaker."
+ },
+ {
+  "id": "L11-feathers-iron",
+  "blindMatched": true,
+  "flaws": [
+   "Probably the best-known trick question there is; a clever 9 year old almost surely knows it, so no surprise.",
+   "Science quibble: on a real scale in air, the kilo of feathers reads slightly less because of buoyancy, so 'pesa mais' is not strictly equal; a pedantic adult can argue iron."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 8,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 3,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 5
+  },
+  "overall": 6.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Too familiar and has a real buoyancy quibble."
+ },
+ {
+  "id": "L12-dog-into-forest",
+  "blindMatched": true,
+  "flaws": [
+   "Answer hinges on a convention about 'para dentro' / 'לתוך': running on inside the forest after the middle is still running in the forest, so 'to the other side' is defensible.",
+   "Only exactly 'halfway' if he passes through the centre; along a chord it is the middle of his path, not the middle of the forest.",
+   "Kids tend to feel cheated by this one; cannot be fixed without changing the trick."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 6,
+   "fairness": 6,
+   "surprise": 7,
+   "originality": 5,
+   "clarity": 7,
+   "age": 8,
+   "satisfaction": 6
+  },
+  "overall": 6.9,
+  "pass": {
+   "logic": false,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Semantic trick with a defensible alternative answer."
+ },
+ {
+  "id": "L13-one-match",
+  "blindMatched": true,
+  "flaws": [
+   "Well known; level 1 is right."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean classic, good decoys in both languages."
+ },
+ {
+  "id": "L14-dry-hair-rain",
+  "blindMatched": true,
+  "flaws": [
+   "'Shaved head' is an equally valid answer and should be accepted.",
+   "Hint 2 is very close to the answer; acceptable as the strong hint."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "alts": [
+    {
+     "pt": "Ele tem a cabeça rapada.",
+     "he": "הראש שלו מגולח."
+    }
+   ]
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Solid; add the shaved-head alt."
+ },
+ {
+  "id": "L15-two-coins",
+  "blindMatched": true,
+  "flaws": [
+   "Unique with euro coins (1, 2, 5, 10, 20, 50 cents): only 20 + 10 makes 30 with two coins.",
+   "Requires knowing euro coins; fine for a child in Portugal.",
+   "Needs the numeric check script per REVIEW.md before import."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Nice language-logic trick that survives translation."
+ },
+ {
+  "id": "L16-apples-you-took",
+  "blindMatched": true,
+  "flaws": [
+   "Very well known and quick."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean level 1."
+ },
+ {
+  "id": "L17-all-but-nine",
+  "blindMatched": true,
+  "flaws": [
+   "he hint 1 ends in 'חוץ מ.' which a voice cannot read naturally (dangling preposition)."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "hints": [
+    {
+     "pt": "Não faças logo a conta de tirar. Ouve outra vez a palavra menos.",
+     "he": "אל תעשה מיד חיסור. תקשיב שוב למילים: חוץ מתשע."
+    },
+    {
+     "pt": "Todas menos nove quer dizer que nove não fizeram uma coisa. Qual?",
+     "he": "כולן חוץ מתשע אומר שתשע לא עשו משהו. מה?"
+    }
+   ]
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean trap; Hebrew hint fixed for read-aloud."
+ },
+ {
+  "id": "L18-four-sisters",
+  "blindMatched": true,
+  "flaws": [
+   "Shares the family-counting flavour of L04, but the mechanism (one brother shared by all) is distinct."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean; 'filhos' and 'ילדים' both cover boys and girls."
+ },
+ {
+  "id": "L19-short-man-lift",
+  "blindMatched": true,
+  "flaws": [
+   "Assumes the buttons are in one vertical column; true of most building lifts in Portugal and Israel.",
+   "'muito baixinho' is a big clue, which is right for a 9 year old at level 4."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Every clause (down vs up, rain, other people) is explained by the answer."
+ },
+ {
+  "id": "L20-glass-of-water",
+  "blindMatched": true,
+  "flaws": [
+   "Needs the folk knowledge that a fright stops hiccups; common in both cultures.",
+   "Hint 1 ('não tinha sede') is an inference from 'sem beber a água', not a new fact."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Best mystery-flavoured item of the batch; every clue is conclusive."
+ },
+ {
+  "id": "L21-bottom-rung",
+  "blindMatched": true,
+  "flaws": [
+   "Mild injury theme (fall from a ladder) but the point is that nothing happened."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean classic."
+ },
+ {
+  "id": "L22-hold-left-hand",
+  "blindMatched": true,
+  "flaws": [
+   "Several valid answers: left hand, left elbow, left wrist, left forearm/arm. Alts cover elbow and wrist but not the arm.",
+   "Pedantic: the left hand can grip its own thumb, so 'left hand' is the least airtight answer; the alts rescue it."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "alts": [
+    {
+     "pt": "O teu cotovelo esquerdo.",
+     "he": "את המרפק השמאלי שלך."
+    },
+    {
+     "pt": "O teu pulso esquerdo.",
+     "he": "את שורש כף היד השמאלית שלך."
+    },
+    {
+     "pt": "O teu braço esquerdo.",
+     "he": "את היד השמאלית שלך, מהמרפק עד הכתף."
+    }
+   ]
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 8,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Add the arm alt so any correct body-part answer is accepted."
+ },
+ {
+  "id": "L24-fourth-daughter",
+  "blindMatched": true,
+  "flaws": [
+   "None of substance; names localised correctly (Rita / Noa)."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Seasons make a great decoy in both languages."
+ },
+ {
+  "id": "L25-lorry-under-bridge",
+  "blindMatched": true,
+  "flaws": [
+   "Adding weight is equally valid and 'vazio' invites it; already in alts.",
+   "Pedantic: lorries with air suspension can lower it; not something a 9 year old would say.",
+   "Science ok: deflating tyres lowers a lorry by a few centimetres."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Real-world clever answer, both escape routes accepted."
+ },
+ {
+  "id": "L26-chess-three-wins",
+  "blindMatched": true,
+  "flaws": [
+   "Answer overclaims: they need not have played zero games against each other; it is enough that not all games were between them (e.g. 4 together, 1 each against others).",
+   "why repeats the overclaim."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "answer": {
+    "pt": "Não jogaram só um contra o outro: também jogaram contra outras pessoas.",
+    "he": "הם לא שיחקו רק אחד נגד השני: הם שיחקו גם נגד אנשים אחרים."
+   },
+   "why": {
+    "pt": "Como são amigos, imaginamos que jogaram sempre um contra o outro. Mas então só haveria cinco vitórias, e eles têm seis! Ninguém disse isso: algumas partidas foram contra outros adversários.",
+    "he": "בגלל שהם חברים, מדמיינים שהם שיחקו כל הזמן אחד נגד השני. אבל אז היו רק חמישה ניצחונות, ולהם יש שישה! אף אחד לא אמר את זה: חלק מהמשחקים היו נגד יריבים אחרים."
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good counting trick; answer corrected to 'not only against each other'."
+ },
+ {
+  "id": "L27-ball-comes-back",
+  "blindMatched": true,
+  "flaws": [
+   "Well known and fairly easy."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean; the three restrictions close all other routes."
+ },
+ {
+  "id": "L28-jump-higher-than-house",
+  "blindMatched": true,
+  "flaws": [
+   "Pun with a groan answer: the natural reading is 'higher than the height of a house', so 'no' is the honest answer and 'yes' feels arbitrary (WRITING.md: no jokes with arbitrary answers).",
+   "'Sem trampolim e sem superpoderes' pushes even harder toward the height reading."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 6,
+   "fairness": 5,
+   "surprise": 6,
+   "originality": 4,
+   "clarity": 7,
+   "age": 8,
+   "satisfaction": 5
+  },
+  "overall": 6.0,
+  "pass": {
+   "logic": false,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Joke riddle; the expected answer 'no' is equally valid."
+ },
+ {
+  "id": "L30-haystacks",
+  "blindMatched": true,
+  "flaws": [
+   "'mistura tudo' in the question gives the answer away; without it 'seven piles in one place' would be valid, so it cannot be fixed.",
+   "Hint 2 (seven sand piles in one place) is essentially the same puzzle with the answer.",
+   "Answer is a semantic quibble rather than a real aha."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 7,
+   "fairness": 7,
+   "surprise": 5,
+   "originality": 4,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 5
+  },
+  "overall": 6.6,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Too obvious as worded, ambiguous if softened."
+ },
+ {
+  "id": "L31-egg-yolk",
+  "blindMatched": true,
+  "flaws": [
+   "pt 'Uma pergunta de português' / he 'שאלה בעברית' explicitly frames it as grammar, so 'the first one' becomes a correct answer to the question as asked. Removing the framing keeps the trick (the two sentences differ only in agreement, which already pulls toward grammar).",
+   "Title 'Teste de gramática' reinforces that defensible reading; retitled.",
+   "he: חלמון/חלבון sound similar to a listening child; acceptable, both are everyday words."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "title": {
+    "pt": "Qual está certa?",
+    "he": "איזה משפט נכון?"
+   },
+   "q": {
+    "pt": "Qual destas frases está certa? A primeira diz: a gema do ovo é branca. A segunda diz: a gema do ovo é branco.",
+    "he": "איזה משפט נכון? המשפט הראשון: החלמון של הביצה לבן. המשפט השני: החלמון של הביצה לבנה."
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Trick kept; removed the explicit grammar framing that made 'the first one' correct."
+ },
+ {
+  "id": "L32-towel",
+  "blindMatched": true,
+  "flaws": [
+   "Classic and easy; hint 2 nearly names it.",
+   "pano/guardanapo variants: 'pano da loiça' already in alts."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean level 1, works in both languages."
+ },
+ {
+  "id": "L33-footprints",
+  "blindMatched": true,
+  "flaws": [
+   "Second sentence ('na areia molhada e na neve...') gives the answer away; moved it to hint 2.",
+   "Alts should accept 'rastos' too.",
+   "pt hint 1 'muitas destas' (feminine) points at pegadas over passos; fine, both accepted."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Quanto mais fazes, mais deixas para trás. O que são?",
+    "he": "ככל שאתה עושה יותר מהם, אתה משאיר יותר מהם מאחוריך. מה הם?"
+   },
+   "hints": [
+    {
+     "pt": "Fazes muitas destas todos os dias, sem pensar nisso.",
+     "he": "אתה עושה המון כאלה כל יום, בלי לחשוב על זה."
+    },
+    {
+     "pt": "Na areia molhada da praia, vês muito bem onde ficaram.",
+     "he": "בחול רטוב בחוף הים רואים טוב מאוד איפה הם נשארו."
+    }
+   ],
+   "alts": [
+    {
+     "pt": "Passos.",
+     "he": "צעדים."
+    },
+    {
+     "pt": "Rastos.",
+     "he": "טביעות רגליים."
+    }
+   ]
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 8,
+   "surprise": 7,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic restored to its short form; giveaway sentence moved to hint 2."
+ },
+ {
+  "id": "L34-fire",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 2 ('lenha e papel, muito quente') is very strong; still leaves the naming step.",
+   "he question uses masculine 'לו/יגדל' for 'זה' while אש is feminine; this hides rather than leaks the answer. Fine."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean classic, unique answer."
+ },
+ {
+  "id": "L35-barber",
+  "blindMatched": true,
+  "flaws": [
+   "pt 'faz a barba' without complement normally means shaving oneself, which makes the trick lean on an unusual reading; hint 1 addresses it fairly.",
+   "he 'מגלח' (vs reflexive 'מתגלח') is a fair, subtle clue for a listening Hebrew speaker."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 8,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic works in both; unusual pt reading is the trick itself."
+ }
+]

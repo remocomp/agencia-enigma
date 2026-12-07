@@ -1,0 +1,613 @@
+[
+  {
+    "id": "L02-two-dentists",
+    "cat": "lateral",
+    "mech": "reversal",
+    "level": 3,
+    "sticker": "🦷",
+    "family": "mirror-dentists",
+    "source": "traditional, adapted",
+    "title": {"pt": "Os dois dentistas", "he": "שני רופאי השיניים"},
+    "q": {"pt": "Numa aldeia só há dois dentistas, e cada um deles trata dos dentes do outro. Um tem os dentes bonitos e perfeitos. O outro tem os dentes tortos e estragados. Precisas de tratar um dente. Qual dos dois escolhes?", "he": "בכפר קטן יש רק שני רופאי שיניים, וכל אחד מהם מטפל בשיניים של השני. לאחד יש שיניים יפות ומושלמות. לשני יש שיניים עקומות ומקולקלות. אתה צריך לטפל בשן. איזה רופא תבחר?"},
+    "hints": [
+      {"pt": "Não olhes só para os dentes. Pensa em quem cuida deles.", "he": "אל תסתכל רק על השיניים. תחשוב מי מטפל בהן."},
+      {"pt": "Os dentes bonitos são trabalho de quem? E os estragados?", "he": "מי עשה את העבודה על השיניים היפות? ומי על המקולקלות?"}
+    ],
+    "answer": {"pt": "O dentista com os dentes estragados.", "he": "את הרופא עם השיניים המקולקלות."},
+    "why": {"pt": "Apetece escolher o dos dentes bonitos. Mas quem tratou desses dentes foi o outro dentista! O dos dentes estragados fez aquele trabalho perfeito. E os dentes estragados são trabalho do dentista dos dentes bonitos.", "he": "בא לבחור ברופא עם השיניים היפות. אבל מי שטיפל בשיניים שלו זה הרופא השני! הרופא עם השיניים המקולקלות עשה את העבודה המושלמת. והשיניים המקולקלות הן העבודה של הרופא עם השיניים היפות."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L03-flat-spare",
+    "cat": "lateral",
+    "mech": "false-assumption",
+    "level": 2,
+    "sticker": "🚗",
+    "family": "flat-tyre-in-boot",
+    "source": "traditional, adapted",
+    "title": {"pt": "Cem quilómetros sem ar", "he": "מאה קילומטר בלי אוויר"},
+    "q": {"pt": "O pai da Inês conduziu o carro cem quilómetros com um pneu furado, completamente vazio. O carro andou normalmente, sem abanar, e nada se estragou: nem o pneu, nem a roda, nem o carro. Como é possível?", "he": "אבא של מאיה נסע במכונית מאה קילומטר עם צמיג מפונצ'ר, ריק לגמרי מאוויר. המכונית נסעה רגיל, בלי לקפץ, ושום דבר לא נהרס: לא הצמיג, לא הגלגל ולא המכונית. איך זה יכול להיות?"},
+    "hints": [
+      {"pt": "A história diz que o carro levava um pneu furado. Não diz onde estava esse pneu.", "he": "נאמר שבמכונית היה צמיג מפונצ'ר. לא נאמר איפה הצמיג הזה היה."},
+      {"pt": "Um carro costuma levar mais pneus do que os quatro que tocam na estrada.", "he": "במכונית יש בדרך כלל יותר צמיגים מהארבעה שנוגעים בכביש."}
+    ],
+    "answer": {"pt": "O pneu furado era o pneu sobresselente, guardado na mala do carro.", "he": "הצמיג המפונצ'ר היה הגלגל הרזרבי, שהיה בתא המטען."},
+    "why": {"pt": "Imaginamos logo o pneu furado numa das rodas. Mas ninguém disse isso! O pneu furado ia guardado na mala, e as quatro rodas que andavam na estrada estavam ótimas.", "he": "מיד מדמיינים את הצמיג המפונצ'ר על אחד הגלגלים. אבל אף אחד לא אמר את זה! הוא היה מונח בתא המטען, וארבעת הגלגלים שנסעו על הכביש היו תקינים."},
+    "alts": [{"pt": "O pneu furado ia dentro do carro, não numa roda.", "he": "הצמיג המפונצ'ר היה בתוך המכונית, לא על גלגל."}],
+    "visual": null
+  },
+  {
+    "id": "L04-three-fishers",
+    "cat": "lateral",
+    "mech": "overlapping-categories",
+    "level": 2,
+    "sticker": "🎣",
+    "family": "grandfather-father-son",
+    "source": "traditional, adapted",
+    "title": {"pt": "Pescaria estranha", "he": "דיג מוזר"},
+    "q": {"pt": "Dois pais e dois filhos foram pescar. Cada um apanhou exatamente um peixe. Não perderam nenhum, não comeram nenhum e não deram nenhum. Mas chegaram a casa com três peixes, ao todo. Como é possível?", "he": "שני אבות ושני בנים יצאו לדוג. כל אחד מהם תפס בדיוק דג אחד. הם לא איבדו אף דג, לא אכלו ולא נתנו לאף אחד. אבל הם חזרו הביתה עם שלושה דגים בסך הכול. איך זה יכול להיות?"},
+    "hints": [
+      {"pt": "Conta as pessoas outra vez. Tens a certeza de que eram quatro?", "he": "תספור שוב את האנשים. אתה בטוח שהם היו ארבעה?"},
+      {"pt": "Uma pessoa pode ser pai e filho ao mesmo tempo.", "he": "אדם אחד יכול להיות גם אבא וגם בן באותו זמן."}
+    ],
+    "answer": {"pt": "Eram só três pessoas: o avô, o pai e o filho.", "he": "הם היו רק שלושה: סבא, אבא ובן."},
+    "why": {"pt": "Ouvimos dois mais dois e pensamos em quatro pessoas. Mas o pai do meio é filho do avô e pai do rapaz. Assim há dois pais e dois filhos com apenas três pessoas.", "he": "שומעים שניים ועוד שניים וחושבים על ארבעה אנשים. אבל האבא שבאמצע הוא הבן של הסבא והאבא של הילד. ככה יש שני אבות ושני בנים, עם שלושה אנשים בלבד."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L05-overtake-second",
+    "cat": "lateral",
+    "mech": "intuition-trap",
+    "level": 1,
+    "sticker": "🏃",
+    "family": "overtake-second",
+    "source": "traditional, adapted",
+    "title": {"pt": "Ultrapassagem na reta final", "he": "עקיפה ברגע האחרון"},
+    "q": {"pt": "Estás numa corrida. Mesmo antes da meta, ultrapassas o corredor que vai em segundo lugar. Em que lugar ficas tu?", "he": "אתה רץ במרוץ. ממש לפני קו הסיום, אתה עוקף את הרץ שנמצא במקום השני. באיזה מקום אתה עכשיו?"},
+    "hints": [
+      {"pt": "Não te apresses. Onde estavas tu antes de o ultrapassar?", "he": "אל תמהר. איפה היית לפני שעקפת אותו?"},
+      {"pt": "Passaste à frente dele, mas o primeiro continua à tua frente.", "he": "עקפת אותו, אבל מי שבמקום הראשון עדיין לפניך."}
+    ],
+    "answer": {"pt": "Em segundo lugar.", "he": "במקום השני."},
+    "why": {"pt": "Apetece dizer primeiro! Mas tu só tiraste o lugar a quem ia em segundo, por isso ficaste com o lugar dele. O primeiro continua lá à frente.", "he": "בא להגיד ראשון! אבל לקחת רק את המקום של מי שהיה שני, אז עכשיו אתה במקום שלו. הראשון עדיין לפניך."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L06-overtake-last",
+    "cat": "lateral",
+    "mech": "false-assumption",
+    "level": 2,
+    "sticker": "🏁",
+    "family": "overtake-last",
+    "source": "traditional, adapted",
+    "title": {"pt": "O último da corrida", "he": "האחרון במרוץ"},
+    "q": {"pt": "Numa corrida de cem metros, sempre em linha reta, ultrapassas o corredor que vai em último lugar. Em que lugar ficas tu?", "he": "במרוץ של מאה מטר, כל הזמן בקו ישר, אתה עוקף את הרץ שנמצא במקום האחרון. באיזה מקום אתה עכשיו?"},
+    "hints": [
+      {"pt": "Para ultrapassar alguém, onde tens de estar primeiro?", "he": "כדי לעקוף מישהו, איפה אתה צריך להיות קודם?"},
+      {"pt": "Se estavas atrás do último, ele era mesmo o último?", "he": "אם היית מאחורי האחרון, האם הוא באמת היה האחרון?"}
+    ],
+    "answer": {"pt": "É impossível: ninguém consegue ultrapassar o último.", "he": "זה בלתי אפשרי: אי אפשר לעקוף את האחרון."},
+    "why": {"pt": "Para ultrapassar alguém tens de vir de trás dele. Mas atrás do último não há ninguém! Se tu estivesses atrás dele, o último serias tu. Por isso a pergunta não tem resposta.", "he": "כדי לעקוף מישהו צריך להגיע מאחוריו. אבל מאחורי האחרון אין אף אחד! אם אתה היית מאחוריו, אתה היית האחרון. לכן לשאלה הזאת אין תשובה."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L07-day-28",
+    "cat": "lateral",
+    "mech": "careful-reading",
+    "level": 1,
+    "sticker": "📅",
+    "family": "months-28-days",
+    "source": "traditional, adapted",
+    "title": {"pt": "Os meses do ano", "he": "חודשי השנה"},
+    "q": {"pt": "Alguns meses têm trinta dias e outros têm trinta e um. Diz-me lá: quantos meses do ano têm um dia vinte e oito?", "he": "יש חודשים עם שלושים ימים, ויש חודשים עם שלושים ואחד. תגיד לי: בכמה חודשים בשנה יש עשרים ושמונה בחודש?"},
+    "hints": [
+      {"pt": "Não perguntei quantos meses acabam no dia vinte e oito.", "he": "לא שאלתי כמה חודשים נגמרים בעשרים ושמונה."},
+      {"pt": "Pensa em janeiro. Existe o dia vinte e oito de janeiro?", "he": "תחשוב על ינואר. יש עשרים ושמונה בינואר?"}
+    ],
+    "answer": {"pt": "Todos os doze.", "he": "בכל שנים עשר החודשים."},
+    "why": {"pt": "Fevereiro salta logo à cabeça, porque é o mês mais curto. Mas a pergunta era outra: todos os meses chegam ao dia vinte e oito, até os que têm trinta ou trinta e um dias.", "he": "מיד חושבים על פברואר, כי הוא החודש הכי קצר. אבל השאלה הייתה אחרת: כל חודש מגיע לעשרים ושמונה, גם החודשים של שלושים ושלושים ואחד ימים."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L08-earth-in-hole",
+    "cat": "lateral",
+    "mech": "hidden-meaning",
+    "level": 1,
+    "sticker": "⛏️",
+    "family": "earth-in-hole",
+    "source": "traditional, adapted",
+    "title": {"pt": "O buraco do Rui", "he": "הבור של יואב"},
+    "q": {"pt": "O Rui cavou um buraco no quintal com um metro de fundo, um metro de largura e um metro de comprimento. Quanta terra há dentro do buraco?", "he": "יואב חפר בור בחצר: עמוק מטר, רחב מטר וארוך מטר. כמה אדמה יש בתוך הבור?"},
+    "hints": [
+      {"pt": "Esquece as contas. Pensa no que é um buraco.", "he": "תשכח מהחשבון. תחשוב מה זה בור."},
+      {"pt": "Para onde foi a terra quando o Rui cavou?", "he": "לאן הלכה האדמה כשיואב חפר?"}
+    ],
+    "answer": {"pt": "Nenhuma: um buraco está vazio.", "he": "אין בו אדמה בכלל: בור הוא ריק."},
+    "why": {"pt": "Os números fazem-nos começar logo a fazer contas. Mas um buraco é o sítio de onde a terra foi tirada. Se estivesse cheio de terra, não era um buraco!", "he": "המספרים גורמים לנו להתחיל לחשב מיד. אבל בור זה המקום שממנו הוציאו את האדמה. אם הוא היה מלא באדמה, הוא לא היה בור!"},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L09-rooster-egg",
+    "cat": "lateral",
+    "mech": "false-assumption",
+    "level": 1,
+    "sticker": "🏠",
+    "family": "rooster-egg",
+    "source": "traditional, adapted",
+    "title": {"pt": "Um ovo no telhado", "he": "ביצה על הגג"},
+    "q": {"pt": "Um galo sobe ao telhado de uma casa e põe um ovo mesmo na ponta mais alta, exatamente no meio. De um lado do telhado está o jardim, do outro lado está a rua. Para que lado rebola o ovo?", "he": "תרנגול עולה על גג משופע של בית ומטיל ביצה בדיוק בנקודה הכי גבוהה, באמצע. בצד אחד של הגג יש גינה, ובצד השני יש רחוב. לאיזה צד הביצה תתגלגל?"},
+    "hints": [
+      {"pt": "Esquece o telhado e o vento. Olha bem para quem pôs o ovo.", "he": "תשכח מהגג ומהרוח. תסתכל טוב על מי שהטיל את הביצה."},
+      {"pt": "Na capoeira, quem põe os ovos: o galo ou a galinha?", "he": "בלול, מי מטילה ביצים: התרנגול או התרנגולת?"}
+    ],
+    "answer": {"pt": "Para nenhum: os galos não põem ovos.", "he": "לאף צד: תרנגולים לא מטילים ביצים."},
+    "why": {"pt": "A pergunta faz-te pensar no telhado e nos dois lados. Mas o problema está logo no início: quem põe ovos são as galinhas. Um galo nunca põe um ovo, por isso não há ovo nenhum a rebolar.", "he": "השאלה גורמת לך לחשוב על הגג ועל שני הצדדים. אבל הבעיה היא כבר בהתחלה: מי שמטילות ביצים הן התרנגולות. תרנגול אף פעם לא מטיל ביצה, אז אין שום ביצה שמתגלגלת."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L10-electric-train-smoke",
+    "cat": "lateral",
+    "mech": "false-assumption",
+    "level": 1,
+    "sticker": "🚆",
+    "family": "electric-train-smoke",
+    "source": "traditional, adapted",
+    "title": {"pt": "Para onde vai o fumo?", "he": "לאן הולך העשן?"},
+    "q": {"pt": "Um comboio elétrico anda muito depressa para norte. O vento sopra de oeste. Para que lado vai o fumo do comboio?", "he": "רכבת חשמלית נוסעת מהר מאוד צפונה. הרוח נושבת ממערב. לאיזה כיוון הולך העשן של הרכבת?"},
+    "hints": [
+      {"pt": "Não precisas de bússola. Ouve outra vez que tipo de comboio é.", "he": "לא צריך מצפן. תקשיב שוב איזו רכבת זאת."},
+      {"pt": "O fumo sai quando se queima alguma coisa. Um comboio elétrico queima o quê?", "he": "עשן יוצא כששורפים משהו. מה רכבת חשמלית שורפת?"}
+    ],
+    "answer": {"pt": "Não há fumo: um comboio elétrico não deita fumo.", "he": "אין עשן: רכבת חשמלית לא עושה עשן."},
+    "why": {"pt": "Os pontos cardeais e o vento fazem-nos pensar em direções. Mas um comboio elétrico anda com eletricidade, não queima carvão nem gasóleo. Por isso não deita fumo nenhum.", "he": "הכיוונים והרוח גורמים לנו לחשוב על חישובים. אבל רכבת חשמלית נוסעת על חשמל, היא לא שורפת פחם או סולר. לכן אין לה בכלל עשן."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L11-feathers-iron",
+    "cat": "lateral",
+    "mech": "intuition-trap",
+    "level": 1,
+    "sticker": "⚖️",
+    "family": "kilo-feathers-iron",
+    "source": "traditional, adapted",
+    "title": {"pt": "Penas contra ferro", "he": "נוצות נגד ברזל"},
+    "q": {"pt": "O que é que pesa mais: um quilo de penas ou um quilo de ferro?", "he": "מה יותר כבד: קילו נוצות או קילו ברזל?"},
+    "hints": [
+      {"pt": "Não penses no material. Ouve bem quanto há de cada um.", "he": "אל תחשוב ממה זה עשוי. תקשיב טוב כמה יש מכל אחד."},
+      {"pt": "Quanto pesa um quilo de penas? E quanto pesa um quilo de ferro?", "he": "כמה שוקל קילו נוצות? וכמה שוקל קילו ברזל?"}
+    ],
+    "answer": {"pt": "Pesam o mesmo: um quilo cada.", "he": "הם שוקלים אותו דבר: קילו כל אחד."},
+    "why": {"pt": "O ferro parece pesado e as penas parecem leves, e o ouvido engana-nos. Mas um quilo é sempre um quilo. As penas só ocupam muito mais espaço.", "he": "ברזל נשמע כבד ונוצות נשמעות קלות, אז האוזן מטעה אותנו. אבל קילו זה תמיד קילו. הנוצות פשוט תופסות הרבה יותר מקום."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L12-dog-into-forest",
+    "cat": "lateral",
+    "mech": "unusual-perspective",
+    "level": 2,
+    "sticker": "🌲",
+    "family": "into-the-forest",
+    "source": "traditional, adapted",
+    "title": {"pt": "O cão na floresta", "he": "הכלב ביער"},
+    "q": {"pt": "Há uma floresta redonda. Um cão entra nela a correr, sempre a direito, e nunca se cansa. Até onde consegue ele correr para dentro da floresta?", "he": "יש יער עגול. כלב נכנס אליו בריצה, תמיד ישר קדימה, ואף פעם לא מתעייף. עד איפה הוא יכול לרוץ לתוך היער?"},
+    "hints": [
+      {"pt": "Pensa bem nas palavras para dentro. Quando é que deixam de ser verdade?", "he": "תחשוב טוב על המילה לתוך. מתי זה כבר לא נכון?"},
+      {"pt": "A partir de certo ponto, cada passo leva-o para mais perto da saída.", "he": "מנקודה מסוימת, כל צעד מקרב אותו ליציאה."}
+    ],
+    "answer": {"pt": "Só até ao meio; daí para a frente já está a correr para fora.", "he": "רק עד האמצע; משם הוא כבר רץ החוצה מהיער."},
+    "why": {"pt": "Pensamos que pode correr pela floresta toda. Mas depois do meio, cada passo afasta-o do centro e aproxima-o do outro lado. Já não está a entrar, está a sair!", "he": "חושבים שהוא יכול לרוץ לאורך כל היער. אבל אחרי האמצע, כל צעד מרחיק אותו מהמרכז ומקרב אותו לצד השני. הוא כבר לא נכנס, הוא יוצא!"},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L13-one-match",
+    "cat": "lateral",
+    "mech": "careful-reading",
+    "level": 1,
+    "sticker": "🕯️",
+    "family": "light-the-match",
+    "source": "traditional, adapted",
+    "title": {"pt": "A cabana gelada", "he": "הבקתה הקפואה"},
+    "q": {"pt": "Entras numa cabana escura e gelada. Só tens um fósforo. Na cabana há uma vela, um candeeiro a petróleo e uma lareira com lenha. O que acendes primeiro?", "he": "אתה נכנס לבקתה חשוכה וקפואה. יש לך רק גפרור אחד. בבקתה יש נר, מנורת נפט וקמין עם עצים. מה תדליק קודם?"},
+    "hints": [
+      {"pt": "Antes de escolheres entre as três coisas, pensa no que tens na mão.", "he": "לפני שאתה בוחר בין שלושת הדברים, תחשוב מה יש לך ביד."},
+      {"pt": "Com que é que acendes a vela, o candeeiro ou a lareira?", "he": "עם מה תדליק את הנר, את המנורה או את הקמין?"}
+    ],
+    "answer": {"pt": "O fósforo.", "he": "את הגפרור."},
+    "why": {"pt": "Ficamos a escolher entre a vela, o candeeiro e a lareira. Mas nenhum deles se acende sozinho: antes de tudo, tens de acender o fósforo!", "he": "מתחילים להתלבט בין הנר, המנורה והקמין. אבל אף אחד מהם לא נדלק לבד: לפני הכול, צריך להדליק את הגפרור!"},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L14-dry-hair-rain",
+    "cat": "lateral",
+    "mech": "simple-explanation",
+    "level": 1,
+    "sticker": "🌧️",
+    "family": "bald-in-rain",
+    "source": "traditional, adapted",
+    "title": {"pt": "Chuva sem chapéu", "he": "גשם בלי כובע"},
+    "q": {"pt": "O senhor Rui andou meia hora à chuva forte. Não tinha guarda-chuva, nem chapéu, nem capuz, nem nada na cabeça. A roupa ficou encharcada, mas nem um cabelo da cabeça dele se molhou. Como é possível?", "he": "האיש הלך חצי שעה בגשם חזק. לא הייתה לו מטרייה, לא כובע, לא ברדס ושום דבר על הראש. כל הבגדים שלו נרטבו לגמרי, אבל אף שערה על הראש שלו לא נרטבה. איך זה יכול להיות?"},
+    "hints": [
+      {"pt": "Não procures uma coisa que o protegeu. Pensa na cabeça dele.", "he": "אל תחפש משהו שהגן עליו. תחשוב על הראש שלו."},
+      {"pt": "Para um cabelo se molhar, primeiro tem de lá estar.", "he": "כדי ששערה תירטב, היא צריכה קודם להיות שם."}
+    ],
+    "answer": {"pt": "Ele é careca.", "he": "הוא קירח."},
+    "why": {"pt": "Procuramos logo uma coisa que o tenha protegido da chuva. Mas não havia nada! A explicação é simples: ele não tem cabelo, por isso não havia cabelo nenhum para se molhar.", "he": "מיד מחפשים משהו שהגן עליו מהגשם. אבל לא היה כלום! ההסבר פשוט: אין לו שיער, אז לא הייתה שום שערה שיכלה להירטב."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L15-two-coins",
+    "cat": "lateral",
+    "mech": "both-true",
+    "level": 3,
+    "sticker": "🪙",
+    "family": "one-is-not-ten",
+    "source": "traditional, adapted",
+    "title": {"pt": "Duas moedas no bolso", "he": "שני מטבעות בכיס"},
+    "q": {"pt": "Tenho duas moedas de euro no bolso. Juntas, valem trinta cêntimos. Uma delas não é uma moeda de dez cêntimos. Que moedas são?", "he": "יש לי בכיס שני מטבעות של יורו. ביחד הם שווים שלושים סנט. אחד מהם הוא לא מטבע של עשרה סנט. אילו מטבעות אלה?"},
+    "hints": [
+      {"pt": "Ouve com atenção: a frase diz uma delas, não diz nenhuma delas.", "he": "תקשיב טוב: נאמר אחד מהם, לא נאמר אף אחד מהם."},
+      {"pt": "Que duas moedas de euro dão trinta cêntimos? Qual delas não é de dez?", "he": "אילו שני מטבעות יורו נותנים יחד שלושים סנט? ואיזה מהם הוא לא של עשרה?"}
+    ],
+    "answer": {"pt": "Uma moeda de vinte cêntimos e uma de dez cêntimos.", "he": "מטבע של עשרים סנט ומטבע של עשרה סנט."},
+    "why": {"pt": "Parece que nenhuma das duas pode ser de dez. Mas a frase só fala de uma! A de vinte não é de dez, e a outra pode bem ser. Vinte mais dez dá trinta.", "he": "נשמע כאילו אף אחד מהם לא יכול להיות של עשרה. אבל המשפט מדבר רק על אחד! המטבע של עשרים הוא לא של עשרה, והשני יכול בהחלט להיות. עשרים ועוד עשרה זה שלושים."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L16-apples-you-took",
+    "cat": "lateral",
+    "mech": "careful-reading",
+    "level": 1,
+    "sticker": "🍎",
+    "family": "apples-you-took",
+    "source": "traditional, adapted",
+    "title": {"pt": "As maçãs da mesa", "he": "התפוחים על השולחן"},
+    "q": {"pt": "Em cima da mesa há três maçãs. Tu tiras duas. Quantas maçãs tens tu?", "he": "על השולחן יש שלושה תפוחים. אתה לוקח שניים. כמה תפוחים יש לך?"},
+    "hints": [
+      {"pt": "Ouve bem a pergunta. Não é quantas ficam na mesa.", "he": "תקשיב טוב לשאלה. לא שאלתי כמה נשארו על השולחן."},
+      {"pt": "Olha para as tuas mãos. Quantas maçãs tiraste?", "he": "תסתכל על הידיים שלך. כמה תפוחים לקחת?"}
+    ],
+    "answer": {"pt": "Duas: as que tiraste.", "he": "שניים: אלה שלקחת."},
+    "why": {"pt": "Estamos habituados a fazer a conta de tirar: três menos dois dá um. Mas a pergunta não era quantas ficam na mesa. Era quantas tens tu, e tu ficaste com as duas que tiraste.", "he": "אנחנו רגילים לעשות חיסור: שלוש פחות שתיים זה אחד. אבל לא שאלתי כמה נשארו על השולחן. שאלתי כמה יש לך, ולך יש את השניים שלקחת."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L17-all-but-nine",
+    "cat": "lateral",
+    "mech": "careful-reading",
+    "level": 1,
+    "sticker": "🐑",
+    "family": "all-but-nine",
+    "source": "traditional, adapted",
+    "title": {"pt": "O portão aberto", "he": "השער הפתוח"},
+    "q": {"pt": "Um pastor tinha dezassete ovelhas. Um dia, o portão ficou aberto e fugiram todas menos nove. Quantas ovelhas ficaram com o pastor?", "he": "לרועה היו שבע עשרה כבשים. יום אחד השער נשאר פתוח, וכולן ברחו חוץ מתשע. כמה כבשים נשארו אצל הרועה?"},
+    "hints": [
+      {"pt": "Não faças logo a conta de tirar. Ouve outra vez a palavra menos.", "he": "אל תעשה מיד חיסור. תקשיב שוב למילים חוץ מ."},
+      {"pt": "Todas menos nove quer dizer que nove não fizeram uma coisa. Qual?", "he": "כולן חוץ מתשע אומר שתשע לא עשו משהו. מה?"}
+    ],
+    "answer": {"pt": "Nove.", "he": "תשע."},
+    "why": {"pt": "O número dezassete faz-nos tirar nove e dizer oito. Mas fugiram todas menos nove quer dizer que nove não fugiram. Ficaram nove!", "he": "המספר שבע עשרה גורם לנו להוריד תשע ולהגיד שמונה. אבל כולן ברחו חוץ מתשע אומר שתשע לא ברחו. נשארו תשע!"},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L18-four-sisters",
+    "cat": "lateral",
+    "mech": "overlapping-categories",
+    "level": 2,
+    "sticker": "🏡",
+    "family": "shared-brother",
+    "source": "traditional, adapted",
+    "title": {"pt": "Quatro irmãs", "he": "ארבע אחיות"},
+    "q": {"pt": "Numa família há quatro irmãs. Cada uma delas tem exatamente um irmão. Quantos filhos há nessa família, ao todo?", "he": "במשפחה אחת יש ארבע אחיות. לכל אחת מהן יש בדיוק אח אחד. כמה ילדים יש במשפחה בסך הכול?"},
+    "hints": [
+      {"pt": "Será que cada irmã tem um irmão diferente?", "he": "האם לכל אחות יש אח אחר?"},
+      {"pt": "O irmão da primeira irmã também é irmão da segunda.", "he": "האח של האחות הראשונה הוא גם האח של השנייה."}
+    ],
+    "answer": {"pt": "Cinco: quatro irmãs e um irmão.", "he": "חמישה: ארבע אחיות ואח אחד."},
+    "why": {"pt": "Apetece dar um irmão a cada irmã e dizer oito. Mas é o mesmo rapaz para todas! Ele é irmão das quatro ao mesmo tempo. Quatro irmãs mais um irmão dá cinco.", "he": "בא לתת לכל אחות אח משלה ולהגיד שמונה. אבל זה אותו ילד לכולן! הוא האח של ארבעתן באותו זמן. ארבע אחיות ועוד אח אחד זה חמישה."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L19-short-man-lift",
+    "cat": "lateral",
+    "mech": "simple-explanation",
+    "level": 4,
+    "sticker": "🛗",
+    "family": "short-man-lift",
+    "source": "traditional, adapted",
+    "title": {"pt": "O elevador do décimo andar", "he": "המעלית לקומה העשירית"},
+    "q": {"pt": "Um homem muito baixinho mora no décimo andar. Para descer, vai de elevador até ao rés-do-chão. Para subir, só vai de elevador até ao sexto andar e sobe o resto a pé. Mas nos dias de chuva, ou quando há mais alguém no elevador, vai de elevador até ao décimo. Porquê?", "he": "איש נמוך מאוד גר בקומה העשירית. כשהוא יורד, הוא נוסע במעלית עד קומת הקרקע. כשהוא עולה, הוא נוסע במעלית רק עד הקומה השישית, ומשם ממשיך ברגל. אבל בימים גשומים, או כשיש עוד מישהו במעלית, הוא נוסע במעלית עד העשירית. למה?"},
+    "hints": [
+      {"pt": "Não tem nada a ver com exercício. Pensa no que ele leva quando chove.", "he": "זה לא קשור לכושר. תחשוב מה הוא לוקח איתו כשיורד גשם."},
+      {"pt": "Lembra-te de que ele é muito baixinho. Onde ficam os botões dos andares mais altos?", "he": "תזכור שהוא נמוך מאוד. איפה נמצאים הכפתורים של הקומות הגבוהות?"}
+    ],
+    "answer": {"pt": "Ele não chega ao botão do décimo andar; com o guarda-chuva ou com a ajuda de alguém, já consegue.", "he": "הוא לא מגיע לכפתור של הקומה העשירית; עם המטרייה או בעזרת מישהו אחר, הוא כן מגיע."},
+    "why": {"pt": "Parece que ele gosta de andar a pé. Mas o botão mais alto a que chega é o do sexto andar. Quando chove, carrega no décimo com a ponta do guarda-chuva. Quando há alguém, pede ajuda. E o botão do rés-do-chão fica cá em baixo.", "he": "נראה שהוא אוהב ללכת ברגל. אבל הכפתור הכי גבוה שהוא מגיע אליו הוא של הקומה השישית. כשיורד גשם, הוא לוחץ על העשירית עם קצה המטרייה. כשיש מישהו, הוא מבקש עזרה. והכפתור של קומת הקרקע נמצא למטה."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L20-glass-of-water",
+    "cat": "lateral",
+    "mech": "simple-explanation",
+    "level": 3,
+    "sticker": "🥛",
+    "family": "hiccups-scare",
+    "source": "traditional, adapted",
+    "title": {"pt": "Um copo de água", "he": "כוס מים"},
+    "q": {"pt": "Um homem entra num café e pede um copo de água. O empregado, de repente, salta para a frente dele e grita: Buuu! O homem dá um pulo, sorri, diz obrigado e sai muito contente, sem beber a água. Porquê?", "he": "איש נכנס לבית קפה ומבקש כוס מים. פתאום המלצר קופץ מולו וצועק: בווו! האיש נבהל, מחייך, אומר תודה רבה ויוצא שמח, בלי לשתות את המים. למה?"},
+    "hints": [
+      {"pt": "O homem não tinha sede. Queria a água para outra coisa.", "he": "לאיש לא היה צמא. הוא רצה את המים בשביל משהו אחר."},
+      {"pt": "Há uma coisa chata que às vezes passa com um gole de água... ou com um susto.", "he": "יש משהו מעצבן שלפעמים עובר עם כמה לגימות מים... או עם בהלה."}
+    ],
+    "answer": {"pt": "O homem tinha soluços, e o susto fê-los passar.", "he": "היו לאיש שיהוקים, והבהלה הפסיקה אותם."},
+    "why": {"pt": "Parece que o empregado foi mal-educado. Mas o homem tinha soluços e queria água para os fazer passar. O empregado percebeu e usou outro truque: um susto. Funcionou, e a água já não era precisa.", "he": "נראה שהמלצר היה חצוף. אבל לאיש היו שיהוקים, והוא רצה מים כדי להפסיק אותם. המלצר הבין והשתמש בטריק אחר: בהלה. זה עבד, וכבר לא היה צריך את המים."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L21-bottom-rung",
+    "cat": "lateral",
+    "mech": "false-assumption",
+    "level": 2,
+    "sticker": "🪜",
+    "family": "bottom-rung",
+    "source": "traditional, adapted",
+    "title": {"pt": "A escada gigante", "he": "הסולם הענק"},
+    "q": {"pt": "Um homem que limpa janelas estava numa escada de vinte metros, encostada a um prédio. Escorregou e caiu da escada para o chão duro, sem nada para o amparar. Levantou-se logo, sem um único arranhão. Como é possível?", "he": "איש שמנקה חלונות עמד על סולם של עשרים מטר, שנשען על בניין. הוא החליק ונפל מהסולם על הקרקע הקשה, בלי שום דבר שיתפוס אותו. הוא קם מיד, בלי שריטה אחת. איך זה יכול להיות?"},
+    "hints": [
+      {"pt": "A escada tem vinte metros. Mas em que parte da escada estava ele?", "he": "הסולם באורך עשרים מטר. אבל באיזה חלק של הסולם הוא עמד?"},
+      {"pt": "Uma escada tem muitos degraus, e nem todos ficam lá em cima.", "he": "לסולם יש הרבה שלבים, ולא כולם נמצאים למעלה."}
+    ],
+    "answer": {"pt": "Ele caiu do primeiro degrau, mesmo junto ao chão.", "he": "הוא נפל מהשלב הראשון, ממש ליד הקרקע."},
+    "why": {"pt": "Ouvimos vinte metros e imaginamos logo o homem lá no alto. Mas ninguém disse isso! Ele estava no degrau de baixo, por isso caiu de um palmo de altura.", "he": "שומעים עשרים מטר ומיד מדמיינים את האיש למעלה. אבל אף אחד לא אמר את זה! הוא עמד על השלב התחתון, אז הוא נפל מגובה של כמה סנטימטרים."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L22-hold-left-hand",
+    "cat": "lateral",
+    "mech": "unusual-perspective",
+    "level": 2,
+    "sticker": "✋",
+    "family": "hold-own-hand",
+    "source": "traditional, adapted",
+    "title": {"pt": "Só a mão direita", "he": "רק יד ימין"},
+    "q": {"pt": "Há uma coisa que consegues segurar com a mão direita, mas nunca, nunca com a mão esquerda. O que é?", "he": "יש משהו שאתה יכול להחזיק ביד ימין, אבל אף פעם, אף פעם לא ביד שמאל. מה זה?"},
+    "hints": [
+      {"pt": "Não procures um objeto da casa. Procura no teu próprio corpo.", "he": "אל תחפש חפץ בבית. תחפש בגוף שלך."},
+      {"pt": "Experimenta: que partes de ti a mão esquerda não consegue agarrar?", "he": "תנסה: איזה חלקים בגוף שלך יד שמאל לא יכולה לתפוס?"}
+    ],
+    "answer": {"pt": "A tua mão esquerda.", "he": "את יד שמאל שלך."},
+    "why": {"pt": "Pensamos logo num objeto, mas a resposta está no teu corpo. A mão direita agarra a mão esquerda sem problema. Mas a mão esquerda nunca se consegue agarrar a si própria!", "he": "מיד חושבים על חפץ, אבל התשובה נמצאת בגוף שלך. יד ימין תופסת את יד שמאל בלי בעיה. אבל יד שמאל אף פעם לא יכולה לתפוס את עצמה!"},
+    "alts": [
+      {"pt": "O teu cotovelo esquerdo.", "he": "את המרפק השמאלי שלך."},
+      {"pt": "O teu pulso esquerdo.", "he": "את שורש כף היד השמאלית שלך."}
+    ],
+    "visual": null
+  },
+  {
+    "id": "L24-fourth-daughter",
+    "cat": "lateral",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "🍂",
+    "family": "fourth-daughter",
+    "source": "traditional, adapted",
+    "title": {"pt": "Quatro filhas", "he": "ארבע בנות"},
+    "q": {"pt": "O pai da Rita tem quatro filhas. Três delas chamam-se Primavera, Verão e Outono. Como se chama a quarta filha?", "he": "לאבא של נועה יש ארבע בנות. לשלוש מהן קוראים אביב, קיץ וסתיו. איך קוראים לבת הרביעית?"},
+    "hints": [
+      {"pt": "Não te apresses a completar a lista. Ouve o início da frase.", "he": "אל תמהר להשלים את הרשימה. תקשיב לתחילת המשפט."},
+      {"pt": "Estamos a falar do pai de quem? Essa pessoa também é filha dele.", "he": "על האבא של מי מדובר? גם היא הבת שלו."}
+    ],
+    "answer": {"pt": "Rita.", "he": "נועה."},
+    "why": {"pt": "As estações do ano pedem Inverno aos gritos! Mas ele é o pai da Rita, por isso a Rita é uma das quatro filhas. Ela é a quarta.", "he": "עונות השנה צועקות חורף! אבל הוא האבא של נועה, אז נועה היא אחת מארבע הבנות. היא הרביעית."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L25-lorry-under-bridge",
+    "cat": "lateral",
+    "mech": "simple-explanation",
+    "level": 3,
+    "sticker": "🌉",
+    "family": "lorry-under-bridge",
+    "source": "traditional, adapted",
+    "title": {"pt": "O camião entalado", "he": "המשאית התקועה"},
+    "q": {"pt": "Um camião vazio ficou entalado debaixo de uma ponte baixa: é só dois centímetros mais alto do que a passagem. Não consegue andar para a frente nem para trás. Como é que o condutor o tira dali, sem estragar a ponte, nem a estrada, nem o camião?", "he": "משאית ריקה נתקעה מתחת לגשר נמוך: היא גבוהה רק בשני סנטימטרים מדי. היא לא יכולה לנסוע לא קדימה ולא אחורה. איך הנהג יוציא אותה משם, בלי להרוס את הגשר, את הכביש או את המשאית?"},
+    "hints": [
+      {"pt": "Não precisas de mexer na ponte. Pensa em como pôr o camião mais baixo.", "he": "לא צריך לגעת בגשר. תחשוב איך להנמיך את המשאית."},
+      {"pt": "Que parte do camião é mole e pode ficar mais baixa?", "he": "איזה חלק של המשאית רך ויכול להיות נמוך יותר?"}
+    ],
+    "answer": {"pt": "Tira um pouco de ar aos pneus, e o camião baixa.", "he": "מוציאים קצת אוויר מהצמיגים, והמשאית יורדת קצת."},
+    "why": {"pt": "Pensamos logo na ponte, que é dura e não se mexe. Mas o camião assenta em pneus cheios de ar. Se lhes tirares um pouco de ar, o camião desce uns centímetros e passa. Depois voltam-se a encher os pneus.", "he": "מיד חושבים על הגשר, שהוא קשה ולא זז. אבל המשאית עומדת על צמיגים מלאים באוויר. אם מוציאים מהם קצת אוויר, המשאית יורדת כמה סנטימטרים ועוברת. אחר כך ממלאים שוב את הצמיגים."},
+    "alts": [{"pt": "Põe muito peso dentro do camião, para ele baixar.", "he": "מעמיסים על המשאית משהו כבד מאוד, כדי שהיא תשקע קצת."}],
+    "visual": null
+  },
+  {
+    "id": "L26-chess-three-wins",
+    "cat": "lateral",
+    "mech": "false-assumption",
+    "level": 3,
+    "sticker": "♟️",
+    "family": "chess-not-each-other",
+    "source": "traditional, adapted",
+    "title": {"pt": "Uma tarde de xadrez", "he": "אחר צהריים של שחמט"},
+    "q": {"pt": "O Tiago e o Rui são amigos e passaram a tarde a jogar xadrez. Cada um jogou cinco partidas. Não houve nenhum empate. No fim, o Tiago tinha ganho três partidas, e o Rui também tinha ganho três. Como é possível?", "he": "איתי ויואב חברים, והם שיחקו שחמט כל אחר הצהריים. כל אחד שיחק חמישה משחקים. לא היה אף תיקו. בסוף, איתי ניצח בשלושה משחקים, וגם יואב ניצח בשלושה. איך זה יכול להיות?"},
+    "hints": [
+      {"pt": "Se jogassem sempre um contra o outro, quantas vitórias haveria ao todo?", "he": "אם הם היו משחקים כל הזמן אחד נגד השני, כמה ניצחונות היו בסך הכול?"},
+      {"pt": "Ouve outra vez: a história diz contra quem jogaram?", "he": "תקשיב שוב: נאמר נגד מי הם שיחקו?"}
+    ],
+    "answer": {"pt": "Não jogaram um contra o outro: cada um jogou contra outras pessoas.", "he": "הם לא שיחקו אחד נגד השני: כל אחד שיחק נגד אנשים אחרים."},
+    "why": {"pt": "Como são amigos, imaginamos que jogaram um contra o outro. Mas então só haveria cinco vitórias, e eles têm seis! Ninguém disse isso: cada um jogou com outros adversários.", "he": "בגלל שהם חברים, מדמיינים שהם שיחקו אחד נגד השני. אבל אז היו רק חמישה ניצחונות, ולהם יש שישה! אף אחד לא אמר את זה: כל אחד שיחק נגד יריבים אחרים."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L27-ball-comes-back",
+    "cat": "lateral",
+    "mech": "simple-explanation",
+    "level": 2,
+    "sticker": "⚽",
+    "family": "throw-straight-up",
+    "source": "traditional, adapted",
+    "title": {"pt": "A bola que volta", "he": "הכדור שחוזר"},
+    "q": {"pt": "Como consegues atirar uma bola de maneira que ela volte sozinha para as tuas mãos? Ela não pode bater em nada, ninguém a pode apanhar nem devolver, e não tem nada preso a ela.", "he": "איך אתה יכול לזרוק כדור כך שהוא יחזור לבד לידיים שלך? אסור לו לפגוע בשום דבר, אף אחד לא יכול לתפוס אותו או להחזיר אותו, ושום דבר לא קשור אליו."},
+    "hints": [
+      {"pt": "Pensa em todas as direções para onde podes atirar, não só para a frente.", "he": "תחשוב על כל הכיוונים שאפשר לזרוק אליהם, לא רק קדימה."},
+      {"pt": "Há uma força que puxa sempre tudo para baixo.", "he": "יש כוח שתמיד מושך הכול למטה."}
+    ],
+    "answer": {"pt": "Atiras a bola a direito, para cima.", "he": "זורקים את הכדור ישר למעלה."},
+    "why": {"pt": "Imaginamos sempre a bola a ir para a frente, e aí precisa de uma parede ou de um amigo. Mas se a atirares para cima, a gravidade puxa-a de volta e ela cai-te nas mãos.", "he": "תמיד מדמיינים כדור שעף קדימה, ואז צריך קיר או חבר. אבל אם זורקים אותו למעלה, כוח המשיכה מחזיר אותו והוא נופל לך לידיים."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L28-jump-higher-than-house",
+    "cat": "lateral",
+    "mech": "hidden-meaning",
+    "level": 1,
+    "sticker": "🦘",
+    "family": "jump-higher-than-house",
+    "source": "traditional, adapted",
+    "title": {"pt": "Salto recorde", "he": "קפיצת שיא"},
+    "q": {"pt": "Sem trampolim e sem superpoderes, consegues saltar mais alto do que uma casa de três andares?", "he": "בלי טרמפולינה ובלי כוחות על, אתה יכול לקפוץ יותר גבוה מבית של שלוש קומות?"},
+    "hints": [
+      {"pt": "Não te perguntei se saltas por cima da casa.", "he": "לא שאלתי אם אתה יכול לקפוץ מעל הבית."},
+      {"pt": "Para comparar saltos, os dois têm de saltar. Quanto salta uma casa?", "he": "כדי להשוות קפיצות, שניהם צריכים לקפוץ. כמה גבוה בית קופץ?"}
+    ],
+    "answer": {"pt": "Sim! As casas não saltam nada.", "he": "כן! בתים בכלל לא קופצים."},
+    "why": {"pt": "Pensamos em saltar por cima do telhado, e isso é impossível. Mas a pergunta compara o teu salto com o salto da casa. Uma casa não salta nem um bocadinho, por isso qualquer salto teu é mais alto.", "he": "חושבים על לקפוץ מעל הגג, וזה בלתי אפשרי. אבל השאלה משווה את הקפיצה שלך לקפיצה של הבית. בית לא קופץ אפילו קצת, אז כל קפיצה שלך גבוהה יותר."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L30-haystacks",
+    "cat": "lateral",
+    "mech": "hidden-meaning",
+    "level": 2,
+    "sticker": "🌾",
+    "family": "haystacks-merge",
+    "source": "traditional, adapted",
+    "title": {"pt": "Os montes de feno", "he": "ערימות החציר"},
+    "q": {"pt": "Um agricultor tem três montes de feno num campo e quatro montes de feno noutro campo. Com uma forquilha, leva todo o feno para o mesmo sítio e mistura tudo. Quantos montes de feno tem agora?", "he": "לחקלאי יש שלוש ערימות חציר בשדה אחד, וארבע ערימות חציר בשדה אחר. עם קלשון, הוא מעביר את כל החציר לאותו מקום ומערבב את הכול. כמה ערימות חציר יש לו עכשיו?"},
+    "hints": [
+      {"pt": "Não somes logo. Imagina o que acontece ao feno quando o misturas.", "he": "אל תחבר מיד. תדמיין מה קורה לחציר כשמערבבים אותו."},
+      {"pt": "Se despejares sete montinhos de areia no mesmo sítio, ficas com quantos montes?", "he": "אם תשפוך שבע ערימות קטנות של חול לאותו מקום, כמה ערימות יהיו?"}
+    ],
+    "answer": {"pt": "Um só monte, muito grande.", "he": "ערימה אחת גדולה."},
+    "why": {"pt": "Três mais quatro dá sete, e a conta salta logo. Mas os montes de feno não ficam separados quando os juntas: o feno mistura-se todo e forma um único monte enorme.", "he": "שלוש ועוד ארבע זה שבע, והחשבון קופץ מיד. אבל ערימות חציר לא נשארות נפרדות כשמערבבים אותן: כל החציר מתערבב ונהיה ערימה אחת ענקית."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L31-egg-yolk",
+    "cat": "lateral",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "📝",
+    "family": "yolk-is-yellow",
+    "source": "traditional, adapted",
+    "title": {"pt": "Teste de gramática", "he": "מבחן בדקדוק"},
+    "q": {"pt": "Uma pergunta de português. Qual destas frases está certa? A primeira diz: a gema do ovo é branca. A segunda diz: a gema do ovo é branco.", "he": "שאלה בעברית. איזה משפט נכון? המשפט הראשון: החלמון של הביצה לבן. המשפט השני: החלמון של הביצה לבנה."},
+    "hints": [
+      {"pt": "Não penses só na gramática. Pensa no que a frase diz.", "he": "אל תחשוב רק על הדקדוק. תחשוב על מה שהמשפט אומר."},
+      {"pt": "Imagina um ovo estrelado no prato. De que cor é a gema?", "he": "תדמיין ביצת עין בצלחת. באיזה צבע החלמון?"}
+    ],
+    "answer": {"pt": "Nenhuma: a gema do ovo é amarela.", "he": "אף אחד: החלמון צהוב."},
+    "why": {"pt": "A pergunta parece de gramática, e a primeira frase está bem escrita. Mas o que ela diz está errado! A parte branca do ovo é a clara. A gema é amarela.", "he": "השאלה נראית כמו שאלה בדקדוק, והמשפט הראשון כתוב נכון. אבל מה שהוא אומר לא נכון! החלק הלבן של הביצה הוא החלבון. החלמון צהוב."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L32-towel",
+    "cat": "lateral",
+    "mech": "hidden-meaning",
+    "level": 1,
+    "sticker": "💧",
+    "family": "towel-wetter",
+    "source": "traditional, adapted",
+    "title": {"pt": "Seca e molha-se", "he": "מייבש ונרטב"},
+    "q": {"pt": "O que é que fica cada vez mais molhado quanto mais seca?", "he": "מה נהיה יותר ויותר רטוב, ככל שהוא מייבש יותר?"},
+    "hints": [
+      {"pt": "Não é uma coisa que fica seca. É uma coisa que seca outras.", "he": "זה לא משהו שמתייבש. זה משהו שמייבש דברים אחרים."},
+      {"pt": "Usas isto todos os dias, depois do banho.", "he": "אתה משתמש בזה כל יום, אחרי המקלחת."}
+    ],
+    "answer": {"pt": "Uma toalha.", "he": "מגבת."},
+    "why": {"pt": "Secar e ficar molhado parecem coisas opostas. Mas a toalha seca o teu corpo, e a água que tira de ti fica nela. Quanto mais seca, mais molhada fica!", "he": "לייבש ולהירטב נשמעים כמו הפכים. אבל המגבת מייבשת את הגוף שלך, והמים שהיא לוקחת ממך נשארים בה. ככל שהיא מייבשת יותר, היא נהיית רטובה יותר!"},
+    "alts": [{"pt": "Um pano da loiça.", "he": "מגבת מטבח."}],
+    "visual": null
+  },
+  {
+    "id": "L33-footprints",
+    "cat": "lateral",
+    "mech": "hidden-meaning",
+    "level": 2,
+    "sticker": "🏖️",
+    "family": "footprints",
+    "source": "traditional, adapted",
+    "title": {"pt": "O que fica para trás", "he": "מה שנשאר מאחור"},
+    "q": {"pt": "Quanto mais fazes, mais deixas para trás. Na areia molhada e na neve vês muito bem onde ficaram. O que são?", "he": "ככל שאתה עושה יותר מהם, אתה משאיר יותר מהם מאחוריך. בחול רטוב ובשלג רואים אותם טוב מאוד. מה הם?"},
+    "hints": [
+      {"pt": "Fazes muitas destas todos os dias, sem pensar nisso.", "he": "אתה עושה המון כאלה כל יום, בלי לחשוב על זה."},
+      {"pt": "Quanto mais depressa andas, mais afastadas ficam umas das outras.", "he": "ככל שאתה הולך מהר יותר, הם רחוקים יותר זה מזה."}
+    ],
+    "answer": {"pt": "Pegadas.", "he": "עקבות."},
+    "why": {"pt": "Deixar para trás parece coisa de esquecer ou perder. Mas aqui é mesmo atrás de ti: cada passo que dás deixa uma pegada no chão, e ela fica lá enquanto tu segues em frente.", "he": "להשאיר מאחור נשמע כמו לשכוח או לאבד. אבל כאן זה ממש מאחוריך: כל צעד שאתה עושה משאיר עקבה על הקרקע, והיא נשארת שם בזמן שאתה ממשיך קדימה."},
+    "alts": [{"pt": "Passos.", "he": "צעדים."}],
+    "visual": null
+  },
+  {
+    "id": "L34-fire",
+    "cat": "lateral",
+    "mech": "hidden-meaning",
+    "level": 2,
+    "sticker": "🍽️",
+    "family": "fire-feed-water",
+    "source": "traditional, adapted",
+    "title": {"pt": "Come mas não bebe", "he": "אוכל אבל לא שותה"},
+    "q": {"pt": "Não é um animal nem uma planta. Se lhe deres de comer, cresce. Se lhe deres água, desaparece. O que é?", "he": "זה לא חיה וגם לא צמח. אם תיתן לו לאכול, הוא יגדל. אם תיתן לו מים, הוא ייעלם. מה זה?"},
+    "hints": [
+      {"pt": "Dar de comer aqui não é dar comida de pessoas. É dar-lhe coisas para gastar.", "he": "לתת לאכול זה לא אוכל של אנשים. זה לתת לו דברים שהוא מכלה."},
+      {"pt": "Gosta de lenha e de papel, e é muito quente.", "he": "הוא אוהב עצים ונייר, והוא חם מאוד."}
+    ],
+    "answer": {"pt": "O fogo.", "he": "אש."},
+    "why": {"pt": "Comer e crescer fazem-nos pensar num ser vivo, e esses precisam de água. Mas o fogo come lenha e papel e fica maior. E se lhe deitares água, apaga-se.", "he": "לאכול ולגדול גורמים לנו לחשוב על משהו חי, וכל דבר חי צריך מים. אבל האש אוכלת עצים ונייר ונהיית גדולה יותר. ואם שופכים עליה מים, היא נכבית."},
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "L35-barber",
+    "cat": "lateral",
+    "mech": "simple-explanation",
+    "level": 2,
+    "sticker": "🧔",
+    "family": "barber-beard",
+    "source": "traditional, adapted",
+    "title": {"pt": "A barba do senhor Tiago", "he": "הזקן של אדון איתי"},
+    "q": {"pt": "O senhor Tiago faz a barba vinte vezes por dia, todos os dias. Mesmo assim, tem uma barba comprida que lhe chega ao peito. Como é possível?", "he": "אדון איתי מגלח עשרים פעמים ביום, כל יום. ובכל זאת, יש לו זקן ארוך שמגיע עד החזה. איך זה יכול להיות?"},
+    "hints": [
+      {"pt": "Ouve bem: diz-se que ele faz a barba. Não se diz a quem.", "he": "תקשיב טוב: נאמר שהוא מגלח. לא נאמר את מי."},
+      {"pt": "Pensa no trabalho do senhor Tiago.", "he": "תחשוב על העבודה של אדון איתי."}
+    ],
+    "answer": {"pt": "Ele é barbeiro: faz a barba aos clientes.", "he": "הוא ספר: הוא מגלח את הלקוחות."},
+    "why": {"pt": "Quando ouvimos faz a barba, pensamos que é a barba dele. Mas o senhor Tiago é barbeiro e passa o dia a fazer a barba aos outros. A dele, deixa crescer!", "he": "כששומעים מגלח, חושבים שהוא מגלח את עצמו. אבל אדון איתי הוא ספר, והוא מגלח אנשים אחרים כל היום. את הזקן שלו הוא נותן לגדול!"},
+    "alts": [],
+    "visual": null
+  }
+]

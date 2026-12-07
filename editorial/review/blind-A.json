@@ -1,0 +1,162 @@
+[
+ {
+  "id": "L02-two-dentists",
+  "pt": "Numa aldeia só há dois dentistas, e cada um deles trata dos dentes do outro. Um tem os dentes bonitos e perfeitos. O outro tem os dentes tortos e estragados. Precisas de tratar um dente. Qual dos dois escolhes?",
+  "he": "בכפר קטן יש רק שני רופאי שיניים, וכל אחד מהם מטפל בשיניים של השני. לאחד יש שיניים יפות ומושלמות. לשני יש שיניים עקומות ומקולקלות. אתה צריך לטפל בשן. איזה רופא תבחר?"
+ },
+ {
+  "id": "L03-flat-spare",
+  "pt": "O pai da Inês conduziu o carro cem quilómetros com um pneu furado, completamente vazio. O carro andou normalmente, sem abanar, e nada se estragou: nem o pneu, nem a roda, nem o carro. Como é possível?",
+  "he": "אבא של מאיה נסע במכונית מאה קילומטר עם צמיג מפונצ'ר, ריק לגמרי מאוויר. המכונית נסעה רגיל, בלי לקפץ, ושום דבר לא נהרס: לא הצמיג, לא הגלגל ולא המכונית. איך זה יכול להיות?"
+ },
+ {
+  "id": "L04-three-fishers",
+  "pt": "Dois pais e dois filhos foram pescar. Cada um apanhou exatamente um peixe. Não perderam nenhum, não comeram nenhum e não deram nenhum. Mas chegaram a casa com três peixes, ao todo. Como é possível?",
+  "he": "שני אבות ושני בנים יצאו לדוג. כל אחד מהם תפס בדיוק דג אחד. הם לא איבדו אף דג, לא אכלו ולא נתנו לאף אחד. אבל הם חזרו הביתה עם שלושה דגים בסך הכול. איך זה יכול להיות?"
+ },
+ {
+  "id": "L05-overtake-second",
+  "pt": "Estás numa corrida. Mesmo antes da meta, ultrapassas o corredor que vai em segundo lugar. Em que lugar ficas tu?",
+  "he": "אתה רץ במרוץ. ממש לפני קו הסיום, אתה עוקף את הרץ שנמצא במקום השני. באיזה מקום אתה עכשיו?"
+ },
+ {
+  "id": "L06-overtake-last",
+  "pt": "Numa corrida de cem metros, sempre em linha reta, ultrapassas o corredor que vai em último lugar. Em que lugar ficas tu?",
+  "he": "במרוץ של מאה מטר, כל הזמן בקו ישר, אתה עוקף את הרץ שנמצא במקום האחרון. באיזה מקום אתה עכשיו?"
+ },
+ {
+  "id": "L07-day-28",
+  "pt": "Alguns meses têm trinta dias e outros têm trinta e um. Diz-me lá: quantos meses do ano têm um dia vinte e oito?",
+  "he": "יש חודשים עם שלושים ימים, ויש חודשים עם שלושים ואחד. תגיד לי: בכמה חודשים בשנה יש עשרים ושמונה בחודש?"
+ },
+ {
+  "id": "L08-earth-in-hole",
+  "pt": "O Rui cavou um buraco no quintal com um metro de fundo, um metro de largura e um metro de comprimento. Quanta terra há dentro do buraco?",
+  "he": "יואב חפר בור בחצר: עמוק מטר, רחב מטר וארוך מטר. כמה אדמה יש בתוך הבור?"
+ },
+ {
+  "id": "L09-rooster-egg",
+  "pt": "Um galo sobe ao telhado de uma casa e põe um ovo mesmo na ponta mais alta, exatamente no meio. De um lado do telhado está o jardim, do outro lado está a rua. Para que lado rebola o ovo?",
+  "he": "תרנגול עולה על גג משופע של בית ומטיל ביצה בדיוק בנקודה הכי גבוהה, באמצע. בצד אחד של הגג יש גינה, ובצד השני יש רחוב. לאיזה צד הביצה תתגלגל?"
+ },
+ {
+  "id": "L10-electric-train-smoke",
+  "pt": "Um comboio elétrico anda muito depressa para norte. O vento sopra de oeste. Para que lado vai o fumo do comboio?",
+  "he": "רכבת חשמלית נוסעת מהר מאוד צפונה. הרוח נושבת ממערב. לאיזה כיוון הולך העשן של הרכבת?"
+ },
+ {
+  "id": "L11-feathers-iron",
+  "pt": "O que é que pesa mais: um quilo de penas ou um quilo de ferro?",
+  "he": "מה יותר כבד: קילו נוצות או קילו ברזל?"
+ },
+ {
+  "id": "L12-dog-into-forest",
+  "pt": "Há uma floresta redonda. Um cão entra nela a correr, sempre a direito, e nunca se cansa. Até onde consegue ele correr para dentro da floresta?",
+  "he": "יש יער עגול. כלב נכנס אליו בריצה, תמיד ישר קדימה, ואף פעם לא מתעייף. עד איפה הוא יכול לרוץ לתוך היער?"
+ },
+ {
+  "id": "L13-one-match",
+  "pt": "Entras numa cabana escura e gelada. Só tens um fósforo. Na cabana há uma vela, um candeeiro a petróleo e uma lareira com lenha. O que acendes primeiro?",
+  "he": "אתה נכנס לבקתה חשוכה וקפואה. יש לך רק גפרור אחד. בבקתה יש נר, מנורת נפט וקמין עם עצים. מה תדליק קודם?"
+ },
+ {
+  "id": "L14-dry-hair-rain",
+  "pt": "O senhor Rui andou meia hora à chuva forte. Não tinha guarda-chuva, nem chapéu, nem capuz, nem nada na cabeça. A roupa ficou encharcada, mas nem um cabelo da cabeça dele se molhou. Como é possível?",
+  "he": "האיש הלך חצי שעה בגשם חזק. לא הייתה לו מטרייה, לא כובע, לא ברדס ושום דבר על הראש. כל הבגדים שלו נרטבו לגמרי, אבל אף שערה על הראש שלו לא נרטבה. איך זה יכול להיות?"
+ },
+ {
+  "id": "L15-two-coins",
+  "pt": "Tenho duas moedas de euro no bolso. Juntas, valem trinta cêntimos. Uma delas não é uma moeda de dez cêntimos. Que moedas são?",
+  "he": "יש לי בכיס שני מטבעות של יורו. ביחד הם שווים שלושים סנט. אחד מהם הוא לא מטבע של עשרה סנט. אילו מטבעות אלה?"
+ },
+ {
+  "id": "L16-apples-you-took",
+  "pt": "Em cima da mesa há três maçãs. Tu tiras duas. Quantas maçãs tens tu?",
+  "he": "על השולחן יש שלושה תפוחים. אתה לוקח שניים. כמה תפוחים יש לך?"
+ },
+ {
+  "id": "L17-all-but-nine",
+  "pt": "Um pastor tinha dezassete ovelhas. Um dia, o portão ficou aberto e fugiram todas menos nove. Quantas ovelhas ficaram com o pastor?",
+  "he": "לרועה היו שבע עשרה כבשים. יום אחד השער נשאר פתוח, וכולן ברחו חוץ מתשע. כמה כבשים נשארו אצל הרועה?"
+ },
+ {
+  "id": "L18-four-sisters",
+  "pt": "Numa família há quatro irmãs. Cada uma delas tem exatamente um irmão. Quantos filhos há nessa família, ao todo?",
+  "he": "במשפחה אחת יש ארבע אחיות. לכל אחת מהן יש בדיוק אח אחד. כמה ילדים יש במשפחה בסך הכול?"
+ },
+ {
+  "id": "L19-short-man-lift",
+  "pt": "Um homem muito baixinho mora no décimo andar. Para descer, vai de elevador até ao rés-do-chão. Para subir, só vai de elevador até ao sexto andar e sobe o resto a pé. Mas nos dias de chuva, ou quando há mais alguém no elevador, vai de elevador até ao décimo. Porquê?",
+  "he": "איש נמוך מאוד גר בקומה העשירית. כשהוא יורד, הוא נוסע במעלית עד קומת הקרקע. כשהוא עולה, הוא נוסע במעלית רק עד הקומה השישית, ומשם ממשיך ברגל. אבל בימים גשומים, או כשיש עוד מישהו במעלית, הוא נוסע במעלית עד העשירית. למה?"
+ },
+ {
+  "id": "L20-glass-of-water",
+  "pt": "Um homem entra num café e pede um copo de água. O empregado, de repente, salta para a frente dele e grita: Buuu! O homem dá um pulo, sorri, diz obrigado e sai muito contente, sem beber a água. Porquê?",
+  "he": "איש נכנס לבית קפה ומבקש כוס מים. פתאום המלצר קופץ מולו וצועק: בווו! האיש נבהל, מחייך, אומר תודה רבה ויוצא שמח, בלי לשתות את המים. למה?"
+ },
+ {
+  "id": "L21-bottom-rung",
+  "pt": "Um homem que limpa janelas estava numa escada de vinte metros, encostada a um prédio. Escorregou e caiu da escada para o chão duro, sem nada para o amparar. Levantou-se logo, sem um único arranhão. Como é possível?",
+  "he": "איש שמנקה חלונות עמד על סולם של עשרים מטר, שנשען על בניין. הוא החליק ונפל מהסולם על הקרקע הקשה, בלי שום דבר שיתפוס אותו. הוא קם מיד, בלי שריטה אחת. איך זה יכול להיות?"
+ },
+ {
+  "id": "L22-hold-left-hand",
+  "pt": "Há uma coisa que consegues segurar com a mão direita, mas nunca, nunca com a mão esquerda. O que é?",
+  "he": "יש משהו שאתה יכול להחזיק ביד ימין, אבל אף פעם, אף פעם לא ביד שמאל. מה זה?"
+ },
+ {
+  "id": "L24-fourth-daughter",
+  "pt": "O pai da Rita tem quatro filhas. Três delas chamam-se Primavera, Verão e Outono. Como se chama a quarta filha?",
+  "he": "לאבא של נועה יש ארבע בנות. לשלוש מהן קוראים אביב, קיץ וסתיו. איך קוראים לבת הרביעית?"
+ },
+ {
+  "id": "L25-lorry-under-bridge",
+  "pt": "Um camião vazio ficou entalado debaixo de uma ponte baixa: é só dois centímetros mais alto do que a passagem. Não consegue andar para a frente nem para trás. Como é que o condutor o tira dali, sem estragar a ponte, nem a estrada, nem o camião?",
+  "he": "משאית ריקה נתקעה מתחת לגשר נמוך: היא גבוהה רק בשני סנטימטרים מדי. היא לא יכולה לנסוע לא קדימה ולא אחורה. איך הנהג יוציא אותה משם, בלי להרוס את הגשר, את הכביש או את המשאית?"
+ },
+ {
+  "id": "L26-chess-three-wins",
+  "pt": "O Tiago e o Rui são amigos e passaram a tarde a jogar xadrez. Cada um jogou cinco partidas. Não houve nenhum empate. No fim, o Tiago tinha ganho três partidas, e o Rui também tinha ganho três. Como é possível?",
+  "he": "איתי ויואב חברים, והם שיחקו שחמט כל אחר הצהריים. כל אחד שיחק חמישה משחקים. לא היה אף תיקו. בסוף, איתי ניצח בשלושה משחקים, וגם יואב ניצח בשלושה. איך זה יכול להיות?"
+ },
+ {
+  "id": "L27-ball-comes-back",
+  "pt": "Como consegues atirar uma bola de maneira que ela volte sozinha para as tuas mãos? Ela não pode bater em nada, ninguém a pode apanhar nem devolver, e não tem nada preso a ela.",
+  "he": "איך אתה יכול לזרוק כדור כך שהוא יחזור לבד לידיים שלך? אסור לו לפגוע בשום דבר, אף אחד לא יכול לתפוס אותו או להחזיר אותו, ושום דבר לא קשור אליו."
+ },
+ {
+  "id": "L28-jump-higher-than-house",
+  "pt": "Sem trampolim e sem superpoderes, consegues saltar mais alto do que uma casa de três andares?",
+  "he": "בלי טרמפולינה ובלי כוחות על, אתה יכול לקפוץ יותר גבוה מבית של שלוש קומות?"
+ },
+ {
+  "id": "L30-haystacks",
+  "pt": "Um agricultor tem três montes de feno num campo e quatro montes de feno noutro campo. Com uma forquilha, leva todo o feno para o mesmo sítio e mistura tudo. Quantos montes de feno tem agora?",
+  "he": "לחקלאי יש שלוש ערימות חציר בשדה אחד, וארבע ערימות חציר בשדה אחר. עם קלשון, הוא מעביר את כל החציר לאותו מקום ומערבב את הכול. כמה ערימות חציר יש לו עכשיו?"
+ },
+ {
+  "id": "L31-egg-yolk",
+  "pt": "Uma pergunta de português. Qual destas frases está certa? A primeira diz: a gema do ovo é branca. A segunda diz: a gema do ovo é branco.",
+  "he": "שאלה בעברית. איזה משפט נכון? המשפט הראשון: החלמון של הביצה לבן. המשפט השני: החלמון של הביצה לבנה."
+ },
+ {
+  "id": "L32-towel",
+  "pt": "O que é que fica cada vez mais molhado quanto mais seca?",
+  "he": "מה נהיה יותר ויותר רטוב, ככל שהוא מייבש יותר?"
+ },
+ {
+  "id": "L33-footprints",
+  "pt": "Quanto mais fazes, mais deixas para trás. Na areia molhada e na neve vês muito bem onde ficaram. O que são?",
+  "he": "ככל שאתה עושה יותר מהם, אתה משאיר יותר מהם מאחוריך. בחול רטוב ובשלג רואים אותם טוב מאוד. מה הם?"
+ },
+ {
+  "id": "L34-fire",
+  "pt": "Não é um animal nem uma planta. Se lhe deres de comer, cresce. Se lhe deres água, desaparece. O que é?",
+  "he": "זה לא חיה וגם לא צמח. אם תיתן לו לאכול, הוא יגדל. אם תיתן לו מים, הוא ייעלם. מה זה?"
+ },
+ {
+  "id": "L35-barber",
+  "pt": "O senhor Tiago faz a barba vinte vezes por dia, todos os dias. Mesmo assim, tem uma barba comprida que lhe chega ao peito. Como é possível?",
+  "he": "אדון איתי מגלח עשרים פעמים ביום, כל יום. ובכל זאת, יש לו זקן ארוך שמגיע עד החזה. איך זה יכול להיות?"
+ }
+]

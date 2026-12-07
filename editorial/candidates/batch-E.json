@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "D01-white-cows",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 1,
+    "sticker": "🐄",
+    "family": "priming-milk",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Branco, branco, branco",
+      "he": "לבן, לבן, לבן"
+    },
+    "q": {
+      "pt": "Diz a palavra «branco» cinco vezes seguidas, em voz alta e depressa. Já está? Agora responde logo, sem pensar muito: o que é que as vacas bebem?",
+      "he": "תגיד את המילה \"לבן\" חמש פעמים ברצף, בקול ומהר. סיימת? עכשיו תענה מיד, בלי לחשוב יותר מדי: מה פרות שותות?"
+    },
+    "hints": [
+      {
+        "pt": "Será que a palavra que repetiste te empurrou para a resposta errada?",
+        "he": "אולי המילה שחזרת עליה דחפה אותך לתשובה הלא נכונה?"
+      },
+      {
+        "pt": "O leite sai das vacas. Mas quando uma vaca tem sede, o que bebe?",
+        "he": "חלב יוצא מהפרה. אבל כשפרה צמאה, מה היא שותה?"
+      }
+    ],
+    "answer": {
+      "pt": "Água. As vacas bebem água, não leite.",
+      "he": "מים. פרות שותות מים, לא חלב."
+    },
+    "why": {
+      "pt": "Depois de dizeres «branco» tantas vezes, a cabeça salta logo para o leite, que é branco e vem das vacas. Mas o leite é o que as vacas dão, não o que bebem. Quando têm sede, bebem água, tal como tu.",
+      "he": "אחרי שאמרת \"לבן\" כל כך הרבה פעמים, הראש קופץ ישר לחלב, שהוא לבן ומגיע מפרות. אבל חלב זה מה שהפרות נותנות, לא מה שהן שותות. כשהן צמאות, הן שותות מים, בדיוק כמוך."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D02-bus-driver-eyes",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "🚌",
+    "family": "you-are-the-driver",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "O motorista misterioso",
+      "he": "הנהג המסתורי"
+    },
+    "q": {
+      "pt": "Imagina que és tu a conduzir um autocarro. Na primeira paragem entram sete pessoas. Na segunda saem três e entram duas. Na terceira saem quatro e entra uma. Na quarta não entra ninguém e saem duas. De que cor são os olhos do motorista do autocarro?",
+      "he": "תדמיין שאתה נוהג באוטובוס. בתחנה הראשונה עולים שבעה אנשים. בשנייה יורדים שלושה ועולים שניים. בשלישית יורדים ארבעה ועולה אחד. ברביעית אף אחד לא עולה ויורדים שניים. מה צבע העיניים של נהג האוטובוס?"
+    },
+    "hints": [
+      {
+        "pt": "Volta à primeira frase da história. Quem está ao volante?",
+        "he": "תחזור למשפט הראשון בסיפור. מי יושב מאחורי ההגה?"
+      },
+      {
+        "pt": "Esquece os passageiros. A primeira frase já diz quem é o motorista.",
+        "he": "תשכח מהנוסעים. המשפט הראשון כבר אומר מי הנהג."
+      }
+    ],
+    "answer": {
+      "pt": "Da cor dos teus olhos, porque o motorista és tu.",
+      "he": "בצבע של העיניים שלך, כי הנהג זה אתה."
+    },
+    "why": {
+      "pt": "A história enche-te de números e tu começas logo a contar passageiros. Mas a primeira frase já dizia tudo: és tu que conduzes o autocarro. Por isso, os olhos do motorista são os teus.",
+      "he": "הסיפור ממלא אותך במספרים, ואתה מתחיל מיד לספור נוסעים. אבל המשפט הראשון כבר אמר הכול: אתה נוהג באוטובוס. לכן העיניים של הנהג הן העיניים שלך."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D03-moses-ark",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "🌧️",
+    "family": "moses-illusion",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Animais aos pares",
+      "he": "חיות בזוגות"
+    },
+    "q": {
+      "pt": "Toda a gente conhece a história da arca e do grande dilúvio. Quantos animais de cada espécie levou Moisés para dentro da arca?",
+      "he": "כולם מכירים את הסיפור על התיבה והמבול הגדול. כמה חיות מכל סוג לקח משה לתוך התיבה?"
+    },
+    "hints": [
+      {
+        "pt": "Ouve com muita atenção o nome da pessoa na pergunta.",
+        "he": "תקשיב טוב מאוד לשם של האיש בשאלה."
+      },
+      {
+        "pt": "Lembras-te de quem construiu a arca? É a mesma pessoa da pergunta?",
+        "he": "אתה זוכר מי בנה את התיבה? זה אותו אדם שבשאלה?"
+      }
+    ],
+    "answer": {
+      "pt": "Nenhum. Quem levou os animais na arca foi Noé, não Moisés.",
+      "he": "אף אחת. מי שלקח את החיות לתיבה היה נח, לא משה."
+    },
+    "why": {
+      "pt": "Quase toda a gente responde «dois», porque a história é conhecida e o nome parece certo. Mas quem construiu a arca e levou os animais aos pares foi Noé. Moisés é de outra história e não levou animal nenhum.",
+      "he": "כמעט כולם עונים \"שתיים\", כי הסיפור מוכר והשם נשמע נכון. אבל מי שבנה את התיבה ולקח את החיות בזוגות היה נח. משה הוא מסיפור אחר, והוא לא לקח אף חיה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D05-month-initials",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "🔤",
+    "family": "initials-sequence",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "A letra que falta",
+      "he": "האות החסרה"
+    },
+    "q": {
+      "pt": "Estas letras seguem uma regra que conheces muito bem: J, F, M, A, M, J, J, A, S, O, N. Falta só mais uma letra para fechar a lista. Qual é?",
+      "he": "האותיות האלה הולכות לפי חוק שאתה מכיר טוב מאוד: יוד, פא, מם, אלף, מם, יוד, יוד, אלף, סמך, אלף, נון. חסרה רק עוד אות אחת כדי לסגור את הרשימה. איזו אות?"
+    },
+    "hints": [
+      {
+        "pt": "Não procures uma regra de letras. Cada letra é o início de uma palavra.",
+        "he": "אל תחפש חוק של אותיות. כל אות היא התחלה של מילה."
+      },
+      {
+        "pt": "A lista completa tem doze palavras, e passas por todas elas uma vez por ano.",
+        "he": "ברשימה המלאה יש שתים עשרה מילים, ואתה עובר את כולן פעם אחת בשנה."
+      }
+    ],
+    "answer": {
+      "pt": "D, de dezembro.",
+      "he": "דלת, של דצמבר."
+    },
+    "why": {
+      "pt": "São as primeiras letras dos meses: janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro. Falta dezembro, que começa por D. Parece difícil porque não pensamos nas palavras escondidas por trás das letras.",
+      "he": "אלה האותיות הראשונות של החודשים: ינואר, פברואר, מרץ, אפריל, מאי, יוני, יולי, אוגוסט, ספטמבר, אוקטובר, נובמבר. חסר דצמבר, שמתחיל בדלת. זה נראה קשה, כי לא חושבים על המילים שמסתתרות מאחורי האותיות."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D06-repeated-word",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 3,
+    "sticker": "🔺",
+    "family": "repeated-word",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "A frase do triângulo",
+      "he": "המשפט במשולש"
+    },
+    "q": {
+      "pt": "Na imagem há um triângulo com uma frase curta lá dentro. Lê a frase em voz alta, uma só vez. Agora diz: o que está lá escrito, exatamente?",
+      "he": "בתמונה יש משולש, ובתוכו משפט קצר. תקרא את המשפט בקול, פעם אחת בלבד. עכשיו תגיד: מה בדיוק כתוב שם?"
+    },
+    "hints": [
+      {
+        "pt": "Lê outra vez, mas tapa as palavras e destapa-as uma a uma.",
+        "he": "תקרא שוב, אבל תכסה את המילים ותגלה אותן אחת אחת."
+      },
+      {
+        "pt": "Olha com atenção para o fim da primeira linha e para o início da segunda.",
+        "he": "תסתכל טוב על סוף השורה הראשונה ועל תחילת השורה השנייה."
+      }
+    ],
+    "answer": {
+      "pt": "Diz «Lisboa na na primavera»: a palavra «na» está escrita duas vezes.",
+      "he": "כתוב \"טיול אל אל הים\": המילה \"אל\" כתובה פעמיים."
+    },
+    "why": {
+      "pt": "A cabeça conhece a frase e lê-a de uma vez, saltando a palavra repetida. Como uma está no fim de uma linha e a outra no início da seguinte, quase ninguém repara. Os olhos veem as duas, mas a cabeça só lê uma.",
+      "he": "הראש מכיר את המשפט וקורא אותו בבת אחת, ומדלג על המילה הכפולה. כי אחת נמצאת בסוף שורה והשנייה בתחילת השורה הבאה, כמעט אף אחד לא שם לב. העיניים רואות את שתיהן, אבל הראש קורא רק אחת."
+    },
+    "alts": [],
+    "visual": {
+      "t": "repeated-word",
+      "text": {
+        "pt": [
+          "Lisboa na",
+          "na primavera"
+        ],
+        "he": [
+          "טיול אל",
+          "אל הים"
+        ]
+      }
+    }
+  },
+  {
+    "id": "D07-train-stops",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "🚆",
+    "family": "question-switch",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Conta comigo",
+      "he": "תספור איתי"
+    },
+    "q": {
+      "pt": "Um comboio sai de Lisboa com dez pessoas. Na primeira paragem entram quatro. Na paragem seguinte saem três. Mais à frente, noutra paragem, saem seis e entram duas. Por fim, o comboio chega ao Porto. Entre Lisboa e o Porto, quantas vezes parou o comboio pelo caminho?",
+      "he": "רכבת יוצאת מליסבון עם עשרה אנשים. בתחנה הראשונה עולים ארבעה. בתחנה הבאה יורדים שלושה. אחר כך, בעוד תחנה, יורדים שישה ועולים שניים. בסוף הרכבת מגיעה לפורטו. בדרך, בין ליסבון לפורטו, כמה פעמים עצרה הרכבת?"
+    },
+    "hints": [
+      {
+        "pt": "A pergunta não é sobre pessoas. Ouve outra vez o que te perguntaram.",
+        "he": "השאלה היא לא על אנשים. תקשיב שוב למה ששאלו אותך."
+      },
+      {
+        "pt": "Ouve a história de novo e conta só as vezes em que o comboio para.",
+        "he": "תקשיב לסיפור מההתחלה ותספור רק את הפעמים שהרכבת עוצרת."
+      }
+    ],
+    "answer": {
+      "pt": "Três vezes.",
+      "he": "שלוש פעמים."
+    },
+    "why": {
+      "pt": "Enquanto ouves, a cabeça começa logo a somar e a tirar passageiros, porque acha que vai ser essa a pergunta. Mas a pergunta era sobre as paragens pelo caminho: a primeira, a seguinte e mais uma. São três. Quantas pessoas ficaram não interessava.",
+      "he": "בזמן שאתה מקשיב, הראש מתחיל מיד לחבר ולהוריד נוסעים, כי הוא בטוח שזו תהיה השאלה. אבל השאלה הייתה על התחנות בדרך: הראשונה, הבאה ועוד אחת. שלוש. כמה אנשים נשארו בכלל לא היה חשוב."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D08-cat-names",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "🐈",
+    "family": "misleading-names",
+    "source": "original",
+    "title": {
+      "pt": "Os gatos da avó",
+      "he": "החתולים של סבתא"
+    },
+    "q": {
+      "pt": "A avó Rosa tem três gatos. O Carvão é branquinho como leite. A Neve é cor de laranja. E o Tigre é todo preto, do nariz à ponta da cauda. A avó pede-te: «Vai buscar o gato preto, se fazes favor.» Qual dos três vais buscar?",
+      "he": "לסבתא יש שלושה חתולים. החתול פחם לבן כמו חלב. החתולה שלג כתומה. והחתול נמר שחור לגמרי, מהאף ועד קצה הזנב. סבתא מבקשת ממך: \"תביא לי בבקשה את החתול השחור.\" איזה מהשלושה תביא?"
+    },
+    "hints": [
+      {
+        "pt": "Os nomes dos gatos podem estar a enganar-te.",
+        "he": "יכול להיות שהשמות של החתולים מבלבלים אותך."
+      },
+      {
+        "pt": "Ouve outra vez e, para cada gato, repara só na cor que a avó diz que ele tem.",
+        "he": "תקשיב שוב, ובכל חתול תשים לב רק לצבע שלו לפי הסיפור."
+      }
+    ],
+    "answer": {
+      "pt": "O Tigre.",
+      "he": "את נמר."
+    },
+    "why": {
+      "pt": "O nome Carvão faz pensar em preto, mas o Carvão é branco. O nome Tigre faz pensar em riscas cor de laranja, mas o Tigre é todo preto. Os nomes não dizem a cor: o que conta é o que a história diz.",
+      "he": "השם פחם גורם לחשוב על שחור, אבל פחם לבן. השם נמר גורם לחשוב על פסים כתומים, אבל נמר שחור לגמרי. השמות לא אומרים מה הצבע: מה שקובע זה מה שכתוב בסיפור."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D09-ten-hands",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "✋",
+    "family": "hands-not-people",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Dedos e mais dedos",
+      "he": "אצבעות ועוד אצבעות"
+    },
+    "q": {
+      "pt": "Tens cinco dedos em cada mão, e dez dedos nas duas mãos. Agora, sem fazer batota: quantos dedos há em dez mãos?",
+      "he": "יש לך חמש אצבעות בכל יד, ועשר אצבעות בשתי הידיים. עכשיו, בלי לרמות: כמה אצבעות יש בעשר ידיים?"
+    },
+    "hints": [
+      {
+        "pt": "Ouve com atenção a última palavra da pergunta.",
+        "he": "תקשיב טוב למילה האחרונה בשאלה."
+      },
+      {
+        "pt": "Dez mãos não são dez pessoas. Quantos dedos tem uma só mão?",
+        "he": "עשר ידיים זה לא עשרה אנשים. כמה אצבעות יש ביד אחת?"
+      }
+    ],
+    "answer": {
+      "pt": "Cinquenta.",
+      "he": "חמישים."
+    },
+    "why": {
+      "pt": "Muita gente responde cem, porque ouve «dez» e pensa em dez pessoas. Mas a pergunta fala de dez mãos, não de dez pessoas. Cada mão tem cinco dedos, e dez vezes cinco dá cinquenta.",
+      "he": "הרבה אנשים עונים מאה, כי הם שומעים \"עשר\" וחושבים על עשרה אנשים. אבל השאלה מדברת על עשר ידיים, לא על עשרה אנשים. בכל יד יש חמש אצבעות, ועשר פעמים חמש זה חמישים."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D10-painter-nines",
+    "cat": "detail",
+    "mech": "systematic-search",
+    "level": 3,
+    "sticker": "🖌️",
+    "family": "count-digit-nine",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "O pintor de portas",
+      "he": "צובע הדלתות"
+    },
+    "q": {
+      "pt": "O senhor Rui vai pintar os números das portas de uma rua, do um até ao cem, um número em cada porta. Quantas vezes vai ele pintar o algarismo nove?",
+      "he": "יוסי צריך לצבוע את המספרים על הדלתות ברחוב, מאחת עד מאה, מספר אחד על כל דלת. כמה פעמים הוא יצבע את הספרה תשע?"
+    },
+    "hints": [
+      {
+        "pt": "O nove não aparece só à direita dos números. Pode aparecer à esquerda.",
+        "he": "התשע לא מופיע רק בצד ימין של המספר. הוא יכול להופיע גם בצד שמאל."
+      },
+      {
+        "pt": "Conta à parte os que acabam em nove e os que começam por nove. Cuidado com o noventa e nove.",
+        "he": "תספור בנפרד מספרים שנגמרים בתשע ומספרים שמתחילים בתשע. תיזהר עם תשעים ותשע."
+      }
+    ],
+    "answer": {
+      "pt": "Vinte vezes.",
+      "he": "עשרים פעמים."
+    },
+    "why": {
+      "pt": "Quase toda a gente conta só os números que acabam em nove, do nove ao noventa e nove. Isso dá dez. Mas esquece os noventa: do noventa ao noventa e nove, todos começam por nove. São mais dez, e o noventa e nove tem dois noves. Ao todo, vinte.",
+      "he": "כמעט כולם סופרים רק את המספרים שנגמרים בתשע, מתשע ועד תשעים ותשע. זה עשר. אבל שוכחים את התשעים: מתשעים ועד תשעים ותשע, כולם מתחילים בתשע. זה עוד עשר, ובתשעים ותשע יש שתי תשיעיות. ביחד, עשרים."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D11-impossible-race",
+    "cat": "detail",
+    "mech": "contradiction",
+    "level": 3,
+    "sticker": "🏁",
+    "family": "circular-order",
+    "source": "original",
+    "title": {
+      "pt": "Quem chegou primeiro?",
+      "he": "מי הגיע ראשון?"
+    },
+    "q": {
+      "pt": "Três amigos fizeram uma corrida até à árvore, e ninguém chegou ao mesmo tempo que outro. O Rui chegou antes do Tiago. O Tiago chegou antes da Inês. E a Inês chegou antes do Rui. Quem ganhou a corrida?",
+      "he": "שלושה חברים עשו מרוץ עד העץ, ואף אחד לא הגיע באותו רגע עם מישהו אחר. איתי הגיע לפני יואב. יואב הגיע לפני מאיה. ומאיה הגיעה לפני איתי. מי ניצח במרוץ?"
+    },
+    "hints": [
+      {
+        "pt": "Tenta pôr os três amigos por ordem, do primeiro ao último.",
+        "he": "תנסה לסדר את שלושת החברים לפי הסדר, מהראשון ועד האחרון."
+      },
+      {
+        "pt": "O Rui chegou antes do Tiago, e o Tiago antes da Inês. Quem chegou antes: o Rui ou a Inês?",
+        "he": "איתי הגיע לפני יואב, ויואב לפני מאיה. אז מי הגיע קודם: איתי או מאיה?"
+      }
+    ],
+    "answer": {
+      "pt": "Ninguém: a história é impossível, as três frases não podem ser todas verdade.",
+      "he": "אף אחד: הסיפור בלתי אפשרי, שלושת המשפטים לא יכולים להיות כולם נכונים."
+    },
+    "why": {
+      "pt": "Cada frase sozinha parece normal. Mas se o Rui ficou à frente do Tiago, e o Tiago à frente da Inês, então o Rui ficou à frente da Inês. A última frase diz o contrário. Por isso, a corrida não pode ter acontecido assim.",
+      "he": "כל משפט לבד נשמע רגיל. אבל אם איתי היה לפני יואב, ויואב לפני מאיה, אז איתי היה לפני מאיה. המשפט האחרון אומר את ההפך. לכן המרוץ לא יכול היה לקרות ככה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D12-thousands-sum",
+    "cat": "detail",
+    "mech": "intuition-trap",
+    "level": 3,
+    "sticker": "🧮",
+    "family": "thousands-sum",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Conta de cabeça",
+      "he": "תרגיל בראש"
+    },
+    "q": {
+      "pt": "Faz esta conta de cabeça, depressa e sem papel. Começa com mil. Soma quarenta. Soma mil. Soma trinta. Soma mais mil. Soma vinte. Soma mais mil. E soma dez. Quanto dá?",
+      "he": "תחשב את זה בראש, מהר ובלי דף. תתחיל מאלף. תוסיף ארבעים. תוסיף אלף. תוסיף שלושים. תוסיף עוד אלף. תוסיף עשרים. תוסיף עוד אלף. ותוסיף עשר. כמה יצא?"
+    },
+    "hints": [
+      {
+        "pt": "As contas são fáceis. A armadilha está no último passo.",
+        "he": "החשבון קל. המלכודת נמצאת בצעד האחרון."
+      },
+      {
+        "pt": "Antes do último passo tens quatro mil e noventa. Quanto é noventa mais dez?",
+        "he": "לפני הצעד האחרון יש לך ארבעת אלפים ותשעים. כמה זה תשעים ועוד עשר?"
+      }
+    ],
+    "answer": {
+      "pt": "Quatro mil e cem.",
+      "he": "ארבעת אלפים ומאה."
+    },
+    "why": {
+      "pt": "Muita gente diz cinco mil. Depois de tantos «mil», quando tens quatro mil e noventa e somas dez, a cabeça salta para o milhar seguinte. Mas noventa mais dez dá cem, não mil. O resultado certo é quatro mil e cem.",
+      "he": "הרבה אנשים אומרים חמשת אלפים. אחרי כל כך הרבה \"אלף\", כשיש לך ארבעת אלפים ותשעים ומוסיפים עשר, הראש קופץ לאלף הבא. אבל תשעים ועוד עשר זה מאה, לא אלף. התשובה הנכונה היא ארבעת אלפים ומאה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D13-meeting-point",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 3,
+    "sticker": "🚲",
+    "family": "meeting-same-place",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Encontro na estrada",
+      "he": "פגישה בדרך"
+    },
+    "q": {
+      "pt": "Às dez da manhã, o Tiago sai de Lisboa de bicicleta, muito depressa, a caminho de Sintra. À mesma hora, a avó sai de Sintra a pé, devagarinho, pela mesma estrada, a caminho de Lisboa. Quando os dois se encontrarem, qual deles estará mais perto de Sintra?",
+      "he": "בעשר בבוקר יואב יוצא מליסבון באופניים, מהר מאוד, בדרך לסינטרה. באותה שעה סבתא יוצאת מסינטרה ברגל, לאט לאט, באותה דרך, לכיוון ליסבון. כשהם ייפגשו, מי מהם יהיה יותר קרוב לסינטרה?"
+    },
+    "hints": [
+      {
+        "pt": "Não faças contas de velocidade. Pensa no que quer dizer «encontrar-se».",
+        "he": "אל תחשב מהירויות. תחשוב מה זה אומר \"להיפגש\"."
+      },
+      {
+        "pt": "Quando duas pessoas se encontram na estrada, onde está cada uma delas?",
+        "he": "כששני אנשים נפגשים בדרך, איפה נמצא כל אחד מהם?"
+      }
+    ],
+    "answer": {
+      "pt": "Nenhum: quando se encontram, estão no mesmo sítio, à mesma distância de Sintra.",
+      "he": "אף אחד: כשהם נפגשים הם באותו מקום, באותו מרחק מסינטרה."
+    },
+    "why": {
+      "pt": "A velocidade engana: parece que quem vai mais depressa fica mais longe de casa. Mas a pergunta é sobre o momento em que se encontram, e nesse momento estão os dois no mesmo ponto da estrada. Por isso, estão exatamente à mesma distância de Sintra.",
+      "he": "המהירות מבלבלת: נדמה שמי שנוסע מהר יותר יהיה רחוק יותר מהבית. אבל השאלה היא על הרגע שבו הם נפגשים, וברגע הזה שניהם באותה נקודה בדרך. לכן הם בדיוק באותו מרחק מסינטרה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D14-score-before-kickoff",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 2,
+    "sticker": "⚽",
+    "family": "score-before-kickoff",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "O adivinho do futebol",
+      "he": "המנחש של הכדורגל"
+    },
+    "q": {
+      "pt": "O Rui diz que consegue adivinhar o resultado de qualquer jogo de futebol antes de o jogo começar. E nunca falha, nem uma vez. Como é que ele faz?",
+      "he": "איתי אומר שהוא יכול לנחש את התוצאה של כל משחק כדורגל לפני שהמשחק מתחיל. והוא אף פעם לא טועה, אפילו לא פעם אחת. איך הוא עושה את זה?"
+    },
+    "hints": [
+      {
+        "pt": "Ouve bem: quando é que ele diz o resultado?",
+        "he": "תקשיב טוב: מתי הוא אומר את התוצאה?"
+      },
+      {
+        "pt": "Antes do apito inicial, quantos golos já marcou cada equipa?",
+        "he": "לפני שריקת הפתיחה, כמה שערים כבר הבקיעה כל קבוצה?"
+      }
+    ],
+    "answer": {
+      "pt": "Antes de o jogo começar, o resultado é sempre zero a zero.",
+      "he": "לפני שהמשחק מתחיל, התוצאה תמיד אפס אפס."
+    },
+    "why": {
+      "pt": "Pensamos logo que ele adivinha como o jogo vai acabar. Mas ele só disse que adivinha o resultado antes de o jogo começar. Nesse momento ainda ninguém marcou, por isso está sempre zero a zero.",
+      "he": "ישר חושבים שהוא מנחש איך המשחק ייגמר. אבל הוא רק אמר שהוא מנחש את התוצאה לפני שהמשחק מתחיל. ברגע הזה אף אחד עוד לא הבקיע, אז התוצאה תמיד אפס אפס."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D15-ice-cream-queue",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 3,
+    "sticker": "🍦",
+    "family": "counted-twice-in-line",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "A fila do gelado",
+      "he": "התור לגלידה"
+    },
+    "q": {
+      "pt": "Na fila para o gelado, a Leonor está em quinto lugar a contar da frente. E também está em quinto lugar a contar de trás. Quantas crianças há na fila?",
+      "he": "בתור לגלידה, מאיה עומדת חמישית מההתחלה. והיא גם חמישית מהסוף. כמה ילדים יש בתור?"
+    },
+    "hints": [
+      {
+        "pt": "Cuidado para não contares a mesma pessoa duas vezes.",
+        "he": "תיזהר לא לספור את אותה ילדה פעמיים."
+      },
+      {
+        "pt": "Quantas crianças estão à frente da Leonor? E quantas estão atrás dela?",
+        "he": "כמה ילדים עומדים לפני מאיה? וכמה עומדים אחריה?"
+      }
+    ],
+    "answer": {
+      "pt": "Nove.",
+      "he": "תשעה."
+    },
+    "why": {
+      "pt": "A conta rápida é cinco mais cinco, dez. Mas assim contas a Leonor duas vezes, uma de cada lado. Há quatro crianças à frente dela, quatro atrás, e ela no meio: nove.",
+      "he": "החשבון המהיר הוא חמש ועוד חמש, עשר. אבל ככה סופרים את מאיה פעמיים, פעם מכל צד. יש ארבעה ילדים לפניה, ארבעה אחריה, והיא באמצע: תשעה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "D16-road-to-sintra",
+    "cat": "detail",
+    "mech": "careful-reading",
+    "level": 3,
+    "sticker": "🧺",
+    "family": "st-ives",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "A caminho de Sintra",
+      "he": "בדרך לסינטרה"
+    },
+    "q": {
+      "pt": "Quando eu ia a caminho de Sintra, cruzei-me com um senhor que vinha de lá. O senhor levava três cestos. Em cada cesto iam três gatos. Quantos iam a caminho de Sintra?",
+      "he": "כשהלכתי לסינטרה, פגשתי בדרך איש שחזר משם. האיש סחב שלושה סלים. בכל סל היו שלושה חתולים. כמה הלכו לסינטרה?"
+    },
+    "hints": [
+      {
+        "pt": "Antes de fazeres contas, pergunta-te para onde ia cada um.",
+        "he": "לפני שאתה מחשב, תשאל את עצמך לאן הלך כל אחד."
+      },
+      {
+        "pt": "O senhor vinha de Sintra. Então, para onde iam ele e os gatos?",
+        "he": "האיש חזר מסינטרה. אז לאן הלכו הוא והחתולים?"
+      }
+    ],
+    "answer": {
+      "pt": "Só uma pessoa: eu, quem conta a história.",
+      "he": "רק אחד: אני, מי שמספר את הסיפור."
+    },
+    "why": {
+      "pt": "A cabeça adora multiplicar: três cestos com três gatos dá nove gatos, mais o senhor, mais eu. Mas o senhor vinha de Sintra, ia para o outro lado, e os gatos iam com ele. A caminho de Sintra só ia uma pessoa: eu.",
+      "he": "הראש אוהב לכפול: שלושה סלים עם שלושה חתולים זה תשעה חתולים, ועוד האיש, ועוד אני. אבל האיש חזר מסינטרה, הלך לכיוון השני, והחתולים הלכו איתו. לסינטרה הלך רק אחד: אני."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "V01-squares-3x3",
+    "cat": "visual",
+    "mech": "systematic-search",
+    "level": 3,
+    "sticker": "🔲",
+    "family": "count-squares-grid",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Quadrados escondidos",
+      "he": "ריבועים מוסתרים"
+    },
+    "q": {
+      "pt": "Na imagem há um quadrado grande, dividido em três filas de três quadradinhos. Quantos quadrados consegues encontrar ao todo, de todos os tamanhos?",
+      "he": "בתמונה יש ריבוע גדול, שמחולק לשלוש שורות של שלושה ריבועים קטנים. כמה ריבועים אתה מוצא בסך הכול, מכל הגדלים?"
+    },
+    "hints": [
+      {
+        "pt": "Não contes só os pequenos e o grande. Há quadrados de um tamanho no meio.",
+        "he": "אל תספור רק את הקטנים ואת הגדול. יש ריבועים בגודל בינוני."
+      },
+      {
+        "pt": "Procura quadrados feitos de quatro quadradinhos juntos. Onde podem estar?",
+        "he": "תחפש ריבועים שבנויים מארבעה ריבועים קטנים ביחד. איפה הם יכולים להיות?"
+      }
+    ],
+    "answer": {
+      "pt": "Catorze.",
+      "he": "ארבעה עשר."
+    },
+    "why": {
+      "pt": "Há nove quadradinhos pequenos e o quadrado grande, o que dá dez. Mas faltam os médios, de dois por dois: há quatro, um encostado a cada canto. Nove mais quatro mais um dá catorze.",
+      "he": "יש תשעה ריבועים קטנים ואת הריבוע הגדול, וזה עשר. אבל חסרים הבינוניים, של שתיים על שתיים: יש ארבעה, אחד בכל פינה. תשע ועוד ארבע ועוד אחד זה ארבעה עשר."
+    },
+    "alts": [],
+    "visual": {
+      "t": "squares-3x3"
+    }
+  },
+  {
+    "id": "V02-triangles-3",
+    "cat": "visual",
+    "mech": "systematic-search",
+    "level": 4,
+    "sticker": "📐",
+    "family": "count-triangles",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Triângulos dentro de triângulos",
+      "he": "משולשים בתוך משולשים"
+    },
+    "q": {
+      "pt": "Na imagem há um triângulo grande, dividido em nove triângulos pequenos, em três filas. Quantos triângulos consegues encontrar ao todo, de todos os tamanhos?",
+      "he": "בתמונה יש משולש גדול, שמחולק לתשעה משולשים קטנים, בשלוש שורות. כמה משולשים אתה מוצא בסך הכול, מכל הגדלים?"
+    },
+    "hints": [
+      {
+        "pt": "Há triângulos de mais do que um tamanho.",
+        "he": "יש משולשים ביותר מגודל אחד."
+      },
+      {
+        "pt": "Procura triângulos feitos de quatro triângulos pequenos. Quantos cabem no grande?",
+        "he": "תחפש משולשים שבנויים מארבעה משולשים קטנים. כמה כאלה יש בתוך הגדול?"
+      }
+    ],
+    "answer": {
+      "pt": "Treze.",
+      "he": "שלושה עשר."
+    },
+    "why": {
+      "pt": "Os nove pequenos contam logo, incluindo os que estão de pernas para o ar. Depois há triângulos médios, feitos de quatro pequenos: são três, um em cada canto. E há o grande. Nove mais três mais um dá treze.",
+      "he": "תשעת הקטנים נספרים מיד, כולל אלה שהפוכים. אחר כך יש משולשים בינוניים, שבנויים מארבעה קטנים: יש שלושה, אחד בכל פינה. ויש את הגדול. תשע ועוד שלוש ועוד אחד זה שלושה עשר."
+    },
+    "alts": [],
+    "visual": {
+      "t": "triangles-3"
+    }
+  },
+  {
+    "id": "V03-gears-row",
+    "cat": "visual",
+    "mech": "pattern",
+    "level": 2,
+    "sticker": "⚙️",
+    "family": "gear-chain",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Cinco rodas dentadas",
+      "he": "חמישה גלגלי שיניים"
+    },
+    "q": {
+      "pt": "Na imagem há cinco rodas dentadas em fila, e cada uma encaixa na seguinte. A primeira, à esquerda, roda no sentido dos ponteiros do relógio. Para que lado roda a última, à direita?",
+      "he": "בתמונה יש חמישה גלגלי שיניים בשורה, וכל אחד משתלב בזה שאחריו. הראשון, משמאל, מסתובב עם כיוון השעון. לאיזה כיוון מסתובב האחרון, מימין?"
+    },
+    "hints": [
+      {
+        "pt": "Quando duas rodas dentadas encaixam, rodam para o mesmo lado ou para lados contrários?",
+        "he": "כששני גלגלי שיניים משתלבים, הם מסתובבים לאותו כיוון או לכיוונים הפוכים?"
+      },
+      {
+        "pt": "Cada roda vira ao contrário da anterior. Vai roda a roda até à quinta.",
+        "he": "כל גלגל מסתובב הפוך מזה שלפניו. תתקדם גלגל אחרי גלגל עד החמישי."
+      }
+    ],
+    "answer": {
+      "pt": "No sentido dos ponteiros do relógio, tal como a primeira.",
+      "he": "עם כיוון השעון, כמו הראשון."
+    },
+    "why": {
+      "pt": "Duas rodas encaixadas rodam sempre para lados contrários. A primeira roda num sentido, a segunda no outro, a terceira volta ao primeiro, e assim por diante. A primeira, a terceira e a quinta rodam todas para o mesmo lado.",
+      "he": "שני גלגלים משתלבים תמיד מסתובבים לכיוונים הפוכים. הראשון מסתובב לכיוון אחד, השני לכיוון השני, השלישי חוזר לכיוון של הראשון, וכך הלאה. הראשון, השלישי והחמישי מסתובבים כולם לאותו כיוון."
+    },
+    "alts": [],
+    "visual": {
+      "t": "gears-row-5"
+    }
+  },
+  {
+    "id": "V04-gears-ring",
+    "cat": "visual",
+    "mech": "paradox",
+    "level": 4,
+    "sticker": "🔩",
+    "family": "gear-odd-ring",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Três rodas teimosas",
+      "he": "שלושה גלגלים עקשנים"
+    },
+    "q": {
+      "pt": "Na imagem há três rodas dentadas, e cada uma encaixa nas outras duas, formando um triângulo. Se empurrares uma delas com o dedo, as três conseguem rodar?",
+      "he": "בתמונה יש שלושה גלגלי שיניים, וכל אחד משתלב בשני האחרים, כמו משולש. אם תדחוף אחד מהם עם האצבע, שלושתם יוכלו להסתובב?"
+    },
+    "hints": [
+      {
+        "pt": "Lembra-te: duas rodas encaixadas rodam sempre para lados contrários.",
+        "he": "תזכור: שני גלגלים משתלבים תמיד מסתובבים לכיוונים הפוכים."
+      },
+      {
+        "pt": "Escolhe um sentido para a primeira, depois decide a segunda e a terceira. E a terceira com a primeira?",
+        "he": "תבחר כיוון לראשון, ואז תחליט על השני ועל השלישי. ומה עם השלישי והראשון?"
+      }
+    ],
+    "answer": {
+      "pt": "Não. As três ficam presas e nenhuma consegue rodar.",
+      "he": "לא. שלושתם נתקעים ואף אחד לא יכול להסתובב."
+    },
+    "why": {
+      "pt": "Duas rodas encaixadas têm de rodar para lados contrários. Se a primeira roda num sentido, a segunda roda no outro e a terceira volta ao primeiro sentido. Mas a terceira também toca na primeira, e iriam as duas para o mesmo lado. Isso é impossível, por isso fica tudo preso.",
+      "he": "שני גלגלים משתלבים חייבים להסתובב לכיוונים הפוכים. אם הראשון מסתובב לכיוון אחד, השני מסתובב לכיוון השני, והשלישי חוזר לכיוון של הראשון. אבל השלישי נוגע גם בראשון, ושניהם היו מסתובבים לאותו כיוון. זה בלתי אפשרי, ולכן הכול נתקע."
+    },
+    "alts": [],
+    "visual": {
+      "t": "gears-ring-3"
+    }
+  },
+  {
+    "id": "V05-mirror-clock",
+    "cat": "visual",
+    "mech": "unusual-perspective",
+    "level": 3,
+    "sticker": "🕰️",
+    "family": "mirror-clock",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "O relógio do espelho",
+      "he": "השעון שבמראה"
+    },
+    "q": {
+      "pt": "A imagem mostra um relógio de ponteiros visto num espelho pendurado na parede. No espelho, parece que são três horas certas. Que horas são, na verdade, no relógio?",
+      "he": "בתמונה רואים שעון מחוגים דרך מראה שתלויה על הקיר. במראה נראה כאילו השעה שלוש בדיוק. מה השעה באמת בשעון?"
+    },
+    "hints": [
+      {
+        "pt": "Um espelho troca a esquerda com a direita.",
+        "he": "מראה מחליפה בין ימין לשמאל."
+      },
+      {
+        "pt": "No espelho, o ponteiro pequeno aponta para a direita. No relógio verdadeiro, para onde aponta?",
+        "he": "במראה, המחוג הקטן מצביע ימינה. בשעון האמיתי, לאן הוא מצביע?"
+      }
+    ],
+    "answer": {
+      "pt": "Nove horas.",
+      "he": "תשע."
+    },
+    "why": {
+      "pt": "No espelho, o ponteiro grande continua lá em cima, no doze, mas o pequeno passa para o outro lado. Parece apontar para o três, à direita, mas no relógio verdadeiro aponta para a esquerda, para o nove. São nove horas.",
+      "he": "במראה, המחוג הגדול נשאר למעלה, על השתים עשרה, אבל הקטן עובר לצד השני. נראה שהוא מצביע על שלוש, בצד ימין, אבל בשעון האמיתי הוא מצביע שמאלה, על תשע. השעה תשע."
+    },
+    "alts": [],
+    "visual": {
+      "t": "mirror-clock"
+    }
+  },
+  {
+    "id": "V06-muller-lyer",
+    "cat": "visual",
+    "mech": "illusion",
+    "level": 2,
+    "sticker": "👁️",
+    "family": "muller-lyer",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Duas linhas, duas setas",
+      "he": "שני קווים, שני חצים"
+    },
+    "q": {
+      "pt": "Na imagem há duas linhas retas. Cada uma tem pontinhas nas pontas: numa linha as pontinhas estão viradas para dentro, na outra estão viradas para fora. Qual das duas linhas é mais comprida?",
+      "he": "בתמונה יש שני קווים ישרים. לכל קו יש קצוות קטנים בשני הצדדים: בקו אחד הם פונים פנימה, ובקו השני הם פונים החוצה. איזה מהשניים ארוך יותר?"
+    },
+    "hints": [
+      {
+        "pt": "Não confies só nos teus olhos. Arranja uma régua ou uma tira de papel.",
+        "he": "אל תסמוך רק על העיניים. תביא סרגל או פס של נייר."
+      },
+      {
+        "pt": "Mede só a linha reta do meio, sem contar com as pontinhas.",
+        "he": "תמדוד רק את הקו הישר באמצע, בלי הקצוות הקטנים."
+      }
+    ],
+    "answer": {
+      "pt": "Nenhuma. As duas linhas têm exatamente o mesmo comprimento.",
+      "he": "אף אחד. שני הקווים באותו אורך בדיוק."
+    },
+    "why": {
+      "pt": "As pontinhas enganam o cérebro. Quando apontam para fora, a linha parece esticar; quando apontam para dentro, parece encolher. Mas as linhas são iguais. É uma ilusão de ótica famosa: mesmo depois de saberes, continuas a vê-las diferentes!",
+      "he": "הקצוות הקטנים מבלבלים את המוח. כשהם פונים החוצה, הקו נראה מתארך, וכשהם פונים פנימה, הוא נראה מתקצר. אבל הקווים שווים. זו אשליה אופטית מפורסמת: גם אחרי שאתה יודע, אתה ממשיך לראות אותם שונים!"
+    },
+    "alts": [],
+    "visual": {
+      "t": "muller-lyer"
+    }
+  },
+  {
+    "id": "V07-ebbinghaus",
+    "cat": "visual",
+    "mech": "illusion",
+    "level": 2,
+    "sticker": "🎯",
+    "family": "ebbinghaus",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Os círculos do meio",
+      "he": "העיגולים שבאמצע"
+    },
+    "q": {
+      "pt": "Na imagem há dois grupos de círculos. Cada grupo tem um círculo no meio: um está rodeado de círculos grandes, o outro está rodeado de círculos pequeninos. Qual dos dois círculos do meio é maior?",
+      "he": "בתמונה יש שתי קבוצות של עיגולים. בכל קבוצה יש עיגול באמצע: אחד מוקף בעיגולים גדולים, והשני מוקף בעיגולים קטנטנים. איזה משני העיגולים שבאמצע גדול יותר?"
+    },
+    "hints": [
+      {
+        "pt": "Os vizinhos de cada círculo podem estar a enganar-te.",
+        "he": "יכול להיות שהשכנים של כל עיגול מבלבלים אותך."
+      },
+      {
+        "pt": "Tapa os círculos à volta com os dedos e compara só os dois do meio.",
+        "he": "תכסה עם האצבעות את העיגולים שמסביב, ותשווה רק את שני העיגולים שבאמצע."
+      }
+    ],
+    "answer": {
+      "pt": "Nenhum. Os dois círculos do meio são do mesmo tamanho.",
+      "he": "אף אחד. שני העיגולים שבאמצע באותו גודל."
+    },
+    "why": {
+      "pt": "O cérebro compara cada círculo com os vizinhos. Ao pé de círculos grandes, o do meio parece pequeno. Ao pé de círculos pequeninos, parece grande. Mas, se medires, são exatamente iguais.",
+      "he": "המוח משווה כל עיגול לשכנים שלו. ליד עיגולים גדולים, העיגול שבאמצע נראה קטן. ליד עיגולים קטנטנים, הוא נראה גדול. אבל אם תמדוד, הם בדיוק שווים."
+    },
+    "alts": [],
+    "visual": {
+      "t": "ebbinghaus"
+    }
+  },
+  {
+    "id": "V08-nine-dots",
+    "cat": "visual",
+    "mech": "unusual-perspective",
+    "level": 5,
+    "sticker": "✏️",
+    "family": "nine-dots",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Nove pontos, quatro linhas",
+      "he": "תשע נקודות, ארבעה קווים"
+    },
+    "q": {
+      "pt": "Na imagem há nove pontos, em três filas de três. Consegues passar por todos os nove pontos com apenas quatro linhas retas, sem levantar o lápis do papel? As linhas podem cruzar-se. Como?",
+      "he": "בתמונה יש תשע נקודות, בשלוש שורות של שלוש. אתה יכול לעבור דרך כל תשע הנקודות עם ארבעה קווים ישרים בלבד, בלי להרים את העיפרון מהדף? מותר לקווים להצטלב. איך?"
+    },
+    "hints": [
+      {
+        "pt": "Quem disse que as linhas têm de ficar dentro do quadrado dos pontos?",
+        "he": "מי אמר שהקווים חייבים להישאר בתוך הריבוע של הנקודות?"
+      },
+      {
+        "pt": "Começa num canto e deixa a primeira linha passar para lá do último ponto da fila.",
+        "he": "תתחיל בפינה, ותן לקו הראשון להמשיך הלאה אחרי הנקודה האחרונה בשורה."
+      }
+    ],
+    "answer": {
+      "pt": "Sim: as linhas têm de sair para fora do quadrado formado pelos pontos, como no desenho.",
+      "he": "כן: הקווים צריכים לצאת החוצה מהריבוע של הנקודות, כמו בציור."
+    },
+    "why": {
+      "pt": "Quase toda a gente imagina uma cerca à volta dos pontos e nunca sai dela. Mas ninguém disse isso! Segue a fila de cima e passa para fora; volta na diagonal até abaixo do canto de baixo; sobe pela coluna da esquerda; e desce na outra diagonal.",
+      "he": "כמעט כולם מדמיינים גדר מסביב לנקודות ולא יוצאים ממנה. אבל אף אחד לא אמר את זה! תעבור על השורה העליונה ותמשיך החוצה, תחזור באלכסון עד מתחת לפינה התחתונה, תעלה בטור השמאלי, ותרד באלכסון השני."
+    },
+    "alts": [],
+    "visual": {
+      "t": "nine-dots"
+    },
+    "answerVisual": {
+      "t": "nine-dots-solution"
+    }
+  },
+  {
+    "id": "V09-six-glasses",
+    "cat": "visual",
+    "mech": "unusual-perspective",
+    "level": 4,
+    "sticker": "🥤",
+    "family": "six-glasses",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Seis copos de sumo",
+      "he": "שש כוסות מיץ"
+    },
+    "q": {
+      "pt": "Na imagem há seis copos em fila. Os três da esquerda estão cheios de sumo e os três da direita estão vazios. Só podes tocar num copo. Como fazes para ficarem cheio, vazio, cheio, vazio, cheio, vazio?",
+      "he": "בתמונה יש שש כוסות בשורה. שלוש הכוסות משמאל מלאות במיץ, ושלוש הכוסות מימין ריקות. מותר לך לגעת רק בכוס אחת. איך תעשה שהן יהיו מלאה, ריקה, מלאה, ריקה, מלאה, ריקה?"
+    },
+    "hints": [
+      {
+        "pt": "Trocar copos de lugar não chega. Que mais podes fazer com um copo cheio?",
+        "he": "להזיז כוסות ממקום למקום לא יעזור. מה עוד אפשר לעשות עם כוס מלאה?"
+      },
+      {
+        "pt": "O sumo pode mudar de copo sem tocares no outro copo.",
+        "he": "המיץ יכול לעבור לכוס אחרת בלי שתיגע בה."
+      }
+    ],
+    "answer": {
+      "pt": "Pegas no segundo copo, despejas o sumo no quinto e voltas a pô-lo no lugar.",
+      "he": "תרים את הכוס השנייה משמאל, תשפוך את המיץ לכוס החמישית משמאל, ותחזיר אותה למקום."
+    },
+    "why": {
+      "pt": "Quase toda a gente tenta trocar copos de lugar, mas isso obriga a tocar em dois. O truque é que o sumo pode mudar de copo! Despejas o segundo no quinto: o segundo fica vazio, o quinto fica cheio, e só tocaste num copo.",
+      "he": "כמעט כולם מנסים להחליף כוסות במקום, אבל אז צריך לגעת בשתיים. הטריק הוא שהמיץ יכול לעבור כוס! שופכים את השנייה לחמישית: השנייה נהיית ריקה, החמישית מלאה, ונגעת רק בכוס אחת."
+    },
+    "alts": [],
+    "visual": {
+      "t": "six-glasses"
+    },
+    "answerVisual": {
+      "t": "six-glasses-solution"
+    }
+  },
+  {
+    "id": "V10-half-of-eight",
+    "cat": "visual",
+    "mech": "unusual-perspective",
+    "level": 3,
+    "sticker": "8️⃣",
+    "family": "half-of-eight",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Metade de oito",
+      "he": "חצי משמונה"
+    },
+    "q": {
+      "pt": "Na imagem está desenhado o número oito. Toda a gente sabe que metade de oito é quatro. Mas consegues mostrar que metade de oito pode ser zero?",
+      "he": "בתמונה מצויר המספר שמונה. כולם יודעים שחצי משמונה זה ארבע. אבל אתה יכול להראות שחצי משמונה יכול להיות אפס?"
+    },
+    "hints": [
+      {
+        "pt": "Não penses em contas. Olha para a forma do desenho.",
+        "he": "אל תחשוב על חשבון. תסתכל על הצורה של הציור."
+      },
+      {
+        "pt": "Imagina uma tesoura a cortar o desenho do oito em duas partes. Por onde cortas?",
+        "he": "תדמיין מספריים שגוזרים את הציור של השמונה לשני חלקים. איפה תגזור?"
+      }
+    ],
+    "answer": {
+      "pt": "Corta o desenho do oito ao meio com uma linha deitada: cada metade é um zero.",
+      "he": "תגזור את הציור של השמונה באמצע בקו שוכב: כל חצי הוא אפס."
+    },
+    "why": {
+      "pt": "Quando ouvimos «metade», pensamos logo em dividir por dois. Mas aqui é o desenho que se corta. O oito é feito de duas rodinhas, uma em cima da outra. Corta na horizontal e cada metade é um zero. E na vertical? Ficam dois três, um deles ao contrário!",
+      "he": "כששומעים \"חצי\", ישר חושבים על לחלק בשתיים. אבל כאן גוזרים את הציור. השמונה בנוי משני עיגולים, אחד מעל השני. תגזור לרוחב, וכל חצי הוא אפס. ואם תגזור לאורך? יוצאות שתי שלוש, ואחת מהן הפוכה!"
+    },
+    "alts": [],
+    "visual": {
+      "t": "eight-half"
+    },
+    "answerVisual": {
+      "t": "eight-half-solution"
+    }
+  },
+  {
+    "id": "V11-die-bottom",
+    "cat": "visual",
+    "mech": "use-given-info",
+    "level": 2,
+    "sticker": "🎲",
+    "family": "die-opposite-faces",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Debaixo do dado",
+      "he": "מתחת לקובייה"
+    },
+    "q": {
+      "pt": "A imagem mostra um dado com o dois virado para cima. Num dado, os números de faces opostas somam sempre sete. Que número está virado para baixo, encostado à mesa?",
+      "he": "בתמונה יש קובייה, והמספר שתיים למעלה. בקובייה, המספרים בפאות שמול זו את זו תמיד יוצאים ביחד שבע. איזה מספר נמצא למטה, צמוד לשולחן?"
+    },
+    "hints": [
+      {
+        "pt": "A face de baixo é a oposta de qual face?",
+        "he": "הפאה התחתונה נמצאת מול איזו פאה?"
+      },
+      {
+        "pt": "Que número, somado com dois, dá sete?",
+        "he": "איזה מספר, ביחד עם שתיים, נותן שבע?"
+      }
+    ],
+    "answer": {
+      "pt": "O cinco.",
+      "he": "חמש."
+    },
+    "why": {
+      "pt": "A face de baixo é a oposta à de cima. Se as duas somam sete e a de cima é dois, a de baixo tem de ser cinco. Experimenta com um dado a sério: o um também está sempre do lado oposto ao seis.",
+      "he": "הפאה התחתונה נמצאת מול העליונה. אם שתיהן ביחד שבע, והעליונה היא שתיים, התחתונה חייבת להיות חמש. תבדוק בקובייה אמיתית: גם האחת תמיד מול השש."
+    },
+    "alts": [],
+    "visual": {
+      "t": "die-top"
+    }
+  },
+  {
+    "id": "V12-coin-roll",
+    "cat": "visual",
+    "mech": "paradox",
+    "level": 5,
+    "sticker": "🪙",
+    "family": "coin-rotation",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "A moeda que rola",
+      "he": "המטבע המתגלגל"
+    },
+    "q": {
+      "pt": "Na imagem há duas moedas iguais deitadas na mesa, a tocar uma na outra. Uma fica parada. A outra rola à volta dela, sempre encostada e sem escorregar, até voltar ao ponto de partida. Quantas voltas sobre si mesma dá a moeda que rola?",
+      "he": "בתמונה יש שני מטבעות זהים על השולחן, נוגעים זה בזה. אחד נשאר במקום. השני מתגלגל מסביבו, תמיד צמוד ובלי להחליק, עד שהוא חוזר לנקודת ההתחלה. כמה סיבובים סביב עצמו עושה המטבע המתגלגל?"
+    },
+    "hints": [
+      {
+        "pt": "Experimenta com duas moedas iguais a sério e repara na figura da moeda que rola.",
+        "he": "תנסה עם שני מטבעות זהים אמיתיים, ותסתכל על הציור שעל המטבע המתגלגל."
+      },
+      {
+        "pt": "Quando a moeda chega a meio caminho, do outro lado, a figura está direita ou de pernas para o ar?",
+        "he": "כשהמטבע מגיע לחצי הדרך, בצד השני, הציור עומד ישר או הפוך?"
+      }
+    ],
+    "answer": {
+      "pt": "Duas voltas.",
+      "he": "שני סיבובים."
+    },
+    "why": {
+      "pt": "Parece que deve dar uma volta só, porque as moedas são do mesmo tamanho. Mas a moeda que rola gira por andar encostada à outra e gira também por dar a volta inteira à moeda parada. Juntando as duas coisas, dá duas voltas. Experimenta e vê a figura!",
+      "he": "נדמה שהוא יעשה רק סיבוב אחד, כי המטבעות באותו גודל. אבל המטבע המתגלגל מסתובב גם כי הוא מתגלגל צמוד לשני, וגם כי הוא מקיף את כל המטבע שעומד במקום. ביחד, זה שני סיבובים. תנסה ותסתכל על הציור!"
+    },
+    "alts": [],
+    "visual": {
+      "t": "coin-roll"
+    },
+    "answerVisual": {
+      "t": "coin-roll"
+    }
+  },
+  {
+    "id": "V13-same-grey",
+    "cat": "visual",
+    "mech": "illusion",
+    "level": 3,
+    "sticker": "🎨",
+    "family": "same-grey",
+    "source": "traditional, adapted",
+    "title": {
+      "pt": "Dois cinzentos",
+      "he": "שני אפורים"
+    },
+    "q": {
+      "pt": "Na imagem há dois quadrados pintados de cinzento, cada um com coisas diferentes à sua volta. Qual dos dois quadrados é de um cinzento mais escuro?",
+      "he": "בתמונה יש שני ריבועים צבועים באפור, ולכל אחד יש דברים אחרים מסביב. איזה מהשניים צבוע באפור כהה יותר?"
+    },
+    "hints": [
+      {
+        "pt": "O que está à volta de cada quadrado pode enganar os teus olhos.",
+        "he": "מה שמסביב לכל ריבוע יכול לבלבל את העיניים שלך."
+      },
+      {
+        "pt": "Tapa tudo à volta com papel, deixando ver só os dois quadrados, e compara.",
+        "he": "תכסה הכול מסביב עם נייר, כך שיישארו רק שני הריבועים, ותשווה."
+      }
+    ],
+    "answer": {
+      "pt": "Nenhum. Os dois quadrados são exatamente do mesmo cinzento.",
+      "he": "אף אחד. שני הריבועים באותו אפור בדיוק."
+    },
+    "why": {
+      "pt": "Os olhos não medem as cores sozinhas: comparam-nas com o que está à volta. Um cinzento ao pé de coisas escuras parece mais claro, e ao pé de coisas claras parece mais escuro. Se tapares o resto, vês que são iguais.",
+      "he": "העיניים לא מודדות צבע לבד: הן משוות אותו למה שמסביב. אפור ליד דברים כהים נראה בהיר יותר, וליד דברים בהירים הוא נראה כהה יותר. אם תכסה את השאר, תראה שהם שווים."
+    },
+    "alts": [],
+    "visual": {
+      "t": "same-grey"
+    }
+  }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "D01-white-cows",
+  "pt": "Diz a palavra «branco» cinco vezes seguidas, em voz alta e depressa. Já está? Agora responde logo, sem pensar muito: o que é que as vacas bebem?",
+  "he": "תגיד את המילה \"לבן\" חמש פעמים ברצף, בקול ומהר. סיימת? עכשיו תענה מיד, בלי לחשוב יותר מדי: מה פרות שותות?"
+ },
+ {
+  "id": "D02-bus-driver-eyes",
+  "pt": "Imagina que és tu a conduzir um autocarro. Na primeira paragem entram sete pessoas. Na segunda saem três e entram duas. Na terceira saem quatro e entra uma. Na quarta não entra ninguém e saem duas. De que cor são os olhos do motorista do autocarro?",
+  "he": "תדמיין שאתה נוהג באוטובוס. בתחנה הראשונה עולים שבעה אנשים. בשנייה יורדים שלושה ועולים שניים. בשלישית יורדים ארבעה ועולה אחד. ברביעית אף אחד לא עולה ויורדים שניים. מה צבע העיניים של נהג האוטובוס?"
+ },
+ {
+  "id": "D03-moses-ark",
+  "pt": "Toda a gente conhece a história da arca e do grande dilúvio. Quantos animais de cada espécie levou Moisés para dentro da arca?",
+  "he": "כולם מכירים את הסיפור על התיבה והמבול הגדול. כמה חיות מכל סוג לקח משה לתוך התיבה?"
+ },
+ {
+  "id": "D05-month-initials",
+  "pt": "Estas letras seguem uma regra que conheces muito bem: J, F, M, A, M, J, J, A, S, O, N. Falta só mais uma letra para fechar a lista. Qual é?",
+  "he": "האותיות האלה הולכות לפי חוק שאתה מכיר טוב מאוד: יוד, פא, מם, אלף, מם, יוד, יוד, אלף, סמך, אלף, נון. חסרה רק עוד אות אחת כדי לסגור את הרשימה. איזו אות?"
+ },
+ {
+  "id": "D06-repeated-word",
+  "pt": "Na imagem há um triângulo com uma frase curta lá dentro. Lê a frase em voz alta, uma só vez. Agora diz: o que está lá escrito, exatamente?",
+  "he": "בתמונה יש משולש, ובתוכו משפט קצר. תקרא את המשפט בקול, פעם אחת בלבד. עכשיו תגיד: מה בדיוק כתוב שם?",
+  "picture": "a triangle with text inside. Portuguese: 'LISBOA NA' on one line and 'NA PRIMAVERA' on the next. Hebrew: 'יום הולדת' on one line and 'הולדת שמח' on the next. Exact text shown: {\"pt\": [\"Lisboa na\", \"na primavera\"], \"he\": [\"טיול אל\", \"אל הים\"]}"
+ },
+ {
+  "id": "D07-train-stops",
+  "pt": "Um comboio sai de Lisboa com dez pessoas. Na primeira paragem entram quatro. Na paragem seguinte saem três. Mais à frente, noutra paragem, saem seis e entram duas. Por fim, o comboio chega ao Porto. Entre Lisboa e o Porto, quantas vezes parou o comboio pelo caminho?",
+  "he": "רכבת יוצאת מליסבון עם עשרה אנשים. בתחנה הראשונה עולים ארבעה. בתחנה הבאה יורדים שלושה. אחר כך, בעוד תחנה, יורדים שישה ועולים שניים. בסוף הרכבת מגיעה לפורטו. בדרך, בין ליסבון לפורטו, כמה פעמים עצרה הרכבת?"
+ },
+ {
+  "id": "D08-cat-names",
+  "pt": "A avó Rosa tem três gatos. O Carvão é branquinho como leite. A Neve é cor de laranja. E o Tigre é todo preto, do nariz à ponta da cauda. A avó pede-te: «Vai buscar o gato preto, se fazes favor.» Qual dos três vais buscar?",
+  "he": "לסבתא יש שלושה חתולים. החתול פחם לבן כמו חלב. החתולה שלג כתומה. והחתול נמר שחור לגמרי, מהאף ועד קצה הזנב. סבתא מבקשת ממך: \"תביא לי בבקשה את החתול השחור.\" איזה מהשלושה תביא?"
+ },
+ {
+  "id": "D09-ten-hands",
+  "pt": "Tens cinco dedos em cada mão, e dez dedos nas duas mãos. Agora, sem fazer batota: quantos dedos há em dez mãos?",
+  "he": "יש לך חמש אצבעות בכל יד, ועשר אצבעות בשתי הידיים. עכשיו, בלי לרמות: כמה אצבעות יש בעשר ידיים?"
+ },
+ {
+  "id": "D10-painter-nines",
+  "pt": "O senhor Rui vai pintar os números das portas de uma rua, do um até ao cem, um número em cada porta. Quantas vezes vai ele pintar o algarismo nove?",
+  "he": "יוסי צריך לצבוע את המספרים על הדלתות ברחוב, מאחת עד מאה, מספר אחד על כל דלת. כמה פעמים הוא יצבע את הספרה תשע?"
+ },
+ {
+  "id": "D11-impossible-race",
+  "pt": "Três amigos fizeram uma corrida até à árvore, e ninguém chegou ao mesmo tempo que outro. O Rui chegou antes do Tiago. O Tiago chegou antes da Inês. E a Inês chegou antes do Rui. Quem ganhou a corrida?",
+  "he": "שלושה חברים עשו מרוץ עד העץ, ואף אחד לא הגיע באותו רגע עם מישהו אחר. איתי הגיע לפני יואב. יואב הגיע לפני מאיה. ומאיה הגיעה לפני איתי. מי ניצח במרוץ?"
+ },
+ {
+  "id": "D12-thousands-sum",
+  "pt": "Faz esta conta de cabeça, depressa e sem papel. Começa com mil. Soma quarenta. Soma mil. Soma trinta. Soma mais mil. Soma vinte. Soma mais mil. E soma dez. Quanto dá?",
+  "he": "תחשב את זה בראש, מהר ובלי דף. תתחיל מאלף. תוסיף ארבעים. תוסיף אלף. תוסיף שלושים. תוסיף עוד אלף. תוסיף עשרים. תוסיף עוד אלף. ותוסיף עשר. כמה יצא?"
+ },
+ {
+  "id": "D13-meeting-point",
+  "pt": "Às dez da manhã, o Tiago sai de Lisboa de bicicleta, muito depressa, a caminho de Sintra. À mesma hora, a avó sai de Sintra a pé, devagarinho, pela mesma estrada, a caminho de Lisboa. Quando os dois se encontrarem, qual deles estará mais perto de Sintra?",
+  "he": "בעשר בבוקר יואב יוצא מליסבון באופניים, מהר מאוד, בדרך לסינטרה. באותה שעה סבתא יוצאת מסינטרה ברגל, לאט לאט, באותה דרך, לכיוון ליסבון. כשהם ייפגשו, מי מהם יהיה יותר קרוב לסינטרה?"
+ },
+ {
+  "id": "D14-score-before-kickoff",
+  "pt": "O Rui diz que consegue adivinhar o resultado de qualquer jogo de futebol antes de o jogo começar. E nunca falha, nem uma vez. Como é que ele faz?",
+  "he": "איתי אומר שהוא יכול לנחש את התוצאה של כל משחק כדורגל לפני שהמשחק מתחיל. והוא אף פעם לא טועה, אפילו לא פעם אחת. איך הוא עושה את זה?"
+ },
+ {
+  "id": "D15-ice-cream-queue",
+  "pt": "Na fila para o gelado, a Leonor está em quinto lugar a contar da frente. E também está em quinto lugar a contar de trás. Quantas crianças há na fila?",
+  "he": "בתור לגלידה, מאיה עומדת חמישית מההתחלה. והיא גם חמישית מהסוף. כמה ילדים יש בתור?"
+ },
+ {
+  "id": "D16-road-to-sintra",
+  "pt": "Quando eu ia a caminho de Sintra, cruzei-me com um senhor que vinha de lá. O senhor levava três cestos. Em cada cesto iam três gatos. Quantos iam a caminho de Sintra?",
+  "he": "כשהלכתי לסינטרה, פגשתי בדרך איש שחזר משם. האיש סחב שלושה סלים. בכל סל היו שלושה חתולים. כמה הלכו לסינטרה?"
+ },
+ {
+  "id": "V01-squares-3x3",
+  "pt": "Na imagem há um quadrado grande, dividido em três filas de três quadradinhos. Quantos quadrados consegues encontrar ao todo, de todos os tamanhos?",
+  "he": "בתמונה יש ריבוע גדול, שמחולק לשלוש שורות של שלושה ריבועים קטנים. כמה ריבועים אתה מוצא בסך הכול, מכל הגדלים?",
+  "picture": "a 3 by 3 grid of equal squares drawn with lines"
+ },
+ {
+  "id": "V02-triangles-3",
+  "pt": "Na imagem há um triângulo grande, dividido em nove triângulos pequenos, em três filas. Quantos triângulos consegues encontrar ao todo, de todos os tamanhos?",
+  "he": "בתמונה יש משולש גדול, שמחולק לתשעה משולשים קטנים, בשלוש שורות. כמה משולשים אתה מוצא בסך הכול, מכל הגדלים?",
+  "picture": "a large triangle divided into 9 equal small triangles, in 3 rows"
+ },
+ {
+  "id": "V03-gears-row",
+  "pt": "Na imagem há cinco rodas dentadas em fila, e cada uma encaixa na seguinte. A primeira, à esquerda, roda no sentido dos ponteiros do relógio. Para que lado roda a última, à direita?",
+  "he": "בתמונה יש חמישה גלגלי שיניים בשורה, וכל אחד משתלב בזה שאחריו. הראשון, משמאל, מסתובב עם כיוון השעון. לאיזה כיוון מסתובב האחרון, מימין?",
+  "picture": "five gears in a row, numbered 1 to 5, each touching the next; an arrow shows gear 1 turning clockwise"
+ },
+ {
+  "id": "V04-gears-ring",
+  "pt": "Na imagem há três rodas dentadas, e cada uma encaixa nas outras duas, formando um triângulo. Se empurrares uma delas com o dedo, as três conseguem rodar?",
+  "he": "בתמונה יש שלושה גלגלי שיניים, וכל אחד משתלב בשני האחרים, כמו משולש. אם תדחוף אחד מהם עם האצבע, שלושתם יוכלו להסתובב?",
+  "picture": "three gears placed in a triangle, each touching the other two"
+ },
+ {
+  "id": "V05-mirror-clock",
+  "pt": "A imagem mostra um relógio de ponteiros visto num espelho pendurado na parede. No espelho, parece que são três horas certas. Que horas são, na verdade, no relógio?",
+  "he": "בתמונה רואים שעון מחוגים דרך מראה שתלויה על הקיר. במראה נראה כאילו השעה שלוש בדיוק. מה השעה באמת בשעון?",
+  "picture": "a clock without numbers seen in a mirror; the short hand points right, the long hand points up"
+ },
+ {
+  "id": "V06-muller-lyer",
+  "pt": "Na imagem há duas linhas retas. Cada uma tem pontinhas nas pontas: numa linha as pontinhas estão viradas para dentro, na outra estão viradas para fora. Qual das duas linhas é mais comprida?",
+  "he": "בתמונה יש שני קווים ישרים. לכל קו יש קצוות קטנים בשני הצדדים: בקו אחד הם פונים פנימה, ובקו השני הם פונים החוצה. איזה מהשניים ארוך יותר?",
+  "picture": "two horizontal lines A and B of equal length; A has arrow heads pointing inward, B has arrow tails pointing outward"
+ },
+ {
+  "id": "V07-ebbinghaus",
+  "pt": "Na imagem há dois grupos de círculos. Cada grupo tem um círculo no meio: um está rodeado de círculos grandes, o outro está rodeado de círculos pequeninos. Qual dos dois círculos do meio é maior?",
+  "he": "בתמונה יש שתי קבוצות של עיגולים. בכל קבוצה יש עיגול באמצע: אחד מוקף בעיגולים גדולים, והשני מוקף בעיגולים קטנטנים. איזה משני העיגולים שבאמצע גדול יותר?",
+  "picture": "two equal orange circles: A surrounded by big blue circles, B surrounded by small blue circles"
+ },
+ {
+  "id": "V08-nine-dots",
+  "pt": "Na imagem há nove pontos, em três filas de três. Consegues passar por todos os nove pontos com apenas quatro linhas retas, sem levantar o lápis do papel? As linhas podem cruzar-se. Como?",
+  "he": "בתמונה יש תשע נקודות, בשלוש שורות של שלוש. אתה יכול לעבור דרך כל תשע הנקודות עם ארבעה קווים ישרים בלבד, בלי להרים את העיפרון מהדף? מותר לקווים להצטלב. איך?",
+  "picture": "nine dots in a 3 by 3 square"
+ },
+ {
+  "id": "V09-six-glasses",
+  "pt": "Na imagem há seis copos em fila. Os três da esquerda estão cheios de sumo e os três da direita estão vazios. Só podes tocar num copo. Como fazes para ficarem cheio, vazio, cheio, vazio, cheio, vazio?",
+  "he": "בתמונה יש שש כוסות בשורה. שלוש הכוסות משמאל מלאות במיץ, ושלוש הכוסות מימין ריקות. מותר לך לגעת רק בכוס אחת. איך תעשה שהן יהיו מלאה, ריקה, מלאה, ריקה, מלאה, ריקה?",
+  "picture": "six glasses in a row, numbered 1 to 6; glasses 1, 2, 3 are full and 4, 5, 6 are empty"
+ },
+ {
+  "id": "V10-half-of-eight",
+  "pt": "Na imagem está desenhado o número oito. Toda a gente sabe que metade de oito é quatro. Mas consegues mostrar que metade de oito pode ser zero?",
+  "he": "בתמונה מצויר המספר שמונה. כולם יודעים שחצי משמונה זה ארבע. אבל אתה יכול להראות שחצי משמונה יכול להיות אפס?",
+  "picture": "a big digit 8"
+ },
+ {
+  "id": "V11-die-bottom",
+  "pt": "A imagem mostra um dado com o dois virado para cima. Num dado, os números de faces opostas somam sempre sete. Que número está virado para baixo, encostado à mesa?",
+  "he": "בתמונה יש קובייה, והמספר שתיים למעלה. בקובייה, המספרים בפאות שמול זו את זו תמיד יוצאים ביחד שבע. איזה מספר נמצא למטה, צמוד לשולחן?",
+  "picture": "a die seen from above at an angle: 2 dots on top, 1 dot on the left side, 3 dots on the right side"
+ },
+ {
+  "id": "V12-coin-roll",
+  "pt": "Na imagem há duas moedas iguais deitadas na mesa, a tocar uma na outra. Uma fica parada. A outra rola à volta dela, sempre encostada e sem escorregar, até voltar ao ponto de partida. Quantas voltas sobre si mesma dá a moeda que rola?",
+  "he": "בתמונה יש שני מטבעות זהים על השולחן, נוגעים זה בזה. אחד נשאר במקום. השני מתגלגל מסביבו, תמיד צמוד ובלי להחליק, עד שהוא חוזר לנקודת ההתחלה. כמה סיבובים סביב עצמו עושה המטבע המתגלגל?",
+  "picture": "two equal coins touching; a dashed circle path shows one coin rolling around the other"
+ },
+ {
+  "id": "V13-same-grey",
+  "pt": "Na imagem há dois quadrados pintados de cinzento, cada um com coisas diferentes à sua volta. Qual dos dois quadrados é de um cinzento mais escuro?",
+  "he": "בתמונה יש שני ריבועים צבועים באפור, ולכל אחד יש דברים אחרים מסביב. איזה מהשניים צבוע באפור כהה יותר?",
+  "picture": "two grey squares A and B of exactly the same colour, on a background that goes from dark (left) to light (right)"
+ }
+]
