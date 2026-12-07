@@ -1,107 +1,434 @@
 {
- "appName": {"pt": "Agência Enigma", "he": "סוכנות אניגמה"},
- "newCase": {"pt": "Novo caso", "he": "תיק חדש"},
- "continueCase": {"pt": "Continuar o caso", "he": "להמשיך בתיק"},
- "caseN": {"pt": "Caso nº {n}", "he": "תיק מספר {n}"},
- "cat.lateral": {"pt": "Pensamento lateral", "he": "חשיבה מחוץ לקופסה"},
- "cat.mystery": {"pt": "Mistério", "he": "תעלומה"},
- "cat.logic": {"pt": "Lógica", "he": "היגיון"},
- "cat.detail": {"pt": "Atenção ao detalhe", "he": "עין חדה"},
- "cat.visual": {"pt": "Desafio visual", "he": "אתגר לעיניים"},
- "level": {"pt": "Dificuldade {n} de 5", "he": "רמת קושי {n} מתוך 5"},
- "hint": {"pt": "Pista {n}", "he": "רמז {n}"},
- "wantHint": {"pt": "Quero uma pista", "he": "אני רוצה רמז"},
- "moreHint": {"pt": "Mais uma pista", "he": "עוד רמז"},
- "reveal": {"pt": "Ver a solução", "he": "לראות את הפתרון"},
- "skip": {"pt": "Saltar", "he": "לדלג"},
- "answer": {"pt": "Solução", "he": "הפתרון"},
- "why": {"pt": "Porquê?", "he": "למה?"},
- "alts": {"pt": "Também está certo", "he": "גם זה נכון"},
- "howWent": {"pt": "Como correu?", "he": "איך הלך?"},
- "out.solved": {"pt": "Resolvi!", "he": "פתרתי!"},
- "out.hint": {"pt": "Com pista", "he": "עם רמז"},
- "out.not": {"pt": "Não resolvi", "he": "לא פתרתי"},
- "liked": {"pt": "E o caso, que tal?", "he": "ומה דעתך על התיק?"},
- "joy.amazing": {"pt": "Incrível!", "he": "מדהים!"},
- "joy.good": {"pt": "Bom", "he": "טוב"},
- "joy.boring": {"pt": "Aborrecido", "he": "משעמם"},
- "joy.confused": {"pt": "Não percebi", "he": "לא הבנתי"},
- "flag": {"pt": "A resposta não faz sentido", "he": "התשובה לא הגיונית"},
- "flagged": {"pt": "Obrigado! Este caso foi posto de lado.", "he": "תודה! התיק הזה הוצא מהמשחק.", "speak": true},
- "undo": {"pt": "Desfazer", "he": "לבטל"},
- "fav": {"pt": "Favorito", "he": "מועדף"},
- "challenge": {"pt": "Desafiar um adulto", "he": "לאתגר מבוגר"},
- "nextCase": {"pt": "Próximo caso", "he": "התיק הבא"},
- "agency": {"pt": "Agência", "he": "סוכנות"},
- "caseClosed": {"pt": "Caso fechado! Ganhaste um cromo novo para o álbum.", "he": "התיק נסגר! קיבלת מדבקה חדשה לאלבום.", "speak": true},
- "rankUp": {"pt": "Subiste de posto!", "he": "עלית בדרגה!", "speak": true},
- "rankNow": {"pt": "Agora és {rank}.", "he": "עכשיו אתה {rank}."},
- "rank.0": {"pt": "Recruta", "he": "טירון"},
- "rank.1": {"pt": "Detetive Júnior", "he": "בלש צעיר"},
- "rank.2": {"pt": "Detetive", "he": "בלש"},
- "rank.3": {"pt": "Detetive Sénior", "he": "בלש בכיר"},
- "rank.4": {"pt": "Inspetor", "he": "מפקח"},
- "rank.5": {"pt": "Inspetor-Chefe", "he": "מפקח ראשי"},
- "rank.6": {"pt": "Chefe da Agência", "he": "ראש הסוכנות"},
- "nextRank": {"pt": "Faltam {n} casos para {rank}", "he": "עוד {n} תיקים עד {rank}"},
- "topRank": {"pt": "Chegaste ao posto mais alto!", "he": "הגעת לדרגה הגבוהה ביותר!"},
- "album": {"pt": "Álbum", "he": "אלבום"},
- "albumCount": {"pt": "{a} de {b} cromos", "he": "{a} מתוך {b} מדבקות"},
- "allTab": {"pt": "Todos", "he": "הכול"},
- "favTab": {"pt": "Favoritos", "he": "מועדפים"},
- "albumEmpty": {"pt": "Ainda não tens cromos. Resolve o primeiro caso!", "he": "עדיין אין לך מדבקות. פתור את התיק הראשון!"},
- "favEmpty": {"pt": "Ainda não tens favoritos. Toca na estrela de um caso de que gostes.", "he": "עדיין אין מועדפים. לחץ על הכוכב בתיק שאהבת."},
- "today": {"pt": "Casos novos hoje", "he": "תיקים חדשים היום"},
- "welcome": {"pt": "Olá, detetive! Tenho um caso novo para ti.", "he": "שלום, בלש! יש לי תיק חדש בשבילך.", "speak": true},
- "welcomeBack": {"pt": "Tens um caso a meio. Vamos continuar?", "he": "יש לך תיק באמצע. נמשיך?", "speak": true},
- "doneToday": {"pt": "Por hoje acabaram os casos novos. Volta amanhã para mais!", "he": "להיום נגמרו התיקים החדשים. חזור מחר לעוד!", "speak": true},
- "doneTodayTip": {"pt": "Entretanto, escolhe um caso do teu álbum e desafia um adulto.", "he": "בינתיים, בחר תיק מהאלבום שלך ותאתגר מבוגר.", "speak": true},
- "allDone": {"pt": "Resolveste todos os casos da agência! Podes voltar a jogar os teus favoritos enquanto chegam casos novos.", "he": "פתרת את כל התיקים בסוכנות! אפשר לשחק שוב במועדפים עד שיגיעו תיקים חדשים.", "speak": true},
- "thinkTime": {"pt": "Pensa com calma. Não há pressa.", "he": "תחשוב בנחת. אין לחץ.", "speak": true},
- "replayNote": {"pt": "Este caso já está no teu álbum.", "he": "התיק הזה כבר באלבום שלך."},
- "challengeTitle": {"pt": "Desafio para um adulto", "he": "אתגר למבוגר"},
- "challengeIntro": {"pt": "Lê o caso a um adulto, ou toca no altifalante. Não digas a resposta!", "he": "תקריא את התיק למבוגר, או לחץ על הרמקול. אל תגלה את התשובה!", "speak": true},
- "showAnswerAdult": {"pt": "Mostrar a resposta", "he": "להראות את התשובה"},
- "didAdult": {"pt": "O adulto acertou?", "he": "המבוגר צדק?"},
- "yes": {"pt": "Sim", "he": "כן"},
- "no": {"pt": "Não", "he": "לא"},
- "toldThanks": {"pt": "Boa! Ganhaste uma estrela de contador de enigmas.", "he": "יופי! קיבלת כוכב של מספר חידות.", "speak": true},
- "stars": {"pt": "Estrelas de contador", "he": "כוכבי מספר חידות"},
- "settings": {"pt": "Definições", "he": "הגדרות"},
- "readIn": {"pt": "Ler em", "he": "לקרוא ב"},
- "listenIn": {"pt": "Ouvir em", "he": "לשמוע ב"},
- "langPt": {"pt": "Português", "he": "פורטוגזית"},
- "langHe": {"pt": "Hebraico", "he": "עברית"},
- "nikud": {"pt": "Nikud (sinais das vogais em hebraico)", "he": "ניקוד"},
- "on": {"pt": "Sim", "he": "כן"},
- "off": {"pt": "Não", "he": "לא"},
- "speed": {"pt": "Velocidade da voz", "he": "מהירות הקריאה"},
- "speed.0.6": {"pt": "Muito lenta", "he": "איטית מאוד"},
- "speed.0.75": {"pt": "Lenta", "he": "איטית"},
- "speed.1": {"pt": "Normal", "he": "רגילה"},
- "testVoice": {"pt": "Testar a voz", "he": "לבדוק את הקול"},
- "voiceSample": {"pt": "Olá! Eu sou a Lupa, a coruja detetive.", "he": "שלום! אני לופה, הינשופה הבלשית.", "speak": true},
- "voiceOk": {"pt": "Voz pronta, também sem internet depois de ouvida uma vez.", "he": "הקול מוכן, וגם בלי אינטרנט אחרי שמיעה אחת."},
- "voiceDevice": {"pt": "A usar a voz do aparelho.", "he": "משתמשים בקול של המכשיר."},
- "voiceMissing": {"pt": "Sem voz para esta língua agora. Liga a internet e tenta outra vez.", "he": "אין כרגע קול לשפה הזאת. התחבר לאינטרנט ונסה שוב."},
- "autoRead": {"pt": "Ler o caso em voz alta ao abrir", "he": "להקריא את התיק כשהוא נפתח"},
- "excluded": {"pt": "Casos postos de lado", "he": "תיקים שהוצאו מהמשחק"},
- "restoreExcluded": {"pt": "Repor todos", "he": "להחזיר את כולם"},
- "restored": {"pt": "Repostos.", "he": "הוחזרו."},
- "backup": {"pt": "Cópia de segurança", "he": "גיבוי"},
- "saveBackup": {"pt": "Guardar cópia", "he": "לשמור גיבוי"},
- "loadBackup": {"pt": "Recuperar cópia", "he": "לשחזר גיבוי"},
- "backupLoaded": {"pt": "Cópia recuperada.", "he": "הגיבוי שוחזר."},
- "backupBad": {"pt": "Este ficheiro não é uma cópia da Agência Enigma.", "he": "הקובץ הזה אינו גיבוי של סוכנות אניגמה."},
- "reset": {"pt": "Apagar todo o progresso", "he": "למחוק את כל ההתקדמות"},
- "resetConfirm": {"pt": "Toca outra vez para apagar mesmo", "he": "לחץ שוב כדי למחוק באמת"},
- "resetDone": {"pt": "Feito.", "he": "בוצע."},
- "version": {"pt": "Versão", "he": "גרסה"},
- "cases": {"pt": "casos", "he": "תיקים"},
- "close": {"pt": "Fechar", "he": "סגירה"},
- "listen": {"pt": "Ouvir", "he": "להאזין"},
- "stop": {"pt": "Parar", "he": "עצירה"},
- "loadError": {"pt": "Não foi possível abrir a agência. Liga a internet e tenta outra vez.", "he": "לא הצלחנו לפתוח את הסוכנות. התחבר לאינטרנט ונסה שוב."},
- "retry": {"pt": "Tentar outra vez", "he": "לנסות שוב"},
- "updateReady": {"pt": "A abrir a versão nova…", "he": "פותחים את הגרסה החדשה…"}
+ "appName": {
+  "pt": "Agência Enigma",
+  "he": "סוכנות אניגמה"
+ },
+ "newCase": {
+  "pt": "Novo caso",
+  "he": "תיק חדש"
+ },
+ "continueCase": {
+  "pt": "Continuar o caso",
+  "he": "להמשיך בתיק"
+ },
+ "caseN": {
+  "pt": "Caso nº {n}",
+  "he": "תיק מספר {n}"
+ },
+ "cat.lateral": {
+  "pt": "Pensamento lateral",
+  "he": "חשיבה מחוץ לקופסה"
+ },
+ "cat.mystery": {
+  "pt": "Mistério",
+  "he": "תעלומה"
+ },
+ "cat.logic": {
+  "pt": "Lógica",
+  "he": "היגיון"
+ },
+ "cat.detail": {
+  "pt": "Atenção ao detalhe",
+  "he": "עין חדה"
+ },
+ "cat.visual": {
+  "pt": "Desafio visual",
+  "he": "אתגר לעיניים"
+ },
+ "level": {
+  "pt": "Dificuldade {n} de 5",
+  "he": "רמת קושי {n} מתוך 5"
+ },
+ "hint": {
+  "pt": "Pista {n}",
+  "he": "רמז {n}"
+ },
+ "wantHint": {
+  "pt": "Quero uma pista",
+  "he": "אני רוצה רמז"
+ },
+ "moreHint": {
+  "pt": "Mais uma pista",
+  "he": "עוד רמז"
+ },
+ "reveal": {
+  "pt": "Ver se acertei",
+  "he": "לבדוק אם צדקתי"
+ },
+ "skip": {
+  "pt": "Saltar",
+  "he": "לדלג"
+ },
+ "answer": {
+  "pt": "Solução",
+  "he": "הפתרון"
+ },
+ "why": {
+  "pt": "Porquê?",
+  "he": "למה?"
+ },
+ "alts": {
+  "pt": "Também está certo",
+  "he": "גם זה נכון"
+ },
+ "howWent": {
+  "pt": "Acertaste?",
+  "he": "צדקת?"
+ },
+ "out.solved": {
+  "pt": "Acertei!",
+  "he": "צדקתי!"
+ },
+ "out.hint": {
+  "pt": "Acertei com pista",
+  "he": "צדקתי עם רמז"
+ },
+ "out.not": {
+  "pt": "Não acertei",
+  "he": "לא צדקתי"
+ },
+ "liked": {
+  "pt": "E o caso, que tal?",
+  "he": "ומה דעתך על התיק?"
+ },
+ "joy.amazing": {
+  "pt": "Incrível!",
+  "he": "מדהים!"
+ },
+ "joy.good": {
+  "pt": "Bom",
+  "he": "טוב"
+ },
+ "joy.boring": {
+  "pt": "Aborrecido",
+  "he": "משעמם"
+ },
+ "joy.confused": {
+  "pt": "Não percebi",
+  "he": "לא הבנתי"
+ },
+ "flag": {
+  "pt": "A resposta não faz sentido",
+  "he": "התשובה לא הגיונית"
+ },
+ "flagged": {
+  "pt": "Obrigado! Este caso foi posto de lado.",
+  "he": "תודה! התיק הזה הוצא מהמשחק.",
+  "speak": true
+ },
+ "undo": {
+  "pt": "Desfazer",
+  "he": "לבטל"
+ },
+ "fav": {
+  "pt": "Favorito",
+  "he": "מועדף"
+ },
+ "challenge": {
+  "pt": "Desafiar um adulto",
+  "he": "לאתגר מבוגר"
+ },
+ "nextCase": {
+  "pt": "Próximo caso",
+  "he": "התיק הבא"
+ },
+ "agency": {
+  "pt": "Agência",
+  "he": "סוכנות"
+ },
+ "caseClosed": {
+  "pt": "Caso fechado! Ganhaste um cromo novo para o álbum.",
+  "he": "התיק נסגר! קיבלת מדבקה חדשה לאלבום.",
+  "speak": true
+ },
+ "rankUp": {
+  "pt": "Subiste de posto!",
+  "he": "עלית בדרגה!",
+  "speak": true
+ },
+ "rankNow": {
+  "pt": "Agora és {rank}.",
+  "he": "עכשיו אתה {rank}."
+ },
+ "rank.0": {
+  "pt": "Recruta",
+  "he": "טירון"
+ },
+ "rank.1": {
+  "pt": "Detetive Júnior",
+  "he": "בלש צעיר"
+ },
+ "rank.2": {
+  "pt": "Detetive",
+  "he": "בלש"
+ },
+ "rank.3": {
+  "pt": "Detetive Sénior",
+  "he": "בלש בכיר"
+ },
+ "rank.4": {
+  "pt": "Inspetor",
+  "he": "מפקח"
+ },
+ "rank.5": {
+  "pt": "Inspetor-Chefe",
+  "he": "מפקח ראשי"
+ },
+ "rank.6": {
+  "pt": "Chefe da Agência",
+  "he": "ראש הסוכנות"
+ },
+ "nextRank": {
+  "pt": "Faltam {n} casos para {rank}",
+  "he": "עוד {n} תיקים עד {rank}"
+ },
+ "topRank": {
+  "pt": "Chegaste ao posto mais alto!",
+  "he": "הגעת לדרגה הגבוהה ביותר!"
+ },
+ "album": {
+  "pt": "Álbum",
+  "he": "אלבום"
+ },
+ "albumCount": {
+  "pt": "{a} de {b} cromos",
+  "he": "{a} מתוך {b} מדבקות"
+ },
+ "allTab": {
+  "pt": "Todos",
+  "he": "הכול"
+ },
+ "favTab": {
+  "pt": "Favoritos",
+  "he": "מועדפים"
+ },
+ "albumEmpty": {
+  "pt": "Ainda não tens cromos. Resolve o primeiro caso!",
+  "he": "עדיין אין לך מדבקות. פתור את התיק הראשון!"
+ },
+ "favEmpty": {
+  "pt": "Ainda não tens favoritos. Toca na estrela de um caso de que gostes.",
+  "he": "עדיין אין מועדפים. לחץ על הכוכב בתיק שאהבת."
+ },
+ "today": {
+  "pt": "Casos novos hoje",
+  "he": "תיקים חדשים היום"
+ },
+ "welcome": {
+  "pt": "Olá, detetive! Tenho um caso novo para ti.",
+  "he": "שלום, בלש! יש לי תיק חדש בשבילך.",
+  "speak": true
+ },
+ "welcomeBack": {
+  "pt": "Tens um caso a meio. Vamos continuar?",
+  "he": "יש לך תיק באמצע. נמשיך?",
+  "speak": true
+ },
+ "doneToday": {
+  "pt": "Por hoje acabaram os casos novos. Volta amanhã para mais!",
+  "he": "להיום נגמרו התיקים החדשים. חזור מחר לעוד!",
+  "speak": true
+ },
+ "doneTodayTip": {
+  "pt": "Entretanto, escolhe um caso do teu álbum e desafia um adulto.",
+  "he": "בינתיים, בחר תיק מהאלבום שלך ותאתגר מבוגר.",
+  "speak": true
+ },
+ "allDone": {
+  "pt": "Resolveste todos os casos da agência! Podes voltar a jogar os teus favoritos enquanto chegam casos novos.",
+  "he": "פתרת את כל התיקים בסוכנות! אפשר לשחק שוב במועדפים עד שיגיעו תיקים חדשים.",
+  "speak": true
+ },
+ "thinkTime": {
+  "pt": "Pensa com calma. Quando tiveres uma resposta, toca em «Ver se acertei».",
+  "he": "תחשוב בנחת. כשיש לך תשובה, לחץ על 'לבדוק אם צדקתי'.",
+  "speak": true
+ },
+ "replayNote": {
+  "pt": "Este caso já está no teu álbum.",
+  "he": "התיק הזה כבר באלבום שלך."
+ },
+ "challengeTitle": {
+  "pt": "Desafio para um adulto",
+  "he": "אתגר למבוגר"
+ },
+ "challengeIntro": {
+  "pt": "Lê o caso a um adulto, ou toca no altifalante. Não digas a resposta!",
+  "he": "תקריא את התיק למבוגר, או לחץ על הרמקול. אל תגלה את התשובה!",
+  "speak": true
+ },
+ "showAnswerAdult": {
+  "pt": "Mostrar a resposta",
+  "he": "להראות את התשובה"
+ },
+ "didAdult": {
+  "pt": "O adulto acertou?",
+  "he": "המבוגר צדק?"
+ },
+ "yes": {
+  "pt": "Sim",
+  "he": "כן"
+ },
+ "no": {
+  "pt": "Não",
+  "he": "לא"
+ },
+ "toldThanks": {
+  "pt": "Boa! Ganhaste uma estrela de contador de enigmas.",
+  "he": "יופי! קיבלת כוכב של מספר חידות.",
+  "speak": true
+ },
+ "stars": {
+  "pt": "Estrelas de contador",
+  "he": "כוכבי מספר חידות"
+ },
+ "settings": {
+  "pt": "Definições",
+  "he": "הגדרות"
+ },
+ "readIn": {
+  "pt": "Ler em",
+  "he": "לקרוא ב"
+ },
+ "listenIn": {
+  "pt": "Ouvir em",
+  "he": "לשמוע ב"
+ },
+ "langPt": {
+  "pt": "Português",
+  "he": "פורטוגזית"
+ },
+ "langHe": {
+  "pt": "Hebraico",
+  "he": "עברית"
+ },
+ "nikud": {
+  "pt": "Nikud (sinais das vogais em hebraico)",
+  "he": "ניקוד"
+ },
+ "on": {
+  "pt": "Sim",
+  "he": "כן"
+ },
+ "off": {
+  "pt": "Não",
+  "he": "לא"
+ },
+ "speed": {
+  "pt": "Velocidade da voz",
+  "he": "מהירות הקריאה"
+ },
+ "speed.0.6": {
+  "pt": "Muito lenta",
+  "he": "איטית מאוד"
+ },
+ "speed.0.75": {
+  "pt": "Lenta",
+  "he": "איטית"
+ },
+ "speed.1": {
+  "pt": "Normal",
+  "he": "רגילה"
+ },
+ "testVoice": {
+  "pt": "Testar a voz",
+  "he": "לבדוק את הקול"
+ },
+ "voiceSample": {
+  "pt": "Olá! Eu sou a Lupa, a coruja detetive.",
+  "he": "שלום! אני לופה, הינשופה הבלשית.",
+  "speak": true
+ },
+ "voiceOk": {
+  "pt": "Voz pronta, também sem internet depois de ouvida uma vez.",
+  "he": "הקול מוכן, וגם בלי אינטרנט אחרי שמיעה אחת."
+ },
+ "voiceDevice": {
+  "pt": "A usar a voz do aparelho.",
+  "he": "משתמשים בקול של המכשיר."
+ },
+ "voiceMissing": {
+  "pt": "Sem voz para esta língua agora. Liga a internet e tenta outra vez.",
+  "he": "אין כרגע קול לשפה הזאת. התחבר לאינטרנט ונסה שוב."
+ },
+ "autoRead": {
+  "pt": "Ler o caso em voz alta ao abrir",
+  "he": "להקריא את התיק כשהוא נפתח"
+ },
+ "excluded": {
+  "pt": "Casos postos de lado",
+  "he": "תיקים שהוצאו מהמשחק"
+ },
+ "restoreExcluded": {
+  "pt": "Repor todos",
+  "he": "להחזיר את כולם"
+ },
+ "restored": {
+  "pt": "Repostos.",
+  "he": "הוחזרו."
+ },
+ "backup": {
+  "pt": "Cópia de segurança",
+  "he": "גיבוי"
+ },
+ "saveBackup": {
+  "pt": "Guardar cópia",
+  "he": "לשמור גיבוי"
+ },
+ "loadBackup": {
+  "pt": "Recuperar cópia",
+  "he": "לשחזר גיבוי"
+ },
+ "backupLoaded": {
+  "pt": "Cópia recuperada.",
+  "he": "הגיבוי שוחזר."
+ },
+ "backupBad": {
+  "pt": "Este ficheiro não é uma cópia da Agência Enigma.",
+  "he": "הקובץ הזה אינו גיבוי של סוכנות אניגמה."
+ },
+ "reset": {
+  "pt": "Apagar todo o progresso",
+  "he": "למחוק את כל ההתקדמות"
+ },
+ "resetConfirm": {
+  "pt": "Toca outra vez para apagar mesmo",
+  "he": "לחץ שוב כדי למחוק באמת"
+ },
+ "resetDone": {
+  "pt": "Feito.",
+  "he": "בוצע."
+ },
+ "version": {
+  "pt": "Versão",
+  "he": "גרסה"
+ },
+ "cases": {
+  "pt": "casos",
+  "he": "תיקים"
+ },
+ "close": {
+  "pt": "Fechar",
+  "he": "סגירה"
+ },
+ "listen": {
+  "pt": "Ouvir",
+  "he": "להאזין"
+ },
+ "stop": {
+  "pt": "Parar",
+  "he": "עצירה"
+ },
+ "loadError": {
+  "pt": "Não foi possível abrir a agência. Liga a internet e tenta outra vez.",
+  "he": "לא הצלחנו לפתוח את הסוכנות. התחבר לאינטרנט ונסה שוב."
+ },
+ "retry": {
+  "pt": "Tentar outra vez",
+  "he": "לנסות שוב"
+ },
+ "updateReady": {
+  "pt": "A abrir a versão nova…",
+  "he": "פותחים את הגרסה החדשה…"
+ }
 }
