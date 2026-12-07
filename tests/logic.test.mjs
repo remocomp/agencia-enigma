@@ -101,7 +101,7 @@ test('enjoyment shifts category weights within limits', () => {
 
 test('selection prefers liked categories and the current level, and mixes categories', () => {
   const p = newProfile(); const rs = [];
-  for (let i = 0; i < 200; i++) rs.push({ id: 'q' + i, n: i + 1, cat: CATS[i % 5], level: 1 + (i % 5) });
+  for (let i = 0; i < 200; i++) rs.push({ id: 'q' + i, n: i + 1, cat: CATS[i % 5], level: 1 + (Math.floor(i / 5) % 5) });
   p.catWeight.mystery = 2.5; p.catWeight.logic = 0.4;
   let m = 0, l = 0, lv = 0;
   for (let k = 0; k < 400; k++) {

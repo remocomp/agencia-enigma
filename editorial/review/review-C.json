@@ -1,0 +1,1221 @@
+[
+ {
+  "id": "M01-page-25-26",
+  "blindMatched": true,
+  "flaws": [
+   "Well-known folk trick; source should be 'traditional, adapted', not 'original'."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic leaf trick, solid proof under normal printing; hint 2 is strong but leaves the last step."
+ },
+ {
+  "id": "M02-frozen-ice-cream",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious: three hours in the August sun with an ice cream needs no thinking.",
+   "Same core trick as M13 (dry after rain) and M35 (chalk after rain); M35 is the better version."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 6
+  },
+  "overall": 7.5,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Far too obvious, and the same 'should have been changed by the weather' trick as M13 and M35."
+ },
+ {
+  "id": "M03-barn-footprints",
+  "blindMatched": true,
+  "flaws": [
+   "Pedant hole: no prints lead TO the scarecrow, so how did the walker get there after midnight?",
+   "Sticker 🏚️ (a derelict building) points at the barn, which is the answer."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "À noite, alguém levou o chapéu do espantalho. Parou de nevar à meia-noite. De manhã há uma só fila de pegadas: do caminho até ao espantalho, e daí até ao celeiro. O celeiro não tem outra saída além da porta, e não há mais pegadas em lado nenhum. O caseiro diz: «O ladrão fugiu para a floresta!» Onde deves procurar?",
+    "he": "בלילה מישהו לקח את הכובע של הדחליל. השלג הפסיק לרדת בחצות. בבוקר יש שורה אחת של עקבות: מהשביל עד הדחליל, ומשם עד המחסן. למחסן אין שום יציאה חוץ מהדלת, ואין עוד עקבות בשום מקום. השומר אומר: הגנב ברח ליער! איפה כדאי לחפש?"
+   },
+   "sticker": "🎩"
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good misdirection by the caretaker; fixed where the prints come from and the sticker."
+ },
+ {
+  "id": "M04-chocolate-cake",
+  "blindMatched": true,
+  "flaws": [
+   "The story never says the cake was chocolate, so the child cannot check Rui's slip.",
+   "Grandma baked it at home: the kids could smell the baking, so knowing about a cake is not proof.",
+   "Guilty knowledge proves Rui opened the tin, which is genre-acceptable but still the weakest kind of proof."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "A avó comprou um bolo de chocolate enquanto os netos estavam na escola e escondeu-o numa lata fechada. Ninguém o viu nem sabia dele. À tarde, a lata está vazia. A avó só diz: «Desapareceu uma coisa da despensa.» O Tiago: «Não fui eu!» A Inês: «Estive no jardim.» O Rui: «Eu não comi bolo de chocolate nenhum!» Quem foi?",
+    "he": "סבתא קנתה עוגת שוקולד כשהנכדים היו בבית הספר, והחביאה אותה בקופסה סגורה. אף אחד לא ראה אותה ולא ידע עליה. אחר הצהריים הקופסה ריקה. סבתא אומרת רק: משהו נעלם מהמזווה. נועה: לא אני! עומרי: הייתי בגינה. איתי: לא אכלתי שום עוגת שוקולד! מי עשה את זה?"
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Nice slip-of-tongue; fixed so 'chocolate' is a fact in the story and the smell of baking can't tip anyone off."
+ },
+ {
+  "id": "M05-september-31",
+  "blindMatched": true,
+  "flaws": [
+   "Sticker 📅 points straight at the date, which is the whole trick."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "sticker": "✉️"
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 10,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean, provable; only the sticker changes."
+ },
+ {
+  "id": "M06-dark-newspaper",
+  "blindMatched": true,
+  "flaws": [
+   "Title 'O guarda leitor' / 'השומר שאוהב לקרוא' and sticker 📰 spotlight the newspaper, giving the trick away.",
+   "Proves the guard lied, not that he stole; the question only asks what is wrong, so acceptable."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "title": {
+    "pt": "A estátua desaparecida",
+    "he": "הפסל שנעלם"
+   },
+   "sticker": "🏛️"
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Solid proof of a lie; title and sticker no longer point at the reading."
+ },
+ {
+  "id": "M07-silent-dog",
+  "blindMatched": true,
+  "flaws": [
+   "Portuguese 'Há dois suspeitos' does not exclude grandpa or other family the dog knows; the Hebrew says only one of the two, so the languages differ in strength.",
+   "Known Sherlock Holmes trick; source should be 'traditional, adapted'."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "O Faísca, o cão do avô, ladra sempre a quem não conhece, mesmo com biscoitos. Naquela noite dormia junto à porta, de sono leve. Alguém entrou, levou a caixa das moedas, e o Faísca não ladrou. Foi um destes dois: o carteiro novo, que nunca lá foi, ou o primo Rui, que vem todas as semanas. Quem foi?",
+    "he": "פאפי, הכלב של סבא, נובח תמיד על מי שהוא לא מכיר, גם אם נותנים לו חטיף. באותו לילה הוא ישן ליד הדלת, בשינה הקלה שלו. מישהו נכנס ולקח את קופסת המטבעות, ופאפי לא נבח. זה יכול להיות רק אחד משניים: הדוור החדש, שאף פעם לא היה שם, או בן הדוד יואב, שבא כל שבוע. מי זה היה?"
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Silver Blaze homage, well defended (light sleep, biscuits); Portuguese now closes the suspect list like the Hebrew."
+ },
+ {
+  "id": "M08-dry-under-car",
+  "blindMatched": true,
+  "flaws": [
+   "Real-life alternative: another car left that spot minutes ago and he parked on the dry patch it left.",
+   "Proves he lied about arriving, not that he wrecked the snowman (the question only asks about the lie)."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Nevou na serra a noite toda, até às sete da manhã. Às oito, alguém destruiu o boneco de neve da aldeia. Um senhor diz-te: «Cheguei há cinco minutos, não sei de nada.» Desde ontem, nenhum outro carro parou naquele sítio. Está tudo coberto de neve, mas o chão debaixo do carro dele está seco. Como sabes que ele mentiu?",
+    "he": "בהרים ירד שלג כל הלילה, עד שבע בבוקר. בשמונה מישהו הרס את איש השלג של הכפר. איש אחד אומר לך: הגעתי עכשיו, לפני חמש דקות, אני לא יודע כלום. מאתמול אף מכונית אחרת לא חנתה במקום הזה. הכל מכוסה שלג, אבל האדמה מתחת למכונית שלו יבשה. איך אתה יודע שהוא שיקר?"
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 9,
+   "originality": 8,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Lovely 'car as umbrella' idea; fixed the hole where he simply parked in a spot another car had just left."
+ },
+ {
+  "id": "M09-sleeping-witness",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious: the contradiction is stated outright one sentence earlier.",
+   "Same core trick as M33 (witness who could not have seen)."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 6
+  },
+  "overall": 7.6,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Trivial (the question states he never woke) and the same impossible-witness trick as M33, which survives after its fix."
+ },
+ {
+  "id": "M10-glass-outside",
+  "blindMatched": true,
+  "flaws": [
+   "Real glass can scatter a little back toward the hit side, but 'all outside, none inside' is still decisive enough.",
+   "Why says 'O Tiago está inocente', slightly more than the glass proves; harmless."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 8,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good physics clue that clears the accused boy; strong enough for a kids' mystery."
+ },
+ {
+  "id": "M12-deep-prints",
+  "blindMatched": true,
+  "flaws": [
+   "Pedant: snow softening between trips could deepen prints, but on a short walk it is negligible."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 8,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Calm equal steps neatly rule out running; answer correctly claims only 'carried something heavy'."
+ },
+ {
+  "id": "M13-dry-in-rain",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious: question states no umbrella, no hood and dry hair back to back.",
+   "Duplicate trick with M02 and M35.",
+   "Hebrew 'כובע' is a hat, not a hood ('ברדס')."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 4,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 6
+  },
+  "overall": 7.5,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Far too obvious, and the same 'unaffected by the weather' trick as M02 and M35 (M35 kept)."
+ },
+ {
+  "id": "M14-melted-snowball",
+  "blindMatched": true,
+  "flaws": [
+   "'nem bola' / 'לא כדור' contradicts the answer 'bola de neve' / 'כדור שלג': a careful child would reject the right answer.",
+   "Portuguese title 'A arma desaparecida' uses 'arma' (weapon), against the brief.",
+   "Hint 2 adds a fact not in the question (a warm room) and nearly states the answer.",
+   "Known 'melting weapon' trope; source is closer to 'traditional, adapted'."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "title": {
+    "pt": "O objeto desaparecido",
+    "he": "החפץ שנעלם"
+   },
+   "q": {
+    "pt": "Na escola da serra, o recreio está coberto de neve. No intervalo, alguém parte uma janela da sala, de fora para dentro. No chão da sala há bocados de vidro e uma pequena poça de água. Mais nada: nem pedra, nem brinquedo, nem coisa nenhuma. Hoje não choveu. O que partiu a janela?",
+    "he": "בבית ספר בהרים, החצר מכוסה בשלג. בהפסקה מישהו שובר חלון של הכיתה, מבחוץ פנימה. על הרצפה בכיתה יש חתיכות זכוכית ושלולית קטנה של מים. שום דבר אחר: לא אבן, לא צעצוע, שום דבר. היום לא ירד גשם. מה שבר את החלון?"
+   },
+   "hints": [
+    {
+     "pt": "De onde pode ter vindo aquela água?",
+     "he": "מאיפה יכלו להגיע המים האלה?"
+    },
+    {
+     "pt": "Que coisa dura do recreio pode transformar-se em água?",
+     "he": "איזה דבר קשה מהחצר יכול להפוך למים?"
+    }
+   ]
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 8,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic melted-weapon idea for kids; fixed the 'no ball' contradiction, the weapon word and a hint that added a fact."
+ },
+ {
+  "id": "M15-one-truth-vase",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 2 'um diz sempre a verdade' / 'אחד תמיד אומר אמת' wrongly suggests a habitual truth-teller; it means 'certainly'."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "hints": [
+    {
+     "pt": "Compara o que dizem o Bruno e o Diogo.",
+     "he": "תשווה בין מה שבועז אומר למה שדן אומר."
+    },
+    {
+     "pt": "Um deles, o Bruno ou o Diogo, diz de certeza a verdade. E a frase da Carla?",
+     "he": "אחד מהם, בועז או דן, בטוח אומר אמת. ומה עם המשפט של כרמל?"
+    }
+   ]
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Unique answer (Carla), brute-force checked; only hint 2's odd 'sempre' changes."
+ },
+ {
+  "id": "M16-one-liar-cookies",
+  "blindMatched": true,
+  "flaws": [
+   "Duplicate trick: same 'find the contradicting pair, then the rest follows' insight as M15, the stronger one."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 6,
+   "originality": 4,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 7
+  },
+  "overall": 8.0,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Logic is correct (Inês, unique), but its key insight, a pair of statements that cancel out, duplicates M15."
+ },
+ {
+  "id": "M19-fan-papers",
+  "blindMatched": true,
+  "flaws": [
+   "The question never says the fan is running now, so a child cannot tell if it was ever on.",
+   "If he only got the fan wrong, nobody came back; with the fan seen running, papers stacked in front of it prove a recent visit."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Só o senhor Jorge, o contínuo, tem a chave da sala. Ele diz: «Saí há uma hora e deixei a ventoinha ligada no máximo, virada para a secretária. Não voltei cá.» Quando abrem a porta, a ventoinha está a soprar no máximo. Mesmo à frente dela há folhas soltas, perfeitamente empilhadas. Porque é que não acreditas nele?",
+    "he": "רק לשרת, יוסי, יש מפתח לחדר. הוא אומר: יצאתי לפני שעה והשארתי את המאוורר דולק על הכי חזק, מכוון לשולחן. לא חזרתי לכאן. כשפותחים את הדלת, המאוורר נושב על הכי חזק. ממש מולו יש דפים חופשיים, בערימה מסודרת לגמרי. למה אתה לא מאמין לו?"
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Nice physical clue; fixed so the fan is shown to be on when the room is opened."
+ },
+ {
+  "id": "M20-bc-coin",
+  "blindMatched": true,
+  "flaws": [
+   "Hebrew q says the year was '200 years before they started counting like today', which is false: the count was invented centuries later, only its year one is 200 years later.",
+   "Hebrew answer repeats the error ('יתחילו לספור מחדש').",
+   "Famous traditional riddle; source should be 'traditional, adapted'."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "source": "traditional, adapted",
+   "q": {
+    "pt": "Na feira, um senhor vende uma moeda «muito antiga». Nela está gravado: «Ano 200 antes de Cristo», ou seja, duzentos anos antes de Jesus nascer. Ele jura que a moeda foi feita nesse mesmo ano. Tu sabes logo que é falsa. Porquê?",
+    "he": "ביריד, מוכר אחד מציע מטבע עתיק מאוד. כתוב עליו: שנת מאתיים לפני הספירה, כלומר מאתיים שנה לפני השנה הראשונה של הספירה שלנו. הוא נשבע שהמטבע נעשה בדיוק באותה שנה. אתה יודע מיד שהוא מזויף. למה?"
+   },
+   "answer": {
+    "pt": "Nesse ano ninguém sabia que Jesus ia nascer duzentos anos depois, por isso ninguém escrevia «antes de Cristo».",
+    "he": "באותה שנה אף אחד לא ידע שהספירה שלנו תתחיל בעוד מאתיים שנה, אז אף אחד לא יכול היה לכתוב לפני הספירה."
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 8,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Great classic; Hebrew wording fixed so it is historically right; source corrected."
+ },
+ {
+  "id": "M23-wet-paint-bench",
+  "blindMatched": true,
+  "flaws": [
+   "Fourth 'physical trace dates the act' riddle in the batch (with M08, M35, M40); distinct physics, but watch the mix.",
+   "Strictly proves contact after three, not necessarily sitting; fine for the age."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 8,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Paint as a clock is fun and clear; proves he was at the bench after three, which is what the answer claims."
+ },
+ {
+  "id": "M24-receipt-map",
+  "blindMatched": true,
+  "flaws": [
+   "Pedant: could be a recent copy of a real old map; but the claim is that this paper was drawn by the great-grandfather 60 years ago, so it fails."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Paper newer than the claim: proof, and a good aha."
+ },
+ {
+  "id": "M25-secret-hiding-place",
+  "blindMatched": true,
+  "flaws": [
+   "Without 'em segredo', someone could have overheard the baker telling Inês, so Inês need not be the leak."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "A padeira quer descobrir quem não guarda segredos. Diz a cada ajudante, em segredo, um esconderijo diferente para a receita: ao Tiago, dentro do relógio; à Inês, debaixo do terceiro azulejo do chão; ao Rui, no cesto do gato. Mas a receita está no bolso dela. De manhã, só o terceiro azulejo foi levantado. Quem deixou escapar o segredo?",
+    "he": "האופה רוצה לגלות מי לא שומר סודות. היא אומרת לכל עוזר בסוד מקום מחבוא אחר למתכון הסודי: לאיתי, בתוך השעון. לשירה, מתחת לאריח השלישי ברצפה. לדניאל, בסל של החתול. בעצם, המתכון בכיס שלה. בבוקר, רק האריח השלישי הורם. מי הסגיר את הסוד?"
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Canary-trap trick, fun and fair; answer already allows 'searched or told'. Added that each place was told in secret."
+ },
+ {
+  "id": "M26-floating-ball",
+  "blindMatched": true,
+  "flaws": [
+   "Duplicate trick with M27 (thing goes the opposite way to what floating/helium does).",
+   "Two contradictions: 'there is no ball anywhere in the pool' already refutes him, so the 'balls float' aha is redundant and muddled."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 5,
+   "originality": 5,
+   "clarity": 7,
+   "age": 9,
+   "satisfaction": 6
+  },
+  "overall": 7.4,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Same buoyancy trick as M27, and the visible-absence clue makes the physics unnecessary."
+ },
+ {
+  "id": "M27-falling-balloon",
+  "blindMatched": true,
+  "flaws": [
+   "Pedant: a popped balloon falls, but Rui says it slipped from his hand and fell, so no."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 6,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Easy but fair; 'caiu' is a nice verbal trap, and the question tells the child the balloon pulls upward."
+ },
+ {
+  "id": "M28-kite-wind",
+  "blindMatched": true,
+  "flaws": [
+   "'O vento vinha do mar' / 'הרוח נשבה מהים' gives away the deduction from the flags; level 4 is then too high.",
+   "Same 'carried against the flow' trick as M44; this is the better one."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Na praia, toda a tarde, as bandeiras estiveram esticadas na direção da vila, sem nunca mudar. O Tiago aparece sem o papagaio de papel que pediu emprestado: «O fio partiu-se e o vento levou-o para longe, por cima do mar!» Como sabes que ele não está a dizer a verdade?",
+    "he": "בחוף, כל אחר הצהריים, הדגלים היו מתוחים לכיוון העיר, ולא שינו כיוון אף פעם. יואב חוזר בלי העפיפון ששאל: החוט נקרע והרוח לקחה אותו רחוק, מעל הים! איך אתה יודע שהוא לא אומר אמת?"
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good reasoning from the flags; removed the sentence that solved it for the child."
+ },
+ {
+  "id": "M29-three-nights",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean fencepost puzzle; robust even if 'Wednesday' means next week."
+ },
+ {
+  "id": "M30-first-guest",
+  "blindMatched": true,
+  "flaws": [
+   "People say 'I was the first to arrive' loosely; Afonso may have come early to help or slept over, so it is not a real impossibility.",
+   "Unsatisfying: the contradiction does not help find who took the cherry."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 7,
+   "fairness": 7,
+   "surprise": 5,
+   "originality": 5,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 5
+  },
+  "overall": 7.4,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Weak payoff: proves only a loose phrase was wrong, and says nothing about the missing cherry."
+ },
+ {
+  "id": "M31-thirteen-chimes",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious: the question states the maximum is twelve.",
+   "Duplicate trick with M05 (a value that cannot exist)."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 4,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 5
+  },
+  "overall": 7.3,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "The rule 'at most twelve' is given in the question, so nothing is left to solve; same impossible-value trick as M05."
+ },
+ {
+  "id": "M32-cancelled-match",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious; same 'claims an event the story says did not happen' idea as M34 and M06."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 3,
+   "originality": 4,
+   "clarity": 10,
+   "age": 9,
+   "satisfaction": 5
+  },
+  "overall": 7.2,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Level 1 with zero inference: the cancellation is stated two sentences before the alibi."
+ },
+ {
+  "id": "M33-wrong-window",
+  "blindMatched": true,
+  "flaws": [
+   "Alternative: the thief could ride the bike across the football field afterward, so 'vi tudo' might be partly possible.",
+   "Same trick family as M09 (rejected)."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "As janelas da sala dão todas para o campo de futebol, atrás da escola. O parque das bicicletas fica do outro lado do edifício, junto à rua. Durante a aula, desapareceu a bicicleta da Inês. O Tiago diz: «Eu vi tudo pela janela da sala! Um rapaz de casaco azul tirou-a do parque.» Porque é que isto não pode ser?",
+    "he": "כל החלונות בכיתה פונים למגרש הכדורגל, מאחורי בית הספר. חניית האופניים נמצאת בצד השני של הבניין, ליד הרחוב. בזמן השיעור, האופניים של נועה נעלמו. איתי אומר: ראיתי הכל מהחלון של הכיתה! ילד עם מעיל כחול לקח אותם מהחניה. למה זה לא יכול להיות?"
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 8,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 8,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Kept as the single 'impossible witness' riddle; Tiago now claims to have seen the bike taken from the bike park."
+ },
+ {
+  "id": "M34-cat-alibi",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious.",
+   "'O que concluis?' also allows 'Rui saw another cat and is mistaken'."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 8,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 6
+  },
+  "overall": 7.5,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Funny, but the cat's absence is stated outright, so it is solved instantly; duplicates M32's idea."
+ },
+ {
+  "id": "M35-chalk-after-rain",
+  "blindMatched": true,
+  "flaws": [
+   "Hebrew adds 'עם צבעים חזקים', which is not in the Portuguese.",
+   "Pedant: she could have drawn it Monday, seen it washed away and redrawn it Tuesday; acceptable since the drawing on show was made late."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "O concurso de desenho no recreio acabava na segunda-feira à tarde. A Matilde diz: «Fiz o meu foguetão a giz na segunda à tarde, a tempo!» Choveu muito toda a noite de segunda para terça, e o recreio não tem telhado. Na terça de manhã, o foguetão está perfeito, sem um borrão. Porque é que não acreditas nela?",
+    "he": "תחרות הציור בחצר הסתיימה ביום שני אחר הצהריים. תמר אומרת: ציירתי את הטיל שלי בגיר ביום שני אחר הצהריים, בזמן! כל הלילה, משני לשלישי, ירד גשם חזק, ולחצר אין גג. ביום שלישי בבוקר, הטיל מושלם, בלי שום מריחה. למה אתה לא מאמין לה?"
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Best of the weather-trace riddles; Hebrew aligned with the Portuguese."
+ },
+ {
+  "id": "M36-bus-trip",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Short, clean time sum; earliest return 3:50."
+ },
+ {
+  "id": "M37-footprint-on-track",
+  "blindMatched": true,
+  "flaws": [
+   "Print on top proves Tiago passed after Inês, not that he never passed before; 'passei aqui primeiro' could still be true if he passed twice."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "No caminho de lama da floresta, o rasto da bicicleta da Inês e as pegadas das botas do Tiago cruzam-se num ponto. Ali, a pegada do Tiago está por cima do rasto da bicicleta e corta-o. O Tiago diz: «Só passei aqui uma vez, muito antes de a Inês passar de bicicleta.» Como sabes que não é verdade?",
+    "he": "בשביל הבוץ ביער, הסימן של האופניים של נועה והעקבות של המגפיים של עומרי נחתכים בנקודה אחת. שם, העקבה של עומרי נמצאת מעל הסימן של האופניים וחותכת אותו. עומרי אומר: עברתי פה רק פעם אחת, הרבה לפני שנועה עברה באופניים. איך אתה יודע שזה לא נכון?"
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good layering logic; fixed the 'he passed twice' loophole."
+ },
+ {
+  "id": "M38-toddler-note",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 6,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Easy but funny frame-up; one bit of world knowledge, clean proof."
+ },
+ {
+  "id": "M39-ceiling-drip",
+  "blindMatched": true,
+  "flaws": [
+   "Answer and why say it is Rui's bathroom, but a ceiling leak could be a pipe; only 'not Leonor's tap' is proven."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "answer": {
+    "pt": "Não. A água que pinga do teto vem de cima, e a casa de banho da Leonor fica ao lado, no mesmo andar.",
+    "he": "לא. מים שמטפטפים מהתקרה באים מלמעלה, וחדר האמבטיה של מאיה נמצא ליד, באותה קומה."
+   },
+   "why": {
+    "pt": "A casa de banho da Leonor fica ao lado, no mesmo andar: se transbordasse, a água espalhava-se pelo chão, não caía do teto. Água que pinga do teto vem de cima. O mais certo é o problema estar na casa de banho do próprio Rui!",
+    "he": "חדר האמבטיה של מאיה נמצא ליד, באותה קומה: אם הוא היה מוצף, המים היו מתפזרים על הרצפה, לא נופלים מהתקרה. מים שמטפטפים מהתקרה באים מלמעלה. כנראה שהבעיה דווקא בחדר האמבטיה של איתי עצמו!"
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "'No' is proven; the claim that it is Rui's own bathroom was only suspicion, so it is softened."
+ },
+ {
+  "id": "M40-dust-rectangle",
+  "blindMatched": true,
+  "flaws": [
+   "Pedant: something else of the same size could have stood there; negligible."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic dust clue, clean proof; Hanukkah localisation is good."
+ },
+ {
+  "id": "M41-train-ticket",
+  "blindMatched": true,
+  "flaws": [
+   "Pedant: he might have re-boarded later; his 9:30 alibi fails either way."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Timestamp alibi breaker, solid; pt-PT 'revisor' and 'pica' natural."
+ },
+ {
+  "id": "M42-weather-alibi",
+  "blindMatched": true,
+  "flaws": [
+   "Answer says 'they were not together', which is not proven; only 'at least one is lying' is."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "answer": {
+    "pt": "Não podem estar os dois a dizer a verdade. Pelo menos um mente, por isso o álibi de estarem juntos não vale.",
+    "he": "הם לא יכולים להגיד שניהם אמת. לפחות אחד משקר, אז האליבי שהם היו ביחד לא שווה כלום."
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good interrogation idea; answer narrowed to what is actually proven."
+ },
+ {
+  "id": "M43-six-shoes",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 7,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Simple, visual, fun; six walking shoes is practically proof of a third person."
+ },
+ {
+  "id": "M44-river-bottle",
+  "blindMatched": true,
+  "flaws": [
+   "Duplicate trick with M28.",
+   "Science: a river close to the sea can be tidal and carry things upstream.",
+   "The question says 'rio acima', which nearly solves it."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 7,
+   "fairness": 8,
+   "surprise": 6,
+   "originality": 4,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 6
+  },
+  "overall": 7.6,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Same 'carried against the flow' trick as M28 (kept); also a tidal river near the sea can flow upstream."
+ },
+ {
+  "id": "M45-handprint-outside",
+  "blindMatched": true,
+  "flaws": [
+   "'O único miúdo em casa' does not exclude a neighbour's child in the garden; the mark proves the hand was outside, not that it was Rui's."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "A avó lavou as janelas de manhã. À tarde, há uma mãozinha de lama no vidro da janela do jardim. Ninguém de fora entrou no jardim. O Rui, o único miúdo em casa, diz: «Não saí. Só encostei a mão ao vidro, cá dentro.» A avó limpa por dentro: a marca fica. Limpa por fora: desaparece. O que descobriste?",
+    "he": "סבתא שטפה את החלונות בבוקר. אחר הצהריים יש על החלון של הגינה סימן של יד קטנה מבוץ. אף אחד מבחוץ לא נכנס לגינה. יואב, הילד היחיד בבית, אומר: לא יצאתי. רק נגעתי בזכוכית מבפנים. סבתא מנגבת מבפנים: הסימן נשאר. מנגבת מבחוץ: הסימן נעלם. מה גילית?"
+   }
+  },
+  "scores": {
+   "validity": 8,
+   "fairness": 8,
+   "surprise": 8,
+   "originality": 8,
+   "clarity": 8,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clever wiping test; fixed so the outside mark can only be Rui's."
+ },
+ {
+  "id": "M46-equal-sweets",
+  "blindMatched": true,
+  "flaws": [
+   "The brief forbids drills; nothing to discover beyond the division."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 3,
+   "originality": 4,
+   "clarity": 10,
+   "age": 9,
+   "satisfaction": 5
+  },
+  "overall": 7.0,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "An arithmetic drill (12 divided by 4) dressed as a mystery; no trick."
+ },
+ {
+  "id": "M47-missing-puzzle-piece",
+  "blindMatched": true,
+  "flaws": [
+   "Pedant: a second copy of the puzzle; negligible."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Easy but satisfying; the dismantling detail adds charm."
+ },
+ {
+  "id": "M48-visitor-book",
+  "blindMatched": true,
+  "flaws": [
+   "Not stated when visitors sign: Rui could have arrived first and signed on the way out, after Inês.",
+   "Hebrew 'חתול הנחושת' (copper) does not match 'bronze' ('ארד')."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "No museu, cada visitante assina o livro de visitas à entrada, na linha a seguir à anterior. A Inês viu o gato de bronze durante a visita dela, e depois ele desapareceu. O Rui diz: «Eu visitei o museu antes da Inês.» No livro, a Inês assinou na linha cinco e o Rui na linha seis. O que descobres?",
+    "he": "במוזיאון, כל מבקר חותם בספר המבקרים בכניסה, בשורה שאחרי הקודמת. נועה ראתה את חתול הארד בזמן הביקור שלה, ואחר כך הוא נעלם. איתי אומר: ביקרתי במוזיאון לפני נועה. בספר, נועה חתמה בשורה חמש ואיתי בשורה שש. מה גילית?"
+   }
+  },
+  "scores": {
+   "validity": 9,
+   "fairness": 8,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Fair order logic; fixed signing time and the Hebrew metal."
+ },
+ {
+  "id": "M49-sealed-fish-food",
+  "blindMatched": true,
+  "flaws": [
+   "Far too obvious; weak payoff.",
+   "Duplicate idea with M47."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 5,
+   "clarity": 10,
+   "age": 10,
+   "satisfaction": 6
+  },
+  "overall": 7.5,
+  "pass": {
+   "logic": true,
+   "fairness": false,
+   "translation": true
+  },
+  "note": "Trivial (the intact seal is stated) and the same 'used something that was unavailable' idea as M47, which is kept."
+ }
+]

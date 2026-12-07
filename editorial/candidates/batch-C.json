@@ -1,0 +1,1630 @@
+[
+  {
+    "id": "M01-page-25-26",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 4,
+    "sticker": "📖",
+    "family": "pages-same-sheet",
+    "source": "original",
+    "title": {
+      "pt": "O esconderijo do livro",
+      "he": "המחבוא בספר"
+    },
+    "q": {
+      "pt": "O Duarte diz que escondeu o mapa do tesouro dentro do livro grande da biblioteca, entre a página 25 e a página 26. Nem precisas de abrir o livro para saber que isso é impossível. Porquê?",
+      "he": "איתי אומר שהחביא את מפת האוצר בתוך הספר הגדול בספרייה, בין עמוד עשרים וחמש לעמוד עשרים ושש. אתה אפילו לא צריך לפתוח את הספר כדי לדעת שזה בלתי אפשרי. למה?"
+    },
+    "hints": [
+      {
+        "pt": "Pega num livro e olha para uma folha dos dois lados.",
+        "he": "קח ספר ותסתכל על דף אחד משני הצדדים."
+      },
+      {
+        "pt": "Vira a página 25. O que está nas costas dela?",
+        "he": "תהפוך את עמוד עשרים וחמש. מה יש מאחוריו?"
+      }
+    ],
+    "answer": {
+      "pt": "As páginas 25 e 26 são os dois lados da mesma folha, não há nada entre elas.",
+      "he": "עמוד עשרים וחמש ועמוד עשרים ושש הם שני הצדדים של אותו דף, אין ביניהם כלום."
+    },
+    "why": {
+      "pt": "Pensamos nas páginas como se fossem folhas separadas. Mas cada folha tem um número de cada lado: a 25 à frente e a 26 atrás. Entre elas só há o próprio papel. O Duarte inventou o esconderijo.",
+      "he": "אנחנו חושבים על עמודים כאילו הם דפים נפרדים. אבל לכל דף יש מספר בכל צד: עשרים וחמש מקדימה ועשרים ושש מאחור. ביניהם יש רק את הנייר עצמו. איתי המציא את המחבוא."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M02-frozen-ice-cream",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 2,
+    "sticker": "🍦",
+    "family": "melted-not-melted",
+    "source": "original",
+    "title": {
+      "pt": "Um gelado muito viajado",
+      "he": "גלידה שהלכה רחוק"
+    },
+    "q": {
+      "pt": "Em agosto, ao meio-dia, o Afonso aparece com um gelado de cone na mão. Diz: «Trouxe-o da gelataria da vila, vim a pé ao sol durante três horas, só para ti!» Não traz saco térmico nem gelo, e o gelado está perfeitamente gelado e duro. Como sabes que ele está a mentir?",
+      "he": "באוגוסט, בצהריים, יואב מגיע עם גלידה בגביע ביד. הוא אומר: הבאתי אותה בשבילך מהגלידריה בעיר, הלכתי שלוש שעות ברגל בשמש! אין לו תיק קירור ואין קרח, והגלידה קפואה וקשה לגמרי. איך אתה יודע שהוא משקר?"
+    },
+    "hints": [
+      {
+        "pt": "Pensa no que acontece a um gelado ao sol de agosto.",
+        "he": "תחשוב מה קורה לגלידה בשמש של אוגוסט."
+      },
+      {
+        "pt": "Quanto tempo aguenta um gelado ao sol sem derreter? Três horas?",
+        "he": "כמה זמן גלידה מחזיקה בשמש בלי להימס? שלוש שעות?"
+      }
+    ],
+    "answer": {
+      "pt": "Ao sol de agosto, um gelado derrete em poucos minutos. Ele não andou três horas com ele.",
+      "he": "בשמש של אוגוסט גלידה נמסה תוך כמה דקות. הוא לא הלך איתה שלוש שעות."
+    },
+    "why": {
+      "pt": "A história é simpática e queremos acreditar. Mas sem saco térmico, um gelado ao sol de verão vira sopa em pouco tempo. Se está duro, acabou de sair do congelador, muito perto daqui.",
+      "he": "הסיפור נחמד ובא לנו להאמין לו. אבל בלי תיק קירור, גלידה בשמש של קיץ הופכת למרק תוך זמן קצר. אם היא קשה, היא יצאה מהמקפיא ממש עכשיו, קרוב מאוד לכאן."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M03-barn-footprints",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 2,
+    "sticker": "🏚️",
+    "family": "prints-in-no-prints-out",
+    "source": "original",
+    "title": {
+      "pt": "O chapéu do espantalho",
+      "he": "הכובע של הדחליל"
+    },
+    "q": {
+      "pt": "Durante a noite, alguém levou o chapéu do espantalho. Parou de nevar à meia-noite. De manhã há uma só fila de pegadas nítidas, do espantalho até ao celeiro velho. O celeiro não tem outra saída além da porta, e não há mais pegadas em lado nenhum. O caseiro diz: «O ladrão fugiu para a floresta!» Onde deves procurar?",
+      "he": "בלילה מישהו לקח את הכובע של הדחליל. השלג הפסיק לרדת בחצות. בבוקר יש שורה אחת של עקבות ברורות, מהדחליל עד המחסן הישן. למחסן אין שום יציאה חוץ מהדלת, ואין עוד עקבות בשום מקום. השומר אומר: הגנב ברח ליער! איפה כדאי לחפש?"
+    },
+    "hints": [
+      {
+        "pt": "Olha bem para onde vão as pegadas.",
+        "he": "תסתכל טוב לאן העקבות הולכות."
+      },
+      {
+        "pt": "Há pegadas a entrar no celeiro. Há alguma a sair?",
+        "he": "יש עקבות שנכנסות למחסן. יש עקבות שיוצאות?"
+      }
+    ],
+    "answer": {
+      "pt": "Dentro do celeiro. As pegadas entram e nenhuma sai, por isso quem entrou ainda lá está.",
+      "he": "בתוך המחסן. העקבות נכנסות ואף אחת לא יוצאת, אז מי שנכנס עדיין שם."
+    },
+    "why": {
+      "pt": "O caseiro fala com tanta certeza que quase acreditamos. Mas a neve conta a história: depois de parar de nevar, alguém foi até ao celeiro e não voltou a sair. Sem outra saída, continua lá dentro, talvez com o chapéu!",
+      "he": "השומר מדבר בביטחון כזה שכמעט מאמינים לו. אבל השלג מספר את הסיפור: אחרי שהשלג הפסיק, מישהו הלך למחסן ולא יצא. אין יציאה אחרת, אז הוא עדיין בפנים, אולי עם הכובע!"
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M04-chocolate-cake",
+    "cat": "mystery",
+    "mech": "slip-of-tongue",
+    "level": 3,
+    "sticker": "🎂",
+    "family": "knew-secret-detail",
+    "source": "original",
+    "title": {
+      "pt": "A lata vazia",
+      "he": "הקופסה הריקה"
+    },
+    "q": {
+      "pt": "A avó fez um bolo surpresa enquanto os netos estavam na escola e escondeu-o numa lata fechada. Ninguém o viu nem sabia dele. À tarde, a lata está vazia. A avó só diz: «Desapareceu uma coisa da despensa.» O Tiago: «Não fui eu!» A Inês: «Estive no jardim.» O Rui: «Eu não comi bolo de chocolate nenhum!» Quem foi?",
+      "he": "סבתא אפתה עוגת הפתעה כשהנכדים היו בבית הספר, והחביאה אותה בקופסה סגורה. אף אחד לא ראה אותה ולא ידע עליה. אחר הצהריים הקופסה ריקה. סבתא אומרת רק: משהו נעלם מהמזווה. נועה: לא אני! עומרי: הייתי בגינה. איתי: לא אכלתי שום עוגת שוקולד! מי עשה את זה?"
+    },
+    "hints": [
+      {
+        "pt": "Ouve outra vez o que a avó disse, e o que cada neto respondeu.",
+        "he": "תקשיב שוב למה שסבתא אמרה, ולמה שכל נכד ענה."
+      },
+      {
+        "pt": "Alguém sabe uma coisa que a avó nunca contou.",
+        "he": "מישהו יודע משהו שסבתא אף פעם לא סיפרה."
+      }
+    ],
+    "answer": {
+      "pt": "O Rui. Só quem abriu a lata podia saber que era um bolo de chocolate.",
+      "he": "איתי. רק מי שפתח את הקופסה יכול היה לדעת שזו עוגת שוקולד."
+    },
+    "why": {
+      "pt": "Ninguém sabia que havia um bolo, muito menos de chocolate. A avó só falou de «uma coisa». Ao defender-se, o Rui contou um pormenor que só o culpado conhecia. Foi traído pela própria boca!",
+      "he": "אף אחד לא ידע שיש עוגה, ובטח לא עוגת שוקולד. סבתא אמרה רק משהו. כשאיתי ניסה להגן על עצמו, הוא סיפר פרט שרק מי שאכל ידע. הפה שלו הסגיר אותו!"
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M05-september-31",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 3,
+    "sticker": "📅",
+    "family": "impossible-date",
+    "source": "original",
+    "title": {
+      "pt": "O encontro marcado",
+      "he": "הפגישה הסודית"
+    },
+    "q": {
+      "pt": "Chega uma carta misteriosa: «Devolvo a taça desaparecida no dia 31 de setembro, ao meio-dia, junto à fonte. Assinado: o Guardião.» Nem marcas o encontro na agenda. Sabes logo que é uma partida. Porquê?",
+      "he": "מגיע מכתב מסתורי: אחזיר את הגביע שנעלם בשלושים ואחד בספטמבר, בצהריים, ליד המזרקה. חתום: השומר. אתה אפילו לא רושם את הפגישה ביומן. אתה יודע מיד שזו מתיחה. למה?"
+    },
+    "hints": [
+      {
+        "pt": "Olha bem para a data.",
+        "he": "תסתכל טוב על התאריך."
+      },
+      {
+        "pt": "Conta quantos dias tem o mês de setembro.",
+        "he": "תספור כמה ימים יש בחודש ספטמבר."
+      }
+    ],
+    "answer": {
+      "pt": "Setembro só tem 30 dias. O dia 31 de setembro não existe.",
+      "he": "בספטמבר יש רק שלושים ימים. אין שלושים ואחד בספטמבר."
+    },
+    "why": {
+      "pt": "Ouvimos a data depressa e parece normal. Mas setembro tem 30 dias, tal como abril, junho e novembro. O encontro está marcado para um dia que nunca vai chegar.",
+      "he": "שומעים את התאריך מהר והוא נשמע רגיל. אבל בספטמבר יש שלושים ימים, כמו באפריל, ביוני ובנובמבר. הפגישה נקבעה ליום שאף פעם לא יגיע."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M06-dark-newspaper",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 2,
+    "sticker": "📰",
+    "family": "no-light-to-read",
+    "source": "original",
+    "title": {
+      "pt": "O guarda leitor",
+      "he": "השומר שאוהב לקרוא"
+    },
+    "q": {
+      "pt": "No museu faltou a luz a noite inteira. O museu não tem janelas, e o guarda não tinha lanterna nem telemóvel. Estava tudo completamente escuro. De manhã, uma estátua pequena tinha desaparecido. O guarda diz: «Passei a noite toda no corredor a ler o meu jornal e não ouvi nada.» O que está errado?",
+      "he": "במוזיאון לא היה חשמל כל הלילה. אין במוזיאון חלונות, ולשומר לא היה פנס ולא טלפון. היה חושך מוחלט. בבוקר, פסל קטן נעלם. השומר אומר: ישבתי כל הלילה במסדרון, קראתי את העיתון שלי ולא שמעתי כלום. מה לא בסדר?"
+    },
+    "hints": [
+      {
+        "pt": "Imagina o corredor naquela noite. O que se via?",
+        "he": "תדמיין את המסדרון באותו לילה. מה אפשר היה לראות?"
+      },
+      {
+        "pt": "De que é que precisas sempre para ler um jornal?",
+        "he": "מה צריך תמיד כדי לקרוא עיתון?"
+      }
+    ],
+    "answer": {
+      "pt": "Ninguém consegue ler no escuro total. O guarda não está a dizer a verdade.",
+      "he": "אי אפשר לקרוא בחושך מוחלט. השומר לא אומר את האמת."
+    },
+    "why": {
+      "pt": "O guarda junta um pormenor ao acaso para parecer mais verdadeiro. Mas sem luz nenhuma, nem janelas, nem lanterna, nem telemóvel, as letras do jornal são invisíveis. A mentira está no pormenor.",
+      "he": "השומר הוסיף פרט קטן כדי שהסיפור יישמע אמיתי. אבל בלי אור, בלי חלונות, בלי פנס ובלי טלפון, אי אפשר לראות את האותיות בעיתון. השקר מסתתר בפרט הקטן."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M07-silent-dog",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 3,
+    "sticker": "🐕",
+    "family": "dog-knew-visitor",
+    "source": "original",
+    "title": {
+      "pt": "O cão que não ladrou",
+      "he": "הכלב ששתק"
+    },
+    "q": {
+      "pt": "O Faísca, o cão do avô, ladra sempre a quem não conhece, mesmo que lhe deem biscoitos. Naquela noite dormia junto à porta, de sono leve. Alguém entrou, levou a caixa das moedas, e o Faísca não ladrou. Há dois suspeitos: o carteiro novo, que nunca lá foi, e o primo Rui, que vem todas as semanas. Quem foi?",
+      "he": "פאפי, הכלב של סבא, נובח תמיד על מי שהוא לא מכיר, גם אם נותנים לו חטיף. באותו לילה הוא ישן ליד הדלת, בשינה הקלה שלו. מישהו נכנס ולקח את קופסת המטבעות, ופאפי לא נבח. זה יכול להיות רק אחד משניים: הדוור החדש, שאף פעם לא היה שם, או בן הדוד יואב, שבא כל שבוע. מי זה היה?"
+    },
+    "hints": [
+      {
+        "pt": "O mais importante é uma coisa que NÃO aconteceu.",
+        "he": "הדבר הכי חשוב הוא משהו שלא קרה."
+      },
+      {
+        "pt": "A quem é que o Faísca nunca ladra?",
+        "he": "על מי פאפי אף פעם לא נובח?"
+      }
+    ],
+    "answer": {
+      "pt": "O primo Rui. O Faísca conhece-o bem, por isso não ladrou.",
+      "he": "בן הדוד יואב. פאפי מכיר אותו טוב, ולכן לא נבח."
+    },
+    "why": {
+      "pt": "Costumamos procurar pistas no que aconteceu. Aqui, a pista é o silêncio. Um desconhecido teria posto o Faísca a ladrar. Se ele ficou calado, quem entrou era alguém que ele conhece bem.",
+      "he": "בדרך כלל מחפשים רמזים במה שקרה. כאן הרמז הוא השקט. זר היה גורם לפאפי לנבוח. אם הוא שתק, מי שנכנס היה מישהו שהוא מכיר טוב."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M08-dry-under-car",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "❄️",
+    "family": "dry-spot-under-car",
+    "source": "original",
+    "title": {
+      "pt": "Acabado de chegar?",
+      "he": "רק הגעתי?"
+    },
+    "q": {
+      "pt": "Nevou na serra a noite toda, até às sete da manhã. Às oito, alguém destruiu o boneco de neve da aldeia. Um senhor diz-te: «Cheguei agora mesmo, há cinco minutos, não sei de nada.» Está tudo coberto de neve, mas o chão debaixo do carro dele está seco, sem neve nenhuma. Como sabes que ele mentiu?",
+      "he": "בהרים ירד שלג כל הלילה, עד שבע בבוקר. בשמונה מישהו הרס את איש השלג של הכפר. איש אחד אומר לך: הגעתי עכשיו, לפני חמש דקות, אני לא יודע כלום. הכל מכוסה שלג, אבל האדמה מתחת למכונית שלו יבשה, בלי שלג בכלל. איך אתה יודע שהוא שיקר?"
+    },
+    "hints": [
+      {
+        "pt": "Olha para debaixo do carro. Porque é que ali não há neve?",
+        "he": "תסתכל מתחת למכונית. למה אין שם שלג?"
+      },
+      {
+        "pt": "Se o carro tivesse chegado depois de nevar, o que estaria debaixo dele?",
+        "he": "אם המכונית הייתה מגיעה אחרי השלג, מה היה מתחתיה?"
+      }
+    ],
+    "answer": {
+      "pt": "O carro estava ali enquanto nevava, por isso ele chegou antes das sete, não há cinco minutos.",
+      "he": "המכונית עמדה שם בזמן שירד שלג, אז הוא הגיע לפני שבע, ולא לפני חמש דקות."
+    },
+    "why": {
+      "pt": "O carro funcionou como um guarda-chuva gigante: tapou o chão enquanto a neve caía. Se tivesse chegado depois, teria estacionado em cima da neve. O chão seco prova que já lá estava durante a noite.",
+      "he": "המכונית הייתה כמו מטרייה ענקית: היא כיסתה את האדמה בזמן שהשלג ירד. אם הוא היה מגיע אחר כך, הוא היה חונה על השלג. האדמה היבשה מוכיחה שהמכונית הייתה שם בלילה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M09-sleeping-witness",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 2,
+    "sticker": "⌚",
+    "family": "saw-while-unable",
+    "source": "original",
+    "title": {
+      "pt": "A testemunha dorminhoca",
+      "he": "העד הישנוני"
+    },
+    "q": {
+      "pt": "Na praia, um senhor adormece na toalha depois do almoço e não acorda uma única vez até ao fim da tarde. Quando se levanta, o relógio desapareceu da mochila. Diz-te: «Foi enquanto eu dormia. Era um rapaz alto, de boné vermelho!» Porque é que a descrição dele não serve de nada?",
+      "he": "בחוף, איש אחד נרדם על המגבת אחרי ארוחת הצהריים, ולא התעורר אפילו פעם אחת עד הערב. כשהוא קם, השעון שלו נעלם מהתיק. הוא אומר לך: זה קרה בזמן שישנתי. זה היה נער גבוה עם כובע אדום! למה התיאור שלו לא שווה כלום?"
+    },
+    "hints": [
+      {
+        "pt": "O que é que se consegue ver de olhos fechados?",
+        "he": "מה אפשר לראות בעיניים עצומות?"
+      },
+      {
+        "pt": "Ele dormiu sem acordar. Quando é que podia ter visto o ladrão?",
+        "he": "הוא ישן בלי להתעורר. מתי הוא יכול היה לראות את הגנב?"
+      }
+    ],
+    "answer": {
+      "pt": "Se dormiu o tempo todo, não viu o ladrão. A descrição foi inventada.",
+      "he": "אם הוא ישן כל הזמן, הוא לא ראה את הגנב. הוא המציא את התיאור."
+    },
+    "why": {
+      "pt": "Uma descrição com tantos pormenores parece muito útil. Mas quem dorme profundamente não vê nada. O boné vermelho saiu da imaginação dele, não dos olhos.",
+      "he": "תיאור עם כל כך הרבה פרטים נשמע מועיל. אבל מי שישן עמוק לא רואה כלום. הכובע האדום יצא מהדמיון שלו, לא מהעיניים."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M10-glass-outside",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "🪟",
+    "family": "glass-falls-away",
+    "source": "original",
+    "title": {
+      "pt": "Vidros na relva",
+      "he": "זכוכית על הדשא"
+    },
+    "q": {
+      "pt": "A janela da sala da Dona Rosa partiu-se. Ela acusa o Tiago, que estava a jogar à bola na rua. Mas tu reparas: todos os bocados de vidro estão lá fora, na relva. Dentro da sala não há nem um. O Tiago pode ter partido a janela com a bola, lá de fora?",
+      "he": "החלון בסלון של גברת רחל נשבר. היא מאשימה את עומרי, ששיחק בכדור ברחוב. אבל אתה שם לב: כל חתיכות הזכוכית נמצאות בחוץ, על הדשא. בתוך הסלון אין אף אחת. האם עומרי יכול היה לשבור את החלון עם הכדור, מבחוץ?"
+    },
+    "hints": [
+      {
+        "pt": "Para onde voa o vidro quando uma coisa bate numa janela?",
+        "he": "לאן עפה הזכוכית כשמשהו פוגע בחלון?"
+      },
+      {
+        "pt": "Uma bola vinda da rua empurra o vidro. Para que lado?",
+        "he": "כדור שמגיע מהרחוב דוחף את הזכוכית. לאיזה כיוון?"
+      }
+    ],
+    "answer": {
+      "pt": "Não. Os vidros caíram lá fora, por isso a janela foi partida de dentro da casa.",
+      "he": "לא. הזכוכית נפלה החוצה, אז החלון נשבר מבפנים."
+    },
+    "why": {
+      "pt": "Quem bate num vidro empurra os bocados para o outro lado. Uma bola vinda da rua teria espalhado vidros dentro da sala. Como estão todos na relva, a pancada veio de dentro. O Tiago está inocente.",
+      "he": "מה שפוגע בזכוכית דוחף את החתיכות לצד השני. כדור מהרחוב היה מפזר זכוכית בתוך הסלון. כל החתיכות על הדשא, אז המכה באה מבפנים. עומרי חף מפשע."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M12-deep-prints",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 4,
+    "sticker": "👣",
+    "family": "deeper-prints-heavy",
+    "source": "original",
+    "title": {
+      "pt": "Pegadas mais fundas",
+      "he": "עקבות עמוקות"
+    },
+    "q": {
+      "pt": "Desapareceu da cozinha um saco grande de batatas. Na neve há pegadas das botas do jardineiro, do barracão até à cozinha e de volta, com passos calmos e iguais. Ele diz: «Fui só beber água e voltei de mãos vazias.» Mas as pegadas de volta são muito mais fundas do que as de ida. O que é que isso prova?",
+      "he": "מהמטבח נעלם שק גדול של תפוחי אדמה. בשלג יש עקבות של המגפיים של הגנן, מהמחסן שלו עד המטבח וחזרה, בצעדים רגועים ושווים. הוא אומר: רק הלכתי לשתות מים וחזרתי בידיים ריקות. אבל העקבות בדרך חזרה עמוקות הרבה יותר מהעקבות בדרך הלוך. מה זה מוכיח?"
+    },
+    "hints": [
+      {
+        "pt": "Porque é que uma pegada fica mais funda do que outra?",
+        "he": "למה עקבה אחת עמוקה יותר מעקבה אחרת?"
+      },
+      {
+        "pt": "Quem pesa mais afunda mais na neve. Quando é que o jardineiro pesava mais?",
+        "he": "מי שכבד יותר שוקע יותר בשלג. מתי הגנן היה כבד יותר?"
+      }
+    ],
+    "answer": {
+      "pt": "Que ele voltou a carregar uma coisa pesada, por isso não voltou de mãos vazias.",
+      "he": "שבדרך חזרה הוא סחב משהו כבד, אז הוא לא חזר בידיים ריקות."
+    },
+    "why": {
+      "pt": "As botas são as mesmas e os passos também. A única coisa que mudou foi o peso. Na volta, ele afundava muito mais: levava uma coisa pesada. O saco de batatas deve estar no barracão.",
+      "he": "אותם מגפיים ואותם צעדים. הדבר היחיד שהשתנה הוא המשקל. בדרך חזרה הוא שקע הרבה יותר, כי סחב משהו כבד. כנראה ששק תפוחי האדמה נמצא במחסן."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M13-dry-in-rain",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 2,
+    "sticker": "☔",
+    "family": "dry-after-rain",
+    "source": "original",
+    "title": {
+      "pt": "Seca como um biscoito",
+      "he": "יבשה לגמרי"
+    },
+    "q": {
+      "pt": "Está a chover a potes há duas horas. A Leonor chega a casa da amiga e diz: «Vim a pé desde minha casa, sem chapéu de chuva nem capuz. Cheguei agora mesmo.» Tem o cabelo e o casaco completamente secos. Como sabes que a história dela não é verdadeira?",
+      "he": "כבר שעתיים יורד גשם חזק מאוד. מאיה מגיעה לבית של חברה ואומרת: הלכתי ברגל מהבית, בלי מטרייה ובלי כובע. הגעתי בדיוק עכשיו. השיער והמעיל שלה יבשים לגמרי. איך אתה יודע שהסיפור שלה לא נכון?"
+    },
+    "hints": [
+      {
+        "pt": "Olha bem para a Leonor quando ela entra.",
+        "he": "תסתכל טוב על מאיה כשהיא נכנסת."
+      },
+      {
+        "pt": "Como fica quem anda à chuva forte sem nada na cabeça?",
+        "he": "איך נראה מי שהולך בגשם חזק בלי שום דבר על הראש?"
+      }
+    ],
+    "answer": {
+      "pt": "Quem anda à chuva forte sem proteção fica encharcado. Ela não veio a pé à chuva.",
+      "he": "מי שהולך בגשם חזק בלי הגנה נרטב לגמרי. היא לא הלכה ברגל בגשם."
+    },
+    "why": {
+      "pt": "A história tem tudo para parecer normal: o caminho, a hora, a pressa. Mas a chuva não perdoa. Cabelo seco depois de uma caminhada à chuva forte é impossível. Alguém a trouxe, ou estava ali perto.",
+      "he": "הסיפור נשמע רגיל: הדרך, השעה, המהירות. אבל הגשם לא מוותר לאף אחד. שיער יבש אחרי הליכה בגשם חזק זה בלתי אפשרי. מישהו הסיע אותה, או שהיא הייתה קרוב."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M14-melted-snowball",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "🏫",
+    "family": "melted-object",
+    "source": "original",
+    "title": {
+      "pt": "A arma desaparecida",
+      "he": "החפץ שנעלם"
+    },
+    "q": {
+      "pt": "Na escola da serra, o recreio está coberto de neve. No intervalo, alguém parte uma janela da sala, de fora para dentro. No chão da sala há bocados de vidro e uma pequena poça de água. Mais nada: nem pedra, nem bola, nem balão. Hoje não choveu. O que partiu a janela?",
+      "he": "בבית ספר בהרים, החצר מכוסה בשלג. בהפסקה מישהו שובר חלון של הכיתה, מבחוץ פנימה. על הרצפה בכיתה יש חתיכות זכוכית ושלולית קטנה של מים. שום דבר אחר: לא אבן, לא כדור ולא בלון. היום לא ירד גשם. מה שבר את החלון?"
+    },
+    "hints": [
+      {
+        "pt": "De onde pode ter vindo aquela água?",
+        "he": "מאיפה יכלו להגיע המים האלה?"
+      },
+      {
+        "pt": "Que coisa dura do recreio se transforma em água dentro de uma sala quente?",
+        "he": "איזה דבר קשה מהחצר הופך למים בתוך כיתה חמה?"
+      }
+    ],
+    "answer": {
+      "pt": "Uma bola de neve dura, ou um pedaço de gelo, que derreteu e virou poça.",
+      "he": "כדור שלג קשה, או חתיכת קרח, שנמס והפך לשלולית."
+    },
+    "why": {
+      "pt": "Procuramos uma coisa que ficou no chão, e não há nenhuma. Mas a poça é a pista: o objeto estava lá, só que mudou de forma. Uma bola de neve bem apertada parte vidros e depois desaparece.",
+      "he": "מחפשים חפץ שנשאר על הרצפה, ואין שום חפץ. אבל השלולית היא הרמז: החפץ היה שם, הוא רק שינה צורה. כדור שלג דחוס יכול לשבור זכוכית ואחר כך להיעלם."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M15-one-truth-vase",
+    "cat": "mystery",
+    "mech": "systematic-search",
+    "level": 5,
+    "sticker": "🏺",
+    "family": "one-truth-teller",
+    "source": "original",
+    "title": {
+      "pt": "Só uma verdade",
+      "he": "רק אמת אחת"
+    },
+    "q": {
+      "pt": "Um dos quatro amigos partiu a jarra. A Ana diz: «Foi o Bruno.» O Bruno diz: «Foi o Diogo.» A Carla diz: «Não fui eu.» O Diogo diz: «O Bruno está a mentir.» Só um deles está a dizer a verdade. Quem partiu a jarra?",
+      "he": "אחד מארבעת החברים שבר את האגרטל. עדי אומרת: זה היה בועז. בועז אומר: זה היה דן. כרמל אומרת: אני לא שברתי. דן אומר: בועז משקר. רק אחד מהם אומר את האמת. מי שבר את האגרטל?"
+    },
+    "hints": [
+      {
+        "pt": "Compara o que dizem o Bruno e o Diogo.",
+        "he": "תשווה בין מה שבועז אומר למה שדן אומר."
+      },
+      {
+        "pt": "Entre o Bruno e o Diogo, um diz sempre a verdade. Então o que acontece à frase da Carla?",
+        "he": "מבין בועז ודן, אחד תמיד אומר אמת. אז מה קורה למשפט של כרמל?"
+      }
+    ],
+    "answer": {
+      "pt": "A Carla.",
+      "he": "כרמל."
+    },
+    "why": {
+      "pt": "Parece que é preciso testar os quatro. Mas o Diogo diz que o Bruno mente, por isso um dos dois diz a verdade, de certeza. Por isso a Ana e a Carla têm de estar a mentir. Se a Carla mente ao dizer «não fui eu», foi ela! Confirma-se: só o Diogo diz a verdade.",
+      "he": "נראה שצריך לבדוק את כל הארבעה. אבל דן אומר שבועז משקר, אז אחד משניהם בטוח אומר אמת. לא נשארה אמת לעדי ולכרמל. אם כרמל משקרת כשהיא אומרת אני לא שברתי, זו היא! ובאמת, רק דן אומר אמת."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M16-one-liar-cookies",
+    "cat": "mystery",
+    "mech": "systematic-search",
+    "level": 4,
+    "sticker": "🍪",
+    "family": "one-liar",
+    "source": "original",
+    "title": {
+      "pt": "Um só mentiroso",
+      "he": "שקרן אחד"
+    },
+    "q": {
+      "pt": "Só uma pessoa comeu as bolachas. O Tiago diz: «Foi a Inês.» A Inês diz: «Foi o Rui.» O Rui diz: «Eu não comi nada.» Só um deles está a mentir. Quem comeu as bolachas?",
+      "he": "רק מישהו אחד אכל את העוגיות. יואב אומר: זו הייתה נועה. נועה אומרת: זה היה איתי. איתי אומר: אני לא אכלתי כלום. רק אחד מהם משקר. מי אכל את העוגיות?"
+    },
+    "hints": [
+      {
+        "pt": "O Tiago e a Inês acusam pessoas diferentes. Podem os dois ter razão?",
+        "he": "יואב ונועה מאשימים אנשים שונים. יכול להיות ששניהם צודקים?"
+      },
+      {
+        "pt": "O mentiroso está entre o Tiago e a Inês. O que quer isso dizer sobre o Rui?",
+        "he": "השקרן הוא יואב או נועה. מה זה אומר על איתי?"
+      }
+    ],
+    "answer": {
+      "pt": "A Inês.",
+      "he": "נועה."
+    },
+    "why": {
+      "pt": "Só uma pessoa comeu, por isso o Tiago e a Inês não podem ter os dois razão: o mentiroso é um deles, e o Rui diz a verdade. Então não foi o Rui, e a Inês mentiu ao acusá-lo. O Tiago disse a verdade: foi a Inês!",
+      "he": "רק אחד אכל, אז יואב ונועה לא יכולים לצדוק שניהם: השקרן הוא אחד מהם, ואיתי אומר אמת. אז זה לא איתי, ונועה שיקרה כשהאשימה אותו. יואב אמר אמת: זו נועה!"
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M19-fan-papers",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "🌀",
+    "family": "fan-papers-stay",
+    "source": "original",
+    "title": {
+      "pt": "A ventoinha teimosa",
+      "he": "המאוורר העקשן"
+    },
+    "q": {
+      "pt": "Só o senhor Jorge, o contínuo, tem a chave da sala. Ele diz: «Saí há uma hora e deixei a ventoinha ligada no máximo, virada para a secretária. Não voltei cá.» Na secretária, mesmo à frente da ventoinha, há folhas soltas, sem nada por cima, perfeitamente empilhadas. Porque é que não acreditas nele?",
+      "he": "רק לשרת, יוסי, יש מפתח לחדר. הוא אומר: יצאתי לפני שעה והשארתי את המאוורר דולק על הכי חזק, מכוון לשולחן. לא חזרתי לכאן. על השולחן, ממש מול המאוורר, יש דפים חופשיים, בלי שום דבר עליהם, בערימה מסודרת לגמרי. למה אתה לא מאמין לו?"
+    },
+    "hints": [
+      {
+        "pt": "O que faz um vento forte a folhas soltas?",
+        "he": "מה רוח חזקה עושה לדפים חופשיים?"
+      },
+      {
+        "pt": "Uma hora de vento no máximo. Como deviam estar as folhas agora?",
+        "he": "שעה שלמה של רוח הכי חזקה. איך הדפים היו צריכים להיראות עכשיו?"
+      }
+    ],
+    "answer": {
+      "pt": "Uma hora de ventoinha no máximo teria espalhado as folhas. Alguém esteve ali há pouco, e só ele tem a chave.",
+      "he": "שעה של מאוורר על הכי חזק הייתה מפזרת את הדפים. מישהו היה שם לפני רגע, ורק לו יש מפתח."
+    },
+    "why": {
+      "pt": "As folhas arrumadas parecem não dizer nada. Mas, com uma ventoinha a soprar nelas há uma hora, já deviam estar pelo chão. Ou a ventoinha foi ligada agora, ou alguém as arrumou agora. Nos dois casos, alguém entrou há pouco.",
+      "he": "דפים מסודרים לא נראים כמו רמז. אבל אם מאוורר נושב עליהם כבר שעה, הם היו צריכים להיות על הרצפה. או שהמאוורר הודלק עכשיו, או שמישהו סידר אותם עכשיו. בשני המקרים, מישהו נכנס ממש לא מזמן."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M20-bc-coin",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 5,
+    "sticker": "🪙",
+    "family": "anachronism-label",
+    "source": "original",
+    "title": {
+      "pt": "A moeda antiquíssima",
+      "he": "המטבע העתיק"
+    },
+    "q": {
+      "pt": "Na feira, um senhor vende uma moeda «muito antiga». Nela está gravado: «Ano 200 antes de Cristo», ou seja, duzentos anos antes de Jesus nascer. Ele jura que a moeda foi feita nesse mesmo ano. Tu sabes logo que é falsa. Porquê?",
+      "he": "ביריד, מוכר אחד מציע מטבע עתיק מאוד. כתוב עליו: שנת מאתיים לפני הספירה, כלומר מאתיים שנה לפני שהתחילו לספור את השנים כמו שסופרים היום. הוא נשבע שהמטבע נעשה בדיוק באותה שנה. אתה יודע מיד שהוא מזויף. למה?"
+    },
+    "hints": [
+      {
+        "pt": "Imagina que és a pessoa que fez a moeda nesse ano.",
+        "he": "תדמיין שאתה האיש שעשה את המטבע באותה שנה."
+      },
+      {
+        "pt": "Nesse ano, alguém podia saber o que ia acontecer duzentos anos depois?",
+        "he": "באותה שנה, מישהו יכול היה לדעת מה יקרה בעוד מאתיים שנה?"
+      }
+    ],
+    "answer": {
+      "pt": "Nesse ano ninguém sabia que Jesus ia nascer duzentos anos depois, por isso ninguém escrevia «antes de Cristo».",
+      "he": "באותה שנה אף אחד לא ידע שבעוד מאתיים שנה יתחילו לספור מחדש, אז אף אחד לא יכול היה לכתוב לפני הספירה."
+    },
+    "why": {
+      "pt": "A inscrição parece antiga e séria. Mas quem vivia nesse tempo não podia adivinhar o futuro. Só muito mais tarde as pessoas começaram a contar os anos assim. A moeda foi feita por alguém do nosso tempo.",
+      "he": "הכתובת נראית עתיקה ורצינית. אבל מי שחי אז לא יכול היה לנחש את העתיד. רק הרבה אחר כך התחילו לספור את השנים ככה. את המטבע עשה מישהו מהזמן שלנו."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M23-wet-paint-bench",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 3,
+    "sticker": "🪑",
+    "family": "fresh-paint-timing",
+    "source": "original",
+    "title": {
+      "pt": "Tinta fresca",
+      "he": "צבע טרי"
+    },
+    "q": {
+      "pt": "O banco do parque era castanho. Hoje às três pintaram-no de verde e puseram um aviso: «Tinta fresca». Às quatro, desapareceu a caixa do dinheiro dos gelados, junto ao banco. O Rui diz: «Sentei-me no banco à uma e fui-me embora às duas.» Mas as calças dele têm riscas de tinta verde fresca. O que é que isto prova?",
+      "he": "בפארק, הספסל היה חום. היום בשלוש אחר הצהריים צבעו אותו בירוק ושמו שלט: צבע טרי. בארבע נעלמה קופת הכסף של עגלת הגלידה, שעמדה ליד הספסל. עומרי אומר: ישבתי על הספסל באחת והלכתי בשתיים. אבל על המכנסיים שלו יש פסים של צבע ירוק טרי. מה זה מוכיח?"
+    },
+    "hints": [
+      {
+        "pt": "De que cor era o banco à uma da tarde?",
+        "he": "באיזה צבע היה הספסל באחת בצהריים?"
+      },
+      {
+        "pt": "Quando é que o banco podia sujar umas calças de verde?",
+        "he": "ממתי הספסל יכול ללכלך מכנסיים בירוק?"
+      }
+    ],
+    "answer": {
+      "pt": "Que o Rui se sentou no banco depois das três, quando já estava pintado. Mentiu sobre a hora.",
+      "he": "שעומרי ישב על הספסל אחרי שלוש, כשהוא כבר היה צבוע. הוא שיקר לגבי השעה."
+    },
+    "why": {
+      "pt": "A tinta funciona como um relógio. Antes das três o banco era castanho e seco, e não sujava ninguém. Se as calças têm tinta verde fresca, o Rui sentou-se lá depois das três, muito mais perto da hora do desaparecimento.",
+      "he": "הצבע עובד כמו שעון. לפני שלוש הספסל היה חום ויבש, ולא לכלך אף אחד. אם על המכנסיים יש צבע ירוק טרי, עומרי ישב שם אחרי שלוש, הרבה יותר קרוב לזמן שהקופה נעלמה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M24-receipt-map",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 3,
+    "sticker": "🗺️",
+    "family": "paper-newer-than-claim",
+    "source": "original",
+    "title": {
+      "pt": "O mapa do bisavô",
+      "he": "המפה של סבא רבא"
+    },
+    "q": {
+      "pt": "No sótão, o Afonso mostra-te um mapa do tesouro: «Foi o meu bisavô que o desenhou, há sessenta anos!» Viras o papel. Nas costas está impresso um talão do supermercado da vila, com a data do ano passado. O mapa pode ter sessenta anos?",
+      "he": "בעליית הגג, יואב מראה לך מפת אוצר: סבא רבא שלי צייר אותה לפני שישים שנה! אתה הופך את הדף. מאחור מודפסת קבלה מהסופרמרקט של השכונה, עם תאריך מהשנה שעברה. המפה יכולה להיות בת שישים?"
+    },
+    "hints": [
+      {
+        "pt": "Lê bem o que está nas costas do mapa.",
+        "he": "תקרא טוב מה כתוב מאחורי המפה."
+      },
+      {
+        "pt": "Pode alguém desenhar num papel que ainda não existe?",
+        "he": "אפשר לצייר על נייר שעוד לא קיים?"
+      }
+    ],
+    "answer": {
+      "pt": "Não. O mapa foi desenhado num talão impresso no ano passado, por isso é recente.",
+      "he": "לא. המפה צוירה על קבלה שהודפסה בשנה שעברה, אז היא חדשה."
+    },
+    "why": {
+      "pt": "Olhamos para o desenho e esquecemos o papel. Mas o talão só foi impresso no ano passado. Há sessenta anos aquele papel não existia, por isso ninguém podia desenhar nele. Alguém fez o mapa há pouco tempo.",
+      "he": "מסתכלים על הציור ושוכחים את הנייר. אבל הקבלה הודפסה רק בשנה שעברה. לפני שישים שנה הנייר הזה לא היה קיים, אז אף אחד לא יכול היה לצייר עליו. מישהו הכין את המפה ממש לא מזמן."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M25-secret-hiding-place",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 3,
+    "sticker": "🥐",
+    "family": "different-secret-each",
+    "source": "original",
+    "title": {
+      "pt": "A receita secreta",
+      "he": "המתכון הסודי"
+    },
+    "q": {
+      "pt": "A padeira quer descobrir quem não guarda segredos. Diz a cada ajudante um esconderijo diferente para a receita secreta: ao Tiago, dentro do relógio; à Inês, debaixo do terceiro azulejo do chão; ao Rui, no cesto do gato. Na verdade, a receita está no bolso dela. De manhã, só o terceiro azulejo foi levantado. Quem deixou escapar o segredo?",
+      "he": "האופה רוצה לגלות מי לא שומר סודות. היא אומרת לכל עוזר מקום מחבוא אחר למתכון הסודי: לאיתי, בתוך השעון. לשירה, מתחת לאריח השלישי ברצפה. לדניאל, בסל של החתול. בעצם, המתכון בכיס שלה. בבוקר, רק האריח השלישי הורם. מי הסגיר את הסוד?"
+    },
+    "hints": [
+      {
+        "pt": "Cada ajudante ouviu um esconderijo diferente.",
+        "he": "כל עוזר שמע על מחבוא אחר."
+      },
+      {
+        "pt": "Quem procurou foi direto a um sítio muito estranho. Quem conhecia esse sítio?",
+        "he": "מי שחיפש הלך ישר למקום מוזר מאוד. מי הכיר את המקום הזה?"
+      }
+    ],
+    "answer": {
+      "pt": "A Inês. Só ela sabia do terceiro azulejo: ou procurou lá, ou contou a alguém.",
+      "he": "שירה. רק היא ידעה על האריח השלישי: או שהיא חיפשה שם, או שסיפרה למישהו."
+    },
+    "why": {
+      "pt": "Ninguém levanta um azulejo do chão por acaso. Quem procurou sabia exatamente onde ir, e esse sítio só tinha sido dito à Inês. Mesmo que não tenha sido ela a procurar, foi dela que o segredo saiu. Um segredo diferente para cada um: truque de detetive!",
+      "he": "אף אחד לא מרים אריח מהרצפה סתם. מי שחיפש ידע בדיוק לאן ללכת, ואת המקום הזה סיפרו רק לשירה. גם אם היא לא חיפשה בעצמה, הסוד יצא ממנה. סוד אחר לכל אחד: טריק של בלשים!"
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M26-floating-ball",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 2,
+    "sticker": "⚽",
+    "family": "ball-floats",
+    "source": "original",
+    "title": {
+      "pt": "A bola afundada",
+      "he": "הכדור ששקע"
+    },
+    "q": {
+      "pt": "A bola de futebol nova do Duarte, bem cheia, desapareceu. O Afonso diz: «Caiu na piscina e foi ao fundo. Perdeu-se.» Vais ver: a água está limpa e transparente, e não há bola nenhuma, nem no fundo nem em lado nenhum da piscina. Porque é que a história do Afonso não pode ser verdade?",
+      "he": "כדור הכדורגל החדש של דניאל, מנופח היטב, נעלם. עומרי אומר: הוא נפל לבריכה ושקע לקרקעית. הוא אבד. אתה הולך לבדוק: המים נקיים ושקופים, ואין שום כדור, לא בקרקעית ולא בשום מקום בבריכה. למה הסיפור של עומרי לא יכול להיות נכון?"
+    },
+    "hints": [
+      {
+        "pt": "Lembra-te do que acontece a uma bola quando cai na água.",
+        "he": "תיזכר מה קורה לכדור כשהוא נופל למים."
+      },
+      {
+        "pt": "Uma bola cheia de ar vai ao fundo ou fica à superfície?",
+        "he": "כדור מלא אוויר שוקע או נשאר למעלה?"
+      }
+    ],
+    "answer": {
+      "pt": "Uma bola cheia de ar flutua, não vai ao fundo. Se tivesse caído na piscina, estaria a boiar.",
+      "he": "כדור מלא אוויר צף, הוא לא שוקע. אם הוא היה נופל לבריכה, הוא היה צף על המים."
+    },
+    "why": {
+      "pt": "«Foi ao fundo» parece uma boa desculpa para uma coisa que desapareceu. Mas uma bola cheia de ar fica sempre à superfície, como um barco. A bola nunca esteve na piscina.",
+      "he": "שקע לקרקעית נשמע כמו תירוץ טוב לדבר שנעלם. אבל כדור מלא אוויר תמיד נשאר על פני המים, כמו סירה. הכדור אף פעם לא היה בבריכה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M27-falling-balloon",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 2,
+    "sticker": "🎈",
+    "family": "helium-rises",
+    "source": "original",
+    "title": {
+      "pt": "O balão fugitivo",
+      "he": "הבלון שברח"
+    },
+    "q": {
+      "pt": "Na festa da aldeia, a Matilde compra um balão de hélio novinho, daqueles que puxam o fio para cima. Pede ao Rui que o segure. Pouco depois, o Rui volta sem ele: «Escapou-me da mão e caiu dentro do poço!» Porque é que não acreditas no Rui?",
+      "he": "ביריד של הכפר, תמר קונה בלון הליום חדש לגמרי, מהסוג שמושך את החוט למעלה. היא מבקשת מעידו להחזיק אותו. קצת אחר כך עידו חוזר בלי הבלון: הוא ברח לי מהיד ונפל לתוך הבאר! למה אתה לא מאמין לעידו?"
+    },
+    "hints": [
+      {
+        "pt": "O que faz um balão destes quando o largamos?",
+        "he": "מה בלון כזה עושה כשעוזבים אותו?"
+      },
+      {
+        "pt": "O balão puxava o fio para cima ou para baixo?",
+        "he": "הבלון משך את החוט למעלה או למטה?"
+      }
+    ],
+    "answer": {
+      "pt": "Um balão de hélio que escapa da mão sobe para o céu, não cai num poço.",
+      "he": "בלון הליום שבורח מהיד עף לשמיים, הוא לא נופל לבאר."
+    },
+    "why": {
+      "pt": "«Caiu» é o que dizemos quase sempre quando largamos uma coisa. Mas um balão de hélio faz o contrário: sobe. Se tivesse escapado, teria ido para o céu. O Rui inventou o poço.",
+      "he": "נפל זה מה שאומרים כמעט תמיד כשמשהו בורח מהיד. אבל בלון הליום עושה את ההפך: הוא עולה. אם הוא היה בורח, הוא היה עף לשמיים. עידו המציא את הבאר."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M28-kite-wind",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 4,
+    "sticker": "🪁",
+    "family": "wind-direction",
+    "source": "original",
+    "title": {
+      "pt": "O papagaio perdido",
+      "he": "העפיפון האבוד"
+    },
+    "q": {
+      "pt": "Na praia, toda a tarde, as bandeiras estiveram esticadas na direção da vila, sem nunca mudar. O vento vinha do mar. O Tiago aparece sem o papagaio de papel que pediu emprestado: «O fio partiu-se e o vento levou-o para longe, por cima do mar!» Como sabes que ele não está a dizer a verdade?",
+      "he": "בחוף, כל אחר הצהריים, הדגלים היו מתוחים לכיוון העיר, ולא שינו כיוון אף פעם. הרוח נשבה מהים. יואב חוזר בלי העפיפון ששאל: החוט נקרע והרוח לקחה אותו רחוק, מעל הים! איך אתה יודע שהוא לא אומר אמת?"
+    },
+    "hints": [
+      {
+        "pt": "Para onde apontavam as bandeiras?",
+        "he": "לאן הצביעו הדגלים?"
+      },
+      {
+        "pt": "Um papagaio solto vai para onde o vento o empurra. Para que lado empurrava o vento?",
+        "he": "עפיפון משוחרר הולך לאן שהרוח דוחפת אותו. לאיזה כיוון הרוח דחפה?"
+      }
+    ],
+    "answer": {
+      "pt": "O vento soprava do mar para a vila. Um papagaio solto teria ido para o lado da vila, nunca para o mar.",
+      "he": "הרוח נשבה מהים לעיר. עפיפון משוחרר היה עף לכיוון העיר, אף פעם לא לים."
+    },
+    "why": {
+      "pt": "As bandeiras mostram para onde vai o vento, e o vento levava tudo para a vila. Um papagaio solto iria atrás dele, por cima das casas. Ir para o mar, contra o vento, é impossível.",
+      "he": "הדגלים מראים לאן הרוח הולכת, והרוח לקחה הכל לכיוון העיר. עפיפון משוחרר היה עף איתה, מעל הבתים. לעוף לים, נגד הרוח, זה בלתי אפשרי."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M29-three-nights",
+    "cat": "mystery",
+    "mech": "intervals",
+    "level": 3,
+    "sticker": "⛺",
+    "family": "count-nights",
+    "source": "original",
+    "title": {
+      "pt": "Três noites no acampamento",
+      "he": "שלושה לילות במחנה"
+    },
+    "q": {
+      "pt": "Desapareceu a bicicleta do clube. O Rui diz: «Não fui eu. Parti para o acampamento na segunda-feira de manhã, dormi lá três noites e voltei na quarta-feira de manhã.» Fazes as contas e descobres que esta história não pode ser verdade. Porquê?",
+      "he": "האופניים של המועדון נעלמו. דניאל אומר: זה לא אני. יצאתי למחנה ביום שני בבוקר, ישנתי שם שלושה לילות וחזרתי ביום רביעי בבוקר. אתה עושה חשבון ומגלה שהסיפור הזה לא יכול להיות נכון. למה?"
+    },
+    "hints": [
+      {
+        "pt": "Conta as noites, uma a uma.",
+        "he": "תספור את הלילות, אחד אחד."
+      },
+      {
+        "pt": "Que noites há entre segunda de manhã e quarta de manhã?",
+        "he": "אילו לילות יש בין שני בבוקר לרביעי בבוקר?"
+      }
+    ],
+    "answer": {
+      "pt": "Entre segunda de manhã e quarta de manhã só há duas noites, a de segunda e a de terça.",
+      "he": "בין שני בבוקר לרביעי בבוקר יש רק שני לילות: של שני ושל שלישי."
+    },
+    "why": {
+      "pt": "Ouvimos «segunda, quarta» e parece que cabem três de tudo. Mas as noites são só a de segunda para terça e a de terça para quarta. Para dormir três noites, teria de voltar na quinta. Uma parte da história é falsa.",
+      "he": "שומעים שני ורביעי, ונדמה שיש שם שלושה מכל דבר. אבל יש רק לילה משני לשלישי ולילה משלישי לרביעי. כדי לישון שלושה לילות הוא היה צריך לחזור ביום חמישי. חלק מהסיפור לא נכון."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M30-first-guest",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 3,
+    "sticker": "🍒",
+    "family": "self-contradiction-order",
+    "source": "original",
+    "title": {
+      "pt": "A primeira a chegar",
+      "he": "הראשונה שהגיעה"
+    },
+    "q": {
+      "pt": "Antes da festa de anos do Duarte, alguém tirou a cereja de cima do bolo. A Leonor, uma das convidadas, diz: «Fui a primeira convidada a chegar. Quando cheguei, o Afonso, que também é convidado, já estava na cozinha, ao pé do bolo!» Porque é que a história da Leonor não pode ser verdade?",
+      "he": "לפני מסיבת יום ההולדת של עידו, מישהו לקח את הדובדבן מעל העוגה. שירה, אחת האורחות, אומרת: הגעתי ראשונה מכל האורחים. כשהגעתי, יואב, שגם הוא אורח, כבר היה במטבח, ליד העוגה! למה הסיפור של שירה לא יכול להיות נכון?"
+    },
+    "hints": [
+      {
+        "pt": "Ouve com atenção as duas frases da Leonor.",
+        "he": "תקשיב טוב לשני המשפטים של שירה."
+      },
+      {
+        "pt": "Se o Afonso já lá estava quando ela chegou, quem chegou primeiro?",
+        "he": "אם יואב כבר היה שם כשהיא הגיעה, מי הגיע ראשון?"
+      }
+    ],
+    "answer": {
+      "pt": "Se o Afonso, outro convidado, já lá estava, a Leonor não foi a primeira a chegar.",
+      "he": "אם יואב, שגם הוא אורח, כבר היה שם, שירה לא הגיעה ראשונה."
+    },
+    "why": {
+      "pt": "Cada frase sozinha parece normal. Juntas, chocam uma com a outra: não se pode ser a primeira convidada se outro convidado já chegou. Uma das partes é mentira, e a Leonor tem de explicar qual.",
+      "he": "כל משפט לבד נשמע רגיל. ביחד הם מתנגשים: אי אפשר להיות האורחת הראשונה אם אורח אחר כבר הגיע. אחד החלקים הוא שקר, ושירה צריכה להסביר איזה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M31-thirteen-chimes",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 2,
+    "sticker": "🔔",
+    "family": "impossible-clock",
+    "source": "original",
+    "title": {
+      "pt": "O relógio da torre",
+      "he": "השעון במגדל"
+    },
+    "q": {
+      "pt": "O relógio da torre da aldeia toca uma vez à uma hora, duas vezes às duas, e assim por diante, até doze vezes ao meio-dia e à meia-noite. Não toca em mais nenhuma altura. O padeiro diz: «Tenho a certeza! O pão desapareceu quando o relógio tocou treze vezes.» Porque é que isto não pode ser?",
+      "he": "השעון במגדל של הכפר מצלצל פעם אחת באחת, פעמיים בשתיים, וכך הלאה, עד שתים עשרה פעמים בצהריים ובחצות. הוא לא מצלצל בשום זמן אחר. האופה אומר: אני בטוח! הלחם נעלם כשהשעון צלצל שלוש עשרה פעמים. למה זה לא יכול להיות?"
+    },
+    "hints": [
+      {
+        "pt": "Qual é o maior número de vezes que o relógio pode tocar?",
+        "he": "מה המספר הכי גדול של צלצולים שהשעון יכול לצלצל?"
+      },
+      {
+        "pt": "Há alguma hora que tenha treze badaladas?",
+        "he": "יש שעה שמצלצלת שלוש עשרה פעמים?"
+      }
+    ],
+    "answer": {
+      "pt": "O relógio toca no máximo doze vezes. Nunca toca treze.",
+      "he": "השעון מצלצל לכל היותר שתים עשרה פעמים. אף פעם לא שלוש עשרה."
+    },
+    "why": {
+      "pt": "O padeiro fala com muita certeza, e um número parece sempre exato. Mas os relógios só contam até doze. Treze badaladas nunca acontecem, por isso ele contou mal ou inventou.",
+      "he": "האופה מדבר בביטחון, ומספר תמיד נשמע מדויק. אבל השעון סופר רק עד שתים עשרה. שלוש עשרה צלצולים אף פעם לא קורים, אז הוא טעה בספירה או המציא."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M32-cancelled-match",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 1,
+    "sticker": "🏆",
+    "family": "alibi-event-never-happened",
+    "source": "original",
+    "title": {
+      "pt": "Um jogo inesquecível",
+      "he": "משחק בלתי נשכח"
+    },
+    "q": {
+      "pt": "No sábado, o jogo do clube foi cancelado à última hora: o campo estava alagado e toda a gente foi para casa. Nesse sábado à tarde, a taça desapareceu da sede do clube. Na segunda, o Rui diz: «Não posso ter sido eu, estive a ver o jogo do princípio ao fim. Ganhámos dois a um!» O que está errado?",
+      "he": "בשבת, המשחק של המועדון בוטל ברגע האחרון: המגרש היה מוצף וכולם הלכו הביתה. באותה שבת אחר הצהריים, הגביע נעלם מהמועדון. ביום שני עומרי אומר: זה לא יכול להיות אני, ראיתי את כל המשחק מההתחלה ועד הסוף. ניצחנו שתיים אחת! מה לא בסדר?"
+    },
+    "hints": [
+      {
+        "pt": "Lembra-te do que aconteceu ao jogo de sábado.",
+        "he": "תיזכר מה קרה למשחק בשבת."
+      },
+      {
+        "pt": "Pode alguém ver um jogo que não se jogou?",
+        "he": "אפשר לראות משחק שלא התקיים?"
+      }
+    ],
+    "answer": {
+      "pt": "O jogo foi cancelado. O Rui não pode ter visto um jogo que não existiu.",
+      "he": "המשחק בוטל. עומרי לא יכול היה לראות משחק שלא היה."
+    },
+    "why": {
+      "pt": "O Rui até deu o resultado, para parecer mais convincente. Mas não houve jogo nenhum. A desculpa dele desfaz-se, e ele tem de explicar onde estava de verdade.",
+      "he": "עומרי אפילו אמר את התוצאה, כדי שיאמינו לו. אבל לא היה שום משחק. התירוץ שלו מתפרק, ועכשיו הוא צריך להסביר איפה הוא היה באמת."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M33-wrong-window",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 3,
+    "sticker": "🚲",
+    "family": "impossible-view",
+    "source": "original",
+    "title": {
+      "pt": "A testemunha da janela",
+      "he": "העד מהחלון"
+    },
+    "q": {
+      "pt": "As janelas da sala de aula dão todas para o campo de futebol, atrás da escola. O parque das bicicletas fica do outro lado do edifício, junto à rua. Durante a aula, desapareceu a bicicleta da Inês. O Tiago diz: «Eu vi tudo pela janela da sala! Foi um rapaz de casaco azul.» Porque é que isto não pode ser?",
+      "he": "כל החלונות בכיתה פונים למגרש הכדורגל, מאחורי בית הספר. חניית האופניים נמצאת בצד השני של הבניין, ליד הרחוב. בזמן השיעור, האופניים של נועה נעלמו. איתי אומר: ראיתי הכל מהחלון של הכיתה! זה היה ילד עם מעיל כחול. למה זה לא יכול להיות?"
+    },
+    "hints": [
+      {
+        "pt": "Imagina a escola vista de cima. Onde ficam as janelas e onde ficam as bicicletas?",
+        "he": "תדמיין את בית הספר מלמעלה. איפה החלונות ואיפה האופניים?"
+      },
+      {
+        "pt": "O que se vê das janelas da sala?",
+        "he": "מה רואים מהחלונות של הכיתה?"
+      }
+    ],
+    "answer": {
+      "pt": "Das janelas da sala só se vê o campo de futebol. O parque das bicicletas está do outro lado do edifício.",
+      "he": "מהחלונות של הכיתה רואים רק את מגרש הכדורגל. חניית האופניים בצד השני של הבניין."
+    },
+    "why": {
+      "pt": "Uma testemunha com pormenores, como o casaco azul, parece muito segura. Mas as paredes não são transparentes: do sítio onde o Tiago diz que estava, as bicicletas não se veem. A descrição foi inventada.",
+      "he": "עד עם פרטים, כמו מעיל כחול, נשמע בטוח. אבל הקירות לא שקופים: מהמקום שאיתי אומר שהיה בו, אי אפשר לראות את האופניים. הוא המציא את התיאור."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M34-cat-alibi",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 1,
+    "sticker": "🐈",
+    "family": "blamed-one-absent",
+    "source": "original",
+    "title": {
+      "pt": "A culpa é do gato",
+      "he": "החתול אשם"
+    },
+    "q": {
+      "pt": "Sábado à tarde, a jarra caiu da prateleira e partiu-se. O Rui diz: «Foi o Bolacha, eu vi-o saltar para a prateleira!» Mas o Bolacha, o gato, passou o fim de semana todo em casa da avó, noutra cidade, e só volta amanhã. O que concluis?",
+      "he": "בשבת אחר הצהריים האגרטל נפל מהמדף ונשבר. יואב אומר: זה היה עוגי, ראיתי אותו קופץ על המדף! אבל עוגי, החתול, היה כל סוף השבוע אצל סבתא, בעיר אחרת, והוא חוזר רק מחר. מה אתה מסיק?"
+    },
+    "hints": [
+      {
+        "pt": "Onde estava o Bolacha no sábado?",
+        "he": "איפה היה עוגי בשבת?"
+      },
+      {
+        "pt": "Pode um gato saltar para uma prateleira numa casa onde não está?",
+        "he": "חתול יכול לקפוץ על מדף בבית שהוא לא נמצא בו?"
+      }
+    ],
+    "answer": {
+      "pt": "Não foi o gato, que nem estava em casa. O Rui não está a dizer a verdade.",
+      "he": "זה לא היה החתול, הוא בכלל לא היה בבית. יואב לא אומר את האמת."
+    },
+    "why": {
+      "pt": "Culpar o gato é a desculpa mais antiga do mundo, e muitas vezes resulta! Mas desta vez o Bolacha tem o melhor álibi: estava noutra cidade. Quem diz que o viu está a inventar.",
+      "he": "להאשים את החתול זה התירוץ הכי ישן בעולם, והרבה פעמים הוא עובד! אבל הפעם לעוגי יש את האליבי הכי טוב: הוא היה בעיר אחרת. מי שאומר שראה אותו ממציא."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M35-chalk-after-rain",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "🖍️",
+    "family": "chalk-rain-timing",
+    "source": "original",
+    "title": {
+      "pt": "O foguetão de giz",
+      "he": "הטיל מגיר"
+    },
+    "q": {
+      "pt": "O concurso de desenho no recreio acabava na segunda-feira à tarde. A Matilde diz: «Fiz o meu foguetão a giz na segunda à tarde, a tempo!» Choveu muito toda a noite de segunda para terça, e o recreio não tem telhado. Na terça de manhã, o foguetão está perfeito, sem um borrão. Porque é que não acreditas nela?",
+      "he": "תחרות הציור בחצר הסתיימה ביום שני אחר הצהריים. תמר אומרת: ציירתי את הטיל שלי בגיר ביום שני אחר הצהריים, בזמן! כל הלילה, משני לשלישי, ירד גשם חזק, ולחצר אין גג. ביום שלישי בבוקר, הטיל מושלם, עם צבעים חזקים, בלי שום מריחה. למה אתה לא מאמין לה?"
+    },
+    "hints": [
+      {
+        "pt": "O que aconteceu ao recreio durante a noite?",
+        "he": "מה קרה בחצר בלילה?"
+      },
+      {
+        "pt": "O que faz a chuva forte a um desenho de giz?",
+        "he": "מה גשם חזק עושה לציור בגיר?"
+      }
+    ],
+    "answer": {
+      "pt": "A chuva forte teria apagado o giz. O desenho foi feito depois da chuva, na terça de manhã.",
+      "he": "הגשם החזק היה מוחק את הגיר. הציור צויר אחרי הגשם, ביום שלישי בבוקר."
+    },
+    "why": {
+      "pt": "Um desenho bonito não parece pista nenhuma. Mas o giz desfaz-se com a água, e choveu a noite toda. Se o foguetão está perfeito, foi desenhado depois de a chuva parar, já fora do prazo.",
+      "he": "ציור יפה לא נראה כמו רמז. אבל גיר נמחק במים, והגשם ירד כל הלילה. אם הטיל מושלם, הוא צויר אחרי שהגשם הפסיק, כשהתחרות כבר נגמרה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M36-bus-trip",
+    "cat": "mystery",
+    "mech": "intervals",
+    "level": 3,
+    "sticker": "🚌",
+    "family": "time-does-not-fit",
+    "source": "original",
+    "title": {
+      "pt": "Uma ida rápida à praia",
+      "he": "קפיצה קטנה לחוף"
+    },
+    "q": {
+      "pt": "Da aldeia à praia só se vai de autocarro, e a viagem demora quarenta minutos para cada lado. O Rui diz: «Apanhei o autocarro às duas, estive meia hora na praia e às três já estava de volta à aldeia.» Faz as contas: é possível?",
+      "he": "מהכפר לחוף אפשר להגיע רק באוטובוס, והנסיעה לוקחת ארבעים דקות לכל כיוון. איתי אומר: עליתי לאוטובוס בשתיים, הייתי חצי שעה בחוף, ובשלוש כבר חזרתי לכפר. תעשה חשבון: זה אפשרי?"
+    },
+    "hints": [
+      {
+        "pt": "Soma todo o tempo que o Rui diz que gastou.",
+        "he": "תחבר את כל הזמן שאיתי אומר שהוא היה בדרך ובחוף."
+      },
+      {
+        "pt": "Ida e volta, quanto tempo dá? E ainda falta a meia hora na praia.",
+        "he": "הלוך וחזור, כמה זמן זה? ועוד חצי שעה בחוף."
+      }
+    ],
+    "answer": {
+      "pt": "Não. Só a ida e a volta demoram oitenta minutos, mais do que uma hora, e ainda há a meia hora na praia.",
+      "he": "לא. רק הנסיעה הלוך וחזור לוקחת שמונים דקות, יותר משעה, ועוד חצי שעה בחוף."
+    },
+    "why": {
+      "pt": "Das duas às três é uma hora. Mas quarenta mais quarenta são oitenta minutos, e com a praia são quase duas horas. A conta não fecha: o Rui nunca podia estar de volta às três.",
+      "he": "משתיים עד שלוש זו שעה אחת. אבל ארבעים ועוד ארבעים זה שמונים דקות, ועם החוף זה כמעט שעתיים. החשבון לא מסתדר: איתי לא יכול היה לחזור בשלוש."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M37-footprint-on-track",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 4,
+    "sticker": "🌳",
+    "family": "which-track-on-top",
+    "source": "original",
+    "title": {
+      "pt": "O cruzamento na lama",
+      "he": "ההצטלבות בבוץ"
+    },
+    "q": {
+      "pt": "No caminho de lama da floresta, o rasto da bicicleta da Inês e as pegadas das botas do Tiago cruzam-se num ponto. Ali, a pegada do Tiago está por cima do rasto da bicicleta e corta-o. O Tiago diz: «Eu passei aqui primeiro, muito antes de a Inês passar de bicicleta.» Como sabes que não é verdade?",
+      "he": "בשביל הבוץ ביער, הסימן של האופניים של נועה והעקבות של המגפיים של עומרי נחתכים בנקודה אחת. שם, העקבה של עומרי נמצאת מעל הסימן של האופניים וחותכת אותו. עומרי אומר: עברתי פה קודם, הרבה לפני שנועה עברה באופניים. איך אתה יודע שזה לא נכון?"
+    },
+    "hints": [
+      {
+        "pt": "Olha para o sítio onde as marcas se cruzam. Qual está por cima?",
+        "he": "תסתכל על המקום שבו הסימנים נחתכים. מי מהם למעלה?"
+      },
+      {
+        "pt": "Quando duas marcas se cruzam na lama, qual foi feita por último?",
+        "he": "כששני סימנים נחתכים בבוץ, איזה מהם נעשה אחרון?"
+      }
+    ],
+    "answer": {
+      "pt": "A marca que fica por cima foi feita depois. A pegada está por cima do rasto, por isso o Tiago passou depois da Inês.",
+      "he": "הסימן שלמעלה נעשה אחרון. העקבה מעל סימן האופניים, אז עומרי עבר אחרי נועה."
+    },
+    "why": {
+      "pt": "Na lama, cada marca nova apaga um bocadinho da antiga. Se o Tiago tivesse passado primeiro, a roda da bicicleta teria passado por cima da pegada dele. Foi ao contrário: ele passou depois.",
+      "he": "בבוץ, כל סימן חדש מוחק קצת את הסימן הישן. אם עומרי היה עובר ראשון, הגלגל של האופניים היה עובר מעל העקבה שלו. קרה ההפך: הוא עבר אחריה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M38-toddler-note",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 1,
+    "sticker": "📝",
+    "family": "toddler-cannot-write",
+    "source": "original",
+    "title": {
+      "pt": "A confissão no frigorífico",
+      "he": "הווידוי על המקרר"
+    },
+    "q": {
+      "pt": "No frigorífico aparece um bilhete com letra bonita e certinha: «Fui eu que comi as bolachas todas. Assinado: Tomás.» O Tomás é o primo mais pequeno e tem dois anos. Foi mesmo o Tomás que escreveu o bilhete?",
+      "he": "על המקרר מופיע פתק בכתב יד יפה ומסודר: אני אכלתי את כל העוגיות. חתום: אלון. אלון הוא בן הדוד הכי קטן, והוא בן שנתיים. האם באמת אלון כתב את הפתק?"
+    },
+    "hints": [
+      {
+        "pt": "Pensa no que sabe fazer um menino de dois anos.",
+        "he": "תחשוב מה ילד בן שנתיים יודע לעשות."
+      },
+      {
+        "pt": "Um menino de dois anos já sabe escrever com letra certinha?",
+        "he": "ילד בן שנתיים כבר יודע לכתוב בכתב יד מסודר?"
+      }
+    ],
+    "answer": {
+      "pt": "Não. Um menino de dois anos ainda não sabe escrever. Alguém escreveu o bilhete para culpar o Tomás.",
+      "he": "לא. ילד בן שנתיים עוד לא יודע לכתוב. מישהו כתב את הפתק כדי להאשים את אלון."
+    },
+    "why": {
+      "pt": "Uma confissão assinada parece a prova perfeita. Mas o «autor» nem sabe segurar bem num lápis. Quem escreveu o bilhete queria culpar o mais pequeno, e assim acabou por se denunciar a si próprio.",
+      "he": "וידוי חתום נראה כמו הוכחה מושלמת. אבל הכותב בכלל לא יודע להחזיק עיפרון כמו שצריך. מי שכתב את הפתק רצה להאשים את הקטן, ובעצם הסגיר את עצמו."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M39-ceiling-drip",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 2,
+    "sticker": "💧",
+    "family": "water-falls-down",
+    "source": "original",
+    "title": {
+      "pt": "Pingos do teto",
+      "he": "טיפות מהתקרה"
+    },
+    "q": {
+      "pt": "Está a pingar água do teto da cozinha. A casa tem duas casas de banho: a do Rui, no andar de cima, mesmo por cima da cozinha, e a da Leonor, no rés-do-chão, ao lado da cozinha. Não chove há semanas. O Rui diz: «É a torneira da casa de banho da Leonor!» Ele tem razão?",
+      "he": "מהתקרה של המטבח מטפטפים מים. בבית יש שני חדרי אמבטיה: של איתי, בקומה העליונה, בדיוק מעל המטבח, ושל מאיה, בקומת הקרקע, ליד המטבח. כבר שבועות לא ירד גשם. איתי אומר: זה הברז בחדר האמבטיה של מאיה! הוא צודק?"
+    },
+    "hints": [
+      {
+        "pt": "De onde vem a água que pinga do teto?",
+        "he": "מאיפה מגיעים מים שמטפטפים מהתקרה?"
+      },
+      {
+        "pt": "A água corre para cima ou para baixo? E o que fica por cima da cozinha?",
+        "he": "מים זורמים למעלה או למטה? ומה נמצא מעל המטבח?"
+      }
+    ],
+    "answer": {
+      "pt": "Não. A água só pode vir de cima, e por cima da cozinha está a casa de banho do Rui.",
+      "he": "לא. המים יכולים לבוא רק מלמעלה, ומעל המטבח נמצא חדר האמבטיה של איתי."
+    },
+    "why": {
+      "pt": "A casa de banho da Leonor fica ao lado, no mesmo andar: se transbordasse, a água espalhava-se pelo chão, não caía do teto. Água que pinga do teto vem de cima. O Rui acusou a Leonor pelo que se passa na casa de banho dele.",
+      "he": "חדר האמבטיה של מאיה נמצא ליד, באותה קומה: אם הוא היה מוצף, המים היו מתפזרים על הרצפה, לא נופלים מהתקרה. מים שמטפטפים מהתקרה באים מלמעלה. איתי האשים את מאיה במה שקורה בחדר האמבטיה שלו."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M40-dust-rectangle",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "🎶",
+    "family": "dust-mark",
+    "source": "original",
+    "title": {
+      "pt": "O retângulo limpo",
+      "he": "המלבן הנקי"
+    },
+    "q": {
+      "pt": "A caixa de música do avô desapareceu. O Afonso diz: «Já não está aí desde o Natal, há meses!» A prateleira está coberta por uma camada grossa de pó, menos num retângulo limpinho, com o tamanho exato da caixa. Porque é que o Afonso não está a dizer a verdade?",
+      "he": "תיבת הנגינה של סבא נעלמה. דניאל אומר: היא לא שם כבר מחנוכה, כבר חודשים! המדף מכוסה בשכבה עבה של אבק, חוץ ממלבן נקי לגמרי, בדיוק בגודל של התיבה. למה דניאל לא אומר את האמת?"
+    },
+    "hints": [
+      {
+        "pt": "Porque é que aquele retângulo não tem pó?",
+        "he": "למה אין אבק במלבן הזה?"
+      },
+      {
+        "pt": "Se a caixa tivesse saído há meses, o que teria caído naquele sítio desde então?",
+        "he": "אם התיבה הייתה נעלמת לפני חודשים, מה היה נופל על המקום הזה מאז?"
+      }
+    ],
+    "answer": {
+      "pt": "Se a caixa tivesse saído há meses, o pó teria coberto aquele sítio. A caixa esteve lá até há muito pouco tempo.",
+      "he": "אם התיבה הייתה נעלמת לפני חודשים, האבק היה מכסה גם את המקום הזה. התיבה עמדה שם עד ממש לא מזמן."
+    },
+    "why": {
+      "pt": "O pó vai caindo devagar em tudo o que está à mostra. Debaixo da caixa ficou limpo porque ela o tapava. Se o retângulo ainda está limpo, a caixa saiu dali há muito pouco tempo, não há meses.",
+      "he": "אבק יורד לאט על כל מה שחשוף. מתחת לתיבה נשאר נקי כי היא כיסתה את המקום. אם המלבן עדיין נקי, התיבה נלקחה משם ממש לא מזמן, ולא לפני חודשים."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M41-train-ticket",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 3,
+    "sticker": "🎫",
+    "family": "timestamped-ticket",
+    "source": "original",
+    "title": {
+      "pt": "O bilhete picado",
+      "he": "הכרטיס שנבדק"
+    },
+    "q": {
+      "pt": "No comboio, desapareceu uma mala às dez e meia. Um passageiro diz: «Não fui eu, saí do comboio às nove e meia.» O revisor só pica bilhetes dentro do comboio, e a máquina dele imprime a hora em cada bilhete. No bilhete deste passageiro está impresso: dez e um quarto. O que descobres?",
+      "he": "ברכבת נעלם תיק בעשר וחצי. נוסע אחד אומר: זה לא אני, ירדתי מהרכבת בתשע וחצי. הכרטיסן בודק כרטיסים רק בתוך הרכבת, והמכונה שלו מדפיסה את השעה על כל כרטיס. על הכרטיס של הנוסע הזה מודפס: עשר ורבע. מה גילית?"
+    },
+    "hints": [
+      {
+        "pt": "Onde é que o revisor pica os bilhetes?",
+        "he": "איפה הכרטיסן בודק את הכרטיסים?"
+      },
+      {
+        "pt": "Onde estava o passageiro às dez e um quarto?",
+        "he": "איפה היה הנוסע בעשר ורבע?"
+      }
+    ],
+    "answer": {
+      "pt": "Às dez e um quarto ele ainda estava no comboio, por isso não saiu às nove e meia.",
+      "he": "בעשר ורבע הוא עוד היה ברכבת, אז הוא לא ירד בתשע וחצי."
+    },
+    "why": {
+      "pt": "O bilhete parece só um papel sem importância. Mas tem a hora impressa, e só podia ser picado dentro do comboio. Às dez e um quarto, o passageiro ainda lá estava, quarenta e cinco minutos depois da hora em que diz ter saído.",
+      "he": "כרטיס נראה כמו פיסת נייר לא חשובה. אבל מודפסת עליו השעה, ובודקים אותו רק בתוך הרכבת. בעשר ורבע הנוסע עוד היה שם, ארבעים וחמש דקות אחרי השעה שבה הוא אומר שירד."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M42-weather-alibi",
+    "cat": "mystery",
+    "mech": "contradiction",
+    "level": 2,
+    "sticker": "🌦️",
+    "family": "alibis-do-not-match",
+    "source": "original",
+    "title": {
+      "pt": "Uma tarde, dois tempos",
+      "he": "אחר צהריים אחד, שני מזגי אוויר"
+    },
+    "q": {
+      "pt": "O Rui e o Tiago dizem que passaram a tarde de ontem juntos, a brincar no jardim do Tiago. Perguntas a cada um em separado. O Rui: «Choveu a tarde inteira, sem parar.» O Tiago: «Esteve sol a tarde toda, nem uma gota de chuva.» O que concluis?",
+      "he": "יואב ואיתי אומרים שבילו אתמול את כל אחר הצהריים ביחד, ושיחקו בגינה של איתי. אתה שואל כל אחד מהם בנפרד. יואב: ירד גשם כל אחר הצהריים, בלי הפסקה. איתי: היה שמש כל אחר הצהריים, אפילו לא טיפה של גשם. מה אתה מסיק?"
+    },
+    "hints": [
+      {
+        "pt": "Se estavam no mesmo jardim, à mesma hora, como era o tempo para cada um?",
+        "he": "אם הם היו באותה גינה, באותה שעה, איזה מזג אוויר היה לכל אחד?"
+      },
+      {
+        "pt": "Podem duas pessoas no mesmo sítio ter uma tarde de chuva e outra de sol?",
+        "he": "יכול להיות שבאותו מקום אחד קיבל גשם ואחד קיבל שמש?"
+      }
+    ],
+    "answer": {
+      "pt": "Eles não estiveram juntos no jardim. Pelo menos um deles está a mentir.",
+      "he": "הם לא היו ביחד בגינה. לפחות אחד מהם משקר."
+    },
+    "why": {
+      "pt": "Uma história contada por dois parece duas vezes mais verdadeira. Mas quem esteve mesmo junto lembra-se do mesmo tempo. Chuva sem parar e sol sem uma gota não cabem na mesma tarde, no mesmo jardim.",
+      "he": "סיפור ששניים מספרים נשמע אמין פי שניים. אבל מי שבאמת היה ביחד זוכר את אותו מזג אוויר. גשם בלי הפסקה ושמש בלי טיפה לא יכולים להיות באותו אחר צהריים, באותה גינה."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M43-six-shoes",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 2,
+    "sticker": "👟",
+    "family": "count-feet",
+    "source": "original",
+    "title": {
+      "pt": "Sapatos debaixo da porta",
+      "he": "נעליים מתחת לדלת"
+    },
+    "q": {
+      "pt": "No intervalo, a sala de aula devia estar vazia. O contínuo passa pela porta fechada e, pela frincha de baixo, vê seis sapatos a andar de um lado para o outro. Mais tarde, o Rui e a Inês dizem: «Estávamos só nós os dois na sala.» Como sabes que isso não é verdade?",
+      "he": "בהפסקה הכיתה הייתה אמורה להיות ריקה. השרת עובר ליד הדלת הסגורה, ודרך הרווח שמתחת לדלת הוא רואה שש נעליים הולכות הלוך ושוב. אחר כך עומרי ונועה אומרים: היינו רק שנינו בכיתה. איך אתה יודע שזה לא נכון?"
+    },
+    "hints": [
+      {
+        "pt": "Conta os sapatos que o contínuo viu.",
+        "he": "תספור את הנעליים שהשרת ראה."
+      },
+      {
+        "pt": "Quantos sapatos usa cada pessoa?",
+        "he": "כמה נעליים נועל כל אחד?"
+      }
+    ],
+    "answer": {
+      "pt": "Seis sapatos a andar são três pessoas. Havia mais alguém na sala.",
+      "he": "שש נעליים שהולכות הן שלושה אנשים. היה עוד מישהו בכיתה."
+    },
+    "why": {
+      "pt": "Duas pessoas têm quatro pés, não seis. Os dois amigos estão a esconder alguém. Agora a pergunta do detetive é: quem era o terceiro?",
+      "he": "לשני אנשים יש ארבע רגליים, לא שש. שני החברים מסתירים מישהו. עכשיו השאלה של הבלש היא: מי היה השלישי?"
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M44-river-bottle",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "🍾",
+    "family": "river-flows-down",
+    "source": "original",
+    "title": {
+      "pt": "A garrafa com mensagem",
+      "he": "הבקבוק עם המכתב"
+    },
+    "q": {
+      "pt": "O rio da aldeia desce da serra até ao mar. O moinho fica rio acima, mais perto da serra do que a ponte. A Leonor diz: «Pus a minha garrafa com uma mensagem no rio, na ponte, e a corrente levou-a até ao moinho, onde a encontraram!» Porque é que isto não pode ter acontecido?",
+      "he": "הנחל של הכפר יורד מההרים עד הים. הטחנה נמצאת במעלה הנחל, קרוב יותר להרים מהגשר. שירה אומרת: שמתי בנחל בקבוק עם מכתב, ליד הגשר, והזרם לקח אותו עד הטחנה, ושם מצאו אותו! למה זה לא יכול היה לקרות?"
+    },
+    "hints": [
+      {
+        "pt": "Para que lado corre a água do rio?",
+        "he": "לאיזה כיוון זורמים המים בנחל?"
+      },
+      {
+        "pt": "Da ponte, o moinho fica para o lado da serra ou para o lado do mar?",
+        "he": "מהגשר, הטחנה נמצאת לכיוון ההרים או לכיוון הים?"
+      }
+    ],
+    "answer": {
+      "pt": "A corrente leva tudo rio abaixo, para o mar. Nunca levaria a garrafa rio acima, até ao moinho.",
+      "he": "הזרם לוקח הכל במורד הנחל, לכיוון הים. הוא אף פעם לא היה לוקח את הבקבוק במעלה הנחל, עד הטחנה."
+    },
+    "why": {
+      "pt": "O rio desce como um escorrega: tudo o que lá se põe vai para o lado do mar. O moinho fica para o outro lado, mais acima. A garrafa só lá podia chegar levada por alguém, a pé.",
+      "he": "הנחל יורד כמו מגלשה: כל מה ששמים בו הולך לכיוון הים. הטחנה בצד השני, למעלה. הבקבוק יכול היה להגיע לשם רק אם מישהו הביא אותו ברגל."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M45-handprint-outside",
+    "cat": "mystery",
+    "mech": "physical-reasoning",
+    "level": 3,
+    "sticker": "🖐️",
+    "family": "which-side-of-glass",
+    "source": "original",
+    "title": {
+      "pt": "A mãozinha de lama",
+      "he": "היד הקטנה מבוץ"
+    },
+    "q": {
+      "pt": "A avó lavou as janelas de manhã. À tarde, há uma mãozinha de lama no vidro da janela do jardim. O Rui, o único miúdo em casa, diz: «Não saí. Só encostei a mão ao vidro, cá dentro.» A avó limpa o vidro por dentro: a marca fica. Limpa por fora: a marca desaparece. O que descobriste?",
+      "he": "סבתא שטפה את החלונות בבוקר. אחר הצהריים יש על החלון של הגינה סימן של יד קטנה מבוץ. יואב, הילד היחיד בבית, אומר: לא יצאתי. רק נגעתי בזכוכית מבפנים. סבתא מנגבת את הזכוכית מבפנים: הסימן נשאר. מנגבת מבחוץ: הסימן נעלם. מה גילית?"
+    },
+    "hints": [
+      {
+        "pt": "Um vidro tem dois lados. De que lado estava a marca?",
+        "he": "לזכוכית יש שני צדדים. באיזה צד היה הסימן?"
+      },
+      {
+        "pt": "Para deixar uma marca por fora, onde tinha de estar a mão?",
+        "he": "כדי להשאיר סימן בצד החיצוני, איפה היד הייתה צריכה להיות?"
+      }
+    ],
+    "answer": {
+      "pt": "A marca estava do lado de fora do vidro, por isso o Rui esteve lá fora, no jardim.",
+      "he": "הסימן היה בצד החיצוני של הזכוכית, אז יואב היה בחוץ, בגינה."
+    },
+    "why": {
+      "pt": "Uma marca num vidro parece igual dos dois lados. Mas só sai quando se limpa o lado certo. Saiu por fora, por isso a mão tocou por fora. O único miúdo em casa era o Rui: ele foi brincar para a lama.",
+      "he": "סימן על זכוכית נראה אותו דבר משני הצדדים. אבל הוא יורד רק כשמנגבים את הצד הנכון. הוא ירד מבחוץ, אז היד נגעה מבחוץ. הילד היחיד בבית היה יואב: הוא יצא לשחק בבוץ."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M46-equal-sweets",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 2,
+    "sticker": "🍬",
+    "family": "equal-share-arithmetic",
+    "source": "original",
+    "title": {
+      "pt": "A partilha da avó",
+      "he": "החלוקה של סבתא"
+    },
+    "q": {
+      "pt": "A avó tinha doze chocolates e deu exatamente o mesmo número a cada um dos seus quatro netos. Não sobrou nenhum. Mais tarde, o Duarte queixa-se: «Só me deste dois! De certeza que alguém recebeu mais.» A avó sabe logo que o Duarte não está a dizer a verdade. Como?",
+      "he": "לסבתא היו שנים עשר שוקולדים, והיא נתנה בדיוק אותו מספר לכל אחד מארבעת הנכדים שלה. לא נשאר אף אחד. אחר כך עידו מתלונן: נתת לי רק שניים! בטוח שמישהו קיבל יותר. סבתא יודעת מיד שעידו לא אומר את האמת. איך?"
+    },
+    "hints": [
+      {
+        "pt": "Quantos chocolates recebeu cada neto?",
+        "he": "כמה שוקולדים קיבל כל נכד?"
+      },
+      {
+        "pt": "Doze chocolates, quatro netos, todos com o mesmo número. Faz a divisão.",
+        "he": "שנים עשר שוקולדים, ארבעה נכדים, לכולם אותו מספר. תחלק."
+      }
+    ],
+    "answer": {
+      "pt": "Doze a dividir por quatro dá três a cada um. O Duarte recebeu três, não dois.",
+      "he": "שנים עשר לחלק לארבעה זה שלושה לכל אחד. עידו קיבל שלושה, לא שניים."
+    },
+    "why": {
+      "pt": "A queixa do Duarte soa a injustiça. Mas se todos receberam o mesmo e não sobrou nenhum, cada um ficou com três. Ninguém podia ter recebido mais, e ele também não recebeu menos.",
+      "he": "התלונה של עידו נשמעת כמו עוול. אבל אם כולם קיבלו אותו דבר ולא נשאר כלום, כל אחד קיבל שלושה. אף אחד לא יכול היה לקבל יותר, וגם הוא לא קיבל פחות."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M47-missing-puzzle-piece",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 2,
+    "sticker": "🧩",
+    "family": "missing-piece",
+    "source": "original",
+    "title": {
+      "pt": "O puzzle completo",
+      "he": "הפאזל השלם"
+    },
+    "q": {
+      "pt": "A Inês levou uma peça do puzzle de cem peças para a escola, para mostrar às amigas, e só voltou à noite. A peça esteve no bolso dela o dia todo. À noite, o Rui diz: «Hoje à tarde fiz o puzzle inteiro, as cem peças todas, e depois desmanchei-o.» O que está errado?",
+      "he": "נועה לקחה חלק אחד מהפאזל של מאה חלקים לבית הספר, כדי להראות לחברות, וחזרה רק בערב. החלק היה בכיס שלה כל היום. בערב דניאל אומר: היום אחר הצהריים הרכבתי את כל הפאזל, את כל מאה החלקים, ואחר כך פירקתי אותו. מה לא בסדר?"
+    },
+    "hints": [
+      {
+        "pt": "Onde estavam as cem peças à tarde?",
+        "he": "איפה היו כל מאה החלקים אחר הצהריים?"
+      },
+      {
+        "pt": "Quantas peças havia em casa enquanto a Inês estava na escola?",
+        "he": "כמה חלקים היו בבית כשנועה הייתה בבית הספר?"
+      }
+    ],
+    "answer": {
+      "pt": "Faltava uma peça, que estava no bolso da Inês. Ninguém podia completar o puzzle.",
+      "he": "חסר חלק אחד, שהיה בכיס של נועה. אף אחד לא יכול היה להשלים את הפאזל."
+    },
+    "why": {
+      "pt": "O Rui ainda desmanchou o puzzle para não haver provas! Mas em casa só havia noventa e nove peças. Um puzzle a que falta uma peça nunca fica inteiro.",
+      "he": "דניאל אפילו פירק את הפאזל כדי שלא יהיו הוכחות! אבל בבית היו רק תשעים ותשעה חלקים. פאזל שחסר בו חלק אף פעם לא נהיה שלם."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M48-visitor-book",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 3,
+    "sticker": "🖋️",
+    "family": "order-in-list",
+    "source": "original",
+    "title": {
+      "pt": "O livro de visitas",
+      "he": "ספר המבקרים"
+    },
+    "q": {
+      "pt": "No museu, cada visitante assina o livro de visitas na linha a seguir à anterior, sem saltar linhas. A Inês viu o gato de bronze durante a visita dela, e depois ele desapareceu. O Rui diz: «Eu visitei o museu antes da Inês.» No livro, a Inês assinou na linha cinco e o Rui na linha seis. O que descobres?",
+      "he": "במוזיאון, כל מבקר חותם בספר המבקרים בשורה שאחרי הקודמת, בלי לדלג על שורות. נועה ראתה את חתול הנחושת בזמן הביקור שלה, ואחר כך הוא נעלם. איתי אומר: ביקרתי במוזיאון לפני נועה. בספר, נועה חתמה בשורה חמש ואיתי בשורה שש. מה גילית?"
+    },
+    "hints": [
+      {
+        "pt": "Como é que o livro mostra quem chegou primeiro?",
+        "he": "איך הספר מראה מי הגיע קודם?"
+      },
+      {
+        "pt": "Quem assina na linha seis chegou antes ou depois de quem assina na linha cinco?",
+        "he": "מי שחותם בשורה שש הגיע לפני או אחרי מי שחתם בשורה חמש?"
+      }
+    ],
+    "answer": {
+      "pt": "O Rui assinou depois da Inês, por isso visitou o museu depois dela. Mentiu.",
+      "he": "איתי חתם אחרי נועה, אז הוא ביקר במוזיאון אחריה. הוא שיקר."
+    },
+    "why": {
+      "pt": "O livro funciona como uma fila: cada nome vem a seguir ao anterior. O Rui queria parecer inocente dizendo que veio antes, quando o gato ainda lá estava. Mas a linha seis vem depois da cinco.",
+      "he": "הספר עובד כמו תור: כל שם בא אחרי הקודם. איתי רצה להיראות חף מפשע ואמר שהגיע קודם, כשהחתול עוד היה שם. אבל שורה שש באה אחרי שורה חמש."
+    },
+    "alts": [],
+    "visual": null
+  },
+  {
+    "id": "M49-sealed-fish-food",
+    "cat": "mystery",
+    "mech": "use-given-info",
+    "level": 2,
+    "sticker": "🐠",
+    "family": "sealed-package",
+    "source": "original",
+    "title": {
+      "pt": "O peixinho das férias",
+      "he": "הדג של החופשה"
+    },
+    "q": {
+      "pt": "Durante as férias da família, o Tiago ficou de dar comida ao peixinho dourado. Ele diz: «Dei-lhe todos os dias uma pitada desta caixa de comida!» Mas a caixa ainda está fechada, com o plástico à volta intacto. O que concluis?",
+      "he": "בזמן החופשה של המשפחה, יואב היה אחראי להאכיל את דג הזהב. הוא אומר: כל יום נתתי לו קצת אוכל מהקופסה הזאת! אבל הקופסה עדיין סגורה, עם הניילון מסביב שלם לגמרי. מה אתה מסיק?"
+    },
+    "hints": [
+      {
+        "pt": "Olha bem para a caixa de comida.",
+        "he": "תסתכל טוב על קופסת האוכל."
+      },
+      {
+        "pt": "Pode tirar-se comida de uma caixa que nunca foi aberta?",
+        "he": "אפשר להוציא אוכל מקופסה שאף פעם לא נפתחה?"
+      }
+    ],
+    "answer": {
+      "pt": "A caixa nunca foi aberta, por isso o Tiago não deu comida desta caixa ao peixe.",
+      "he": "הקופסה אף פעם לא נפתחה, אז יואב לא נתן לדג אוכל מהקופסה הזאת."
+    },
+    "why": {
+      "pt": "«Todos os dias» parece muito responsável. Mas o plástico intacto prova que a caixa nunca foi aberta. Nem uma única pitada saiu dali. Esperemos que o peixinho tenha tido outro amigo!",
+      "he": "כל יום נשמע מאוד אחראי. אבל הניילון השלם מוכיח שהקופסה אף פעם לא נפתחה. אף פירור לא יצא ממנה. נקווה שלדג היה עוד חבר שדאג לו!"
+    },
+    "alts": [],
+    "visual": null
+  }
+]

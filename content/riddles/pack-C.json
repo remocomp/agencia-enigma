@@ -1,0 +1,2316 @@
+[
+ {
+  "id": "M01-page-25-26",
+  "cat": "mystery",
+  "mech": "contradiction",
+  "level": 4,
+  "sticker": "📖",
+  "family": "pages-same-sheet",
+  "source": "original",
+  "title": {
+   "pt": "O esconderijo do livro",
+   "he": "המחבוא בספר"
+  },
+  "q": {
+   "pt": "O Duarte diz que escondeu o mapa do tesouro dentro do livro grande da biblioteca, entre a página 25 e a página 26. Nem precisas de abrir o livro para saber que isso é impossível. Porquê?",
+   "he": "איתי אומר שהחביא את מפת האוצר בתוך הספר הגדול בספרייה, בין עמוד עשרים וחמש לעמוד עשרים ושש. אתה אפילו לא צריך לפתוח את הספר כדי לדעת שזה בלתי אפשרי. למה?"
+  },
+  "hints": [
+   {
+    "pt": "Pega num livro e olha para uma folha dos dois lados.",
+    "he": "קח ספר ותסתכל על דף אחד משני הצדדים."
+   },
+   {
+    "pt": "Vira a página 25. O que está nas costas dela?",
+    "he": "תהפוך את עמוד עשרים וחמש. מה יש מאחוריו?"
+   }
+  ],
+  "answer": {
+   "pt": "As páginas 25 e 26 são os dois lados da mesma folha, não há nada entre elas.",
+   "he": "עמוד עשרים וחמש ועמוד עשרים ושש הם שני הצדדים של אותו דף, אין ביניהם כלום."
+  },
+  "why": {
+   "pt": "Pensamos nas páginas como se fossem folhas separadas. Mas cada folha tem um número de cada lado: a 25 à frente e a 26 atrás. Entre elas só há o próprio papel. O Duarte inventou o esconderijo.",
+   "he": "אנחנו חושבים על עמודים כאילו הם דפים נפרדים. אבל לכל דף יש מספר בכל צד: עשרים וחמש מקדימה ועשרים ושש מאחור. ביניהם יש רק את הנייר עצמו. איתי המציא את המחבוא."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Pages 25 and 26 are the front and back of the same sheet of paper, so there is no gap between them to hide anything in.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Well-known folk trick; source should be 'traditional, adapted', not 'original'."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 105
+ },
+ {
+  "id": "M03-barn-footprints",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 2,
+  "sticker": "🎩",
+  "family": "prints-in-no-prints-out",
+  "source": "original",
+  "title": {
+   "pt": "O chapéu do espantalho",
+   "he": "הכובע של הדחליל"
+  },
+  "q": {
+   "pt": "À noite, alguém levou o chapéu do espantalho. Parou de nevar à meia-noite. De manhã há uma só fila de pegadas: do caminho até ao espantalho, e daí até ao celeiro. O celeiro não tem outra saída além da porta, e não há mais pegadas em lado nenhum. O caseiro diz: «O ladrão fugiu para a floresta!» Onde deves procurar?",
+   "he": "בלילה מישהו לקח את הכובע של הדחליל. השלג הפסיק לרדת בחצות. בבוקר יש שורה אחת של עקבות: מהשביל עד הדחליל, ומשם עד המחסן. למחסן אין שום יציאה חוץ מהדלת, ואין עוד עקבות בשום מקום. השומר אומר: הגנב ברח ליער! איפה כדאי לחפש?"
+  },
+  "hints": [
+   {
+    "pt": "Olha bem para onde vão as pegadas.",
+    "he": "תסתכל טוב לאן העקבות הולכות."
+   },
+   {
+    "pt": "Há pegadas a entrar no celeiro. Há alguma a sair?",
+    "he": "יש עקבות שנכנסות למחסן. יש עקבות שיוצאות?"
+   }
+  ],
+  "answer": {
+   "pt": "Dentro do celeiro. As pegadas entram e nenhuma sai, por isso quem entrou ainda lá está.",
+   "he": "בתוך המחסן. העקבות נכנסות ואף אחת לא יוצאת, אז מי שנכנס עדיין שם."
+  },
+  "why": {
+   "pt": "O caseiro fala com tanta certeza que quase acreditamos. Mas a neve conta a história: depois de parar de nevar, alguém foi até ao celeiro e não voltou a sair. Sem outra saída, continua lá dentro, talvez com o chapéu!",
+   "he": "השומר מדבר בביטחון כזה שכמעט מאמינים לו. אבל השלג מספר את הסיפור: אחרי שהשלג הפסיק, מישהו הלך למחסן ולא יצא. אין יציאה אחרת, אז הוא עדיין בפנים, אולי עם הכובע!"
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "In the barn: the only prints go from the scarecrow into the barn, none come out, and the barn has no other exit, so the thief (or hat) is still inside. The caretaker's forest story is false and suspicious.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedant hole: no prints lead TO the scarecrow, so how did the walker get there after midnight?",
+    "Sticker 🏚️ (a derelict building) points at the barn, which is the answer."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 106
+ },
+ {
+  "id": "M04-chocolate-cake",
+  "cat": "mystery",
+  "mech": "slip-of-tongue",
+  "level": 3,
+  "sticker": "🎂",
+  "family": "knew-secret-detail",
+  "source": "original",
+  "title": {
+   "pt": "A lata vazia",
+   "he": "הקופסה הריקה"
+  },
+  "q": {
+   "pt": "A avó comprou um bolo de chocolate enquanto os netos estavam na escola e escondeu-o numa lata fechada. Ninguém o viu nem sabia dele. À tarde, a lata está vazia. A avó só diz: «Desapareceu uma coisa da despensa.» O Tiago: «Não fui eu!» A Inês: «Estive no jardim.» O Rui: «Eu não comi bolo de chocolate nenhum!» Quem foi?",
+   "he": "סבתא קנתה עוגת שוקולד כשהנכדים היו בבית הספר, והחביאה אותה בקופסה סגורה. אף אחד לא ראה אותה ולא ידע עליה. אחר הצהריים הקופסה ריקה. סבתא אומרת רק: משהו נעלם מהמזווה. נועה: לא אני! עומרי: הייתי בגינה. איתי: לא אכלתי שום עוגת שוקולד! מי עשה את זה?"
+  },
+  "hints": [
+   {
+    "pt": "Ouve outra vez o que a avó disse, e o que cada neto respondeu.",
+    "he": "תקשיב שוב למה שסבתא אמרה, ולמה שכל נכד ענה."
+   },
+   {
+    "pt": "Alguém sabe uma coisa que a avó nunca contou.",
+    "he": "מישהו יודע משהו שסבתא אף פעם לא סיפרה."
+   }
+  ],
+  "answer": {
+   "pt": "O Rui. Só quem abriu a lata podia saber que era um bolo de chocolate.",
+   "he": "איתי. רק מי שפתח את הקופסה יכול היה לדעת שזו עוגת שוקולד."
+  },
+  "why": {
+   "pt": "Ninguém sabia que havia um bolo, muito menos de chocolate. A avó só falou de «uma coisa». Ao defender-se, o Rui contou um pormenor que só o culpado conhecia. Foi traído pela própria boca!",
+   "he": "אף אחד לא ידע שיש עוגה, ובטח לא עוגת שוקולד. סבתא אמרה רק משהו. כשאיתי ניסה להגן על עצמו, הוא סיפר פרט שרק מי שאכל ידע. הפה שלו הסגיר אותו!"
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Rui: grandma only said 'something disappeared', nobody knew about the cake, yet he denied eating a cake (chocolate even). Only the eater would know.",
+   "blindMatched": true,
+   "flawsFound": [
+    "The story never says the cake was chocolate, so the child cannot check Rui's slip.",
+    "Grandma baked it at home: the kids could smell the baking, so knowing about a cake is not proof.",
+    "Guilty knowledge proves Rui opened the tin, which is genre-acceptable but still the weakest kind of proof."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 8,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 107
+ },
+ {
+  "id": "M05-september-31",
+  "cat": "mystery",
+  "mech": "contradiction",
+  "level": 3,
+  "sticker": "✉️",
+  "family": "impossible-date",
+  "source": "original",
+  "title": {
+   "pt": "O encontro marcado",
+   "he": "הפגישה הסודית"
+  },
+  "q": {
+   "pt": "Chega uma carta misteriosa: «Devolvo a taça desaparecida no dia 31 de setembro, ao meio-dia, junto à fonte. Assinado: o Guardião.» Nem marcas o encontro na agenda. Sabes logo que é uma partida. Porquê?",
+   "he": "מגיע מכתב מסתורי: אחזיר את הגביע שנעלם בשלושים ואחד בספטמבר, בצהריים, ליד המזרקה. חתום: השומר. אתה אפילו לא רושם את הפגישה ביומן. אתה יודע מיד שזו מתיחה. למה?"
+  },
+  "hints": [
+   {
+    "pt": "Olha bem para a data.",
+    "he": "תסתכל טוב על התאריך."
+   },
+   {
+    "pt": "Conta quantos dias tem o mês de setembro.",
+    "he": "תספור כמה ימים יש בחודש ספטמבר."
+   }
+  ],
+  "answer": {
+   "pt": "Setembro só tem 30 dias. O dia 31 de setembro não existe.",
+   "he": "בספטמבר יש רק שלושים ימים. אין שלושים ואחד בספטמבר."
+  },
+  "why": {
+   "pt": "Ouvimos a data depressa e parece normal. Mas setembro tem 30 dias, tal como abril, junho e novembro. O encontro está marcado para um dia que nunca vai chegar.",
+   "he": "שומעים את התאריך מהר והוא נשמע רגיל. אבל בספטמבר יש שלושים ימים, כמו באפריל, ביוני ובנובמבר. הפגישה נקבעה ליום שאף פעם לא יגיע."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "September has only 30 days; there is no 31 September.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Sticker 📅 points straight at the date, which is the whole trick."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 10,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 108
+ },
+ {
+  "id": "M06-dark-newspaper",
+  "cat": "mystery",
+  "mech": "contradiction",
+  "level": 2,
+  "sticker": "🏛️",
+  "family": "no-light-to-read",
+  "source": "original",
+  "title": {
+   "pt": "A estátua desaparecida",
+   "he": "הפסל שנעלם"
+  },
+  "q": {
+   "pt": "No museu faltou a luz a noite inteira. O museu não tem janelas, e o guarda não tinha lanterna nem telemóvel. Estava tudo completamente escuro. De manhã, uma estátua pequena tinha desaparecido. O guarda diz: «Passei a noite toda no corredor a ler o meu jornal e não ouvi nada.» O que está errado?",
+   "he": "במוזיאון לא היה חשמל כל הלילה. אין במוזיאון חלונות, ולשומר לא היה פנס ולא טלפון. היה חושך מוחלט. בבוקר, פסל קטן נעלם. השומר אומר: ישבתי כל הלילה במסדרון, קראתי את העיתון שלי ולא שמעתי כלום. מה לא בסדר?"
+  },
+  "hints": [
+   {
+    "pt": "Imagina o corredor naquela noite. O que se via?",
+    "he": "תדמיין את המסדרון באותו לילה. מה אפשר היה לראות?"
+   },
+   {
+    "pt": "De que é que precisas sempre para ler um jornal?",
+    "he": "מה צריך תמיד כדי לקרוא עיתון?"
+   }
+  ],
+  "answer": {
+   "pt": "Ninguém consegue ler no escuro total. O guarda não está a dizer a verdade.",
+   "he": "אי אפשר לקרוא בחושך מוחלט. השומר לא אומר את האמת."
+  },
+  "why": {
+   "pt": "O guarda junta um pormenor ao acaso para parecer mais verdadeiro. Mas sem luz nenhuma, nem janelas, nem lanterna, nem telemóvel, as letras do jornal são invisíveis. A mentira está no pormenor.",
+   "he": "השומר הוסיף פרט קטן כדי שהסיפור יישמע אמיתי. אבל בלי אור, בלי חלונות, בלי פנס ובלי טלפון, אי אפשר לראות את האותיות בעיתון. השקר מסתתר בפרט הקטן."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Nobody can read a newspaper in total darkness, so the guard is lying about what he was doing.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Title 'O guarda leitor' / 'השומר שאוהב לקרוא' and sticker 📰 spotlight the newspaper, giving the trick away.",
+    "Proves the guard lied, not that he stole; the question only asks what is wrong, so acceptable."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 109
+ },
+ {
+  "id": "M07-silent-dog",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 3,
+  "sticker": "🐕",
+  "family": "dog-knew-visitor",
+  "source": "original",
+  "title": {
+   "pt": "O cão que não ladrou",
+   "he": "הכלב ששתק"
+  },
+  "q": {
+   "pt": "O Faísca, o cão do avô, ladra sempre a quem não conhece, mesmo com biscoitos. Naquela noite dormia junto à porta, de sono leve. Alguém entrou, levou a caixa das moedas, e o Faísca não ladrou. Foi um destes dois: o carteiro novo, que nunca lá foi, ou o primo Rui, que vem todas as semanas. Quem foi?",
+   "he": "פאפי, הכלב של סבא, נובח תמיד על מי שהוא לא מכיר, גם אם נותנים לו חטיף. באותו לילה הוא ישן ליד הדלת, בשינה הקלה שלו. מישהו נכנס ולקח את קופסת המטבעות, ופאפי לא נבח. זה יכול להיות רק אחד משניים: הדוור החדש, שאף פעם לא היה שם, או בן הדוד יואב, שבא כל שבוע. מי זה היה?"
+  },
+  "hints": [
+   {
+    "pt": "O mais importante é uma coisa que NÃO aconteceu.",
+    "he": "הדבר הכי חשוב הוא משהו שלא קרה."
+   },
+   {
+    "pt": "A quem é que o Faísca nunca ladra?",
+    "he": "על מי פאפי אף פעם לא נובח?"
+   }
+  ],
+  "answer": {
+   "pt": "O primo Rui. O Faísca conhece-o bem, por isso não ladrou.",
+   "he": "בן הדוד יואב. פאפי מכיר אותו טוב, ולכן לא נבח."
+  },
+  "why": {
+   "pt": "Costumamos procurar pistas no que aconteceu. Aqui, a pista é o silêncio. Um desconhecido teria posto o Faísca a ladrar. Se ele ficou calado, quem entrou era alguém que ele conhece bem.",
+   "he": "בדרך כלל מחפשים רמזים במה שקרה. כאן הרמז הוא השקט. זר היה גורם לפאפי לנבוח. אם הוא שתק, מי שנכנס היה מישהו שהוא מכיר טוב."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Cousin Rui: the dog always barks at strangers and stayed silent, so the intruder was someone it knows.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Portuguese 'Há dois suspeitos' does not exclude grandpa or other family the dog knows; the Hebrew says only one of the two, so the languages differ in strength.",
+    "Known Sherlock Holmes trick; source should be 'traditional, adapted'."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 110
+ },
+ {
+  "id": "M08-dry-under-car",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "❄️",
+  "family": "dry-spot-under-car",
+  "source": "original",
+  "title": {
+   "pt": "Acabado de chegar?",
+   "he": "רק הגעתי?"
+  },
+  "q": {
+   "pt": "Nevou na serra a noite toda, até às sete da manhã. Às oito, alguém destruiu o boneco de neve da aldeia. Um senhor diz-te: «Cheguei há cinco minutos, não sei de nada.» Desde ontem, nenhum outro carro parou naquele sítio. Está tudo coberto de neve, mas o chão debaixo do carro dele está seco. Como sabes que ele mentiu?",
+   "he": "בהרים ירד שלג כל הלילה, עד שבע בבוקר. בשמונה מישהו הרס את איש השלג של הכפר. איש אחד אומר לך: הגעתי עכשיו, לפני חמש דקות, אני לא יודע כלום. מאתמול אף מכונית אחרת לא חנתה במקום הזה. הכל מכוסה שלג, אבל האדמה מתחת למכונית שלו יבשה. איך אתה יודע שהוא שיקר?"
+  },
+  "hints": [
+   {
+    "pt": "Olha para debaixo do carro. Porque é que ali não há neve?",
+    "he": "תסתכל מתחת למכונית. למה אין שם שלג?"
+   },
+   {
+    "pt": "Se o carro tivesse chegado depois de nevar, o que estaria debaixo dele?",
+    "he": "אם המכונית הייתה מגיעה אחרי השלג, מה היה מתחתיה?"
+   }
+  ],
+  "answer": {
+   "pt": "O carro estava ali enquanto nevava, por isso ele chegou antes das sete, não há cinco minutos.",
+   "he": "המכונית עמדה שם בזמן שירד שלג, אז הוא הגיע לפני שבע, ולא לפני חמש דקות."
+  },
+  "why": {
+   "pt": "O carro funcionou como um guarda-chuva gigante: tapou o chão enquanto a neve caía. Se tivesse chegado depois, teria estacionado em cima da neve. O chão seco prova que já lá estava durante a noite.",
+   "he": "המכונית הייתה כמו מטרייה ענקית: היא כיסתה את האדמה בזמן שהשלג ירד. אם הוא היה מגיע אחר כך, הוא היה חונה על השלג. האדמה היבשה מוכיחה שהמכונית הייתה שם בלילה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Snow stopped at 7; if he parked 5 minutes ago, the ground under his car would be snow-covered. Dry ground means the car was there before/during the snowfall, so he has been there all night/morning and lied.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Real-life alternative: another car left that spot minutes ago and he parked on the dry patch it left.",
+    "Proves he lied about arriving, not that he wrecked the snowman (the question only asks about the lie)."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 8,
+    "surprise": 9,
+    "originality": 8,
+    "clarity": 8,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 111
+ },
+ {
+  "id": "M10-glass-outside",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "🪟",
+  "family": "glass-falls-away",
+  "source": "original",
+  "title": {
+   "pt": "Vidros na relva",
+   "he": "זכוכית על הדשא"
+  },
+  "q": {
+   "pt": "A janela da sala da Dona Rosa partiu-se. Ela acusa o Tiago, que estava a jogar à bola na rua. Mas tu reparas: todos os bocados de vidro estão lá fora, na relva. Dentro da sala não há nem um. O Tiago pode ter partido a janela com a bola, lá de fora?",
+   "he": "החלון בסלון של גברת רחל נשבר. היא מאשימה את עומרי, ששיחק בכדור ברחוב. אבל אתה שם לב: כל חתיכות הזכוכית נמצאות בחוץ, על הדשא. בתוך הסלון אין אף אחת. האם עומרי יכול היה לשבור את החלון עם הכדור, מבחוץ?"
+  },
+  "hints": [
+   {
+    "pt": "Para onde voa o vidro quando uma coisa bate numa janela?",
+    "he": "לאן עפה הזכוכית כשמשהו פוגע בחלון?"
+   },
+   {
+    "pt": "Uma bola vinda da rua empurra o vidro. Para que lado?",
+    "he": "כדור שמגיע מהרחוב דוחף את הזכוכית. לאיזה כיוון?"
+   }
+  ],
+  "answer": {
+   "pt": "Não. Os vidros caíram lá fora, por isso a janela foi partida de dentro da casa.",
+   "he": "לא. הזכוכית נפלה החוצה, אז החלון נשבר מבפנים."
+  },
+  "why": {
+   "pt": "Quem bate num vidro empurra os bocados para o outro lado. Uma bola vinda da rua teria espalhado vidros dentro da sala. Como estão todos na relva, a pancada veio de dentro. O Tiago está inocente.",
+   "he": "מה שפוגע בזכוכית דוחף את החתיכות לצד השני. כדור מהרחוב היה מפזר זכוכית בתוך הסלון. כל החתיכות על הדשא, אז המכה באה מבפנים. עומרי חף מפשע."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Probably not: glass falls on the side the force pushes toward; all glass outside means the window was broken from inside outward.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Real glass can scatter a little back toward the hit side, but 'all outside, none inside' is still decisive enough.",
+    "Why says 'O Tiago está inocente', slightly more than the glass proves; harmless."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 112
+ },
+ {
+  "id": "M12-deep-prints",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 4,
+  "sticker": "👣",
+  "family": "deeper-prints-heavy",
+  "source": "original",
+  "title": {
+   "pt": "Pegadas mais fundas",
+   "he": "עקבות עמוקות"
+  },
+  "q": {
+   "pt": "Desapareceu da cozinha um saco grande de batatas. Na neve há pegadas das botas do jardineiro, do barracão até à cozinha e de volta, com passos calmos e iguais. Ele diz: «Fui só beber água e voltei de mãos vazias.» Mas as pegadas de volta são muito mais fundas do que as de ida. O que é que isso prova?",
+   "he": "מהמטבח נעלם שק גדול של תפוחי אדמה. בשלג יש עקבות של המגפיים של הגנן, מהמחסן שלו עד המטבח וחזרה, בצעדים רגועים ושווים. הוא אומר: רק הלכתי לשתות מים וחזרתי בידיים ריקות. אבל העקבות בדרך חזרה עמוקות הרבה יותר מהעקבות בדרך הלוך. מה זה מוכיח?"
+  },
+  "hints": [
+   {
+    "pt": "Porque é que uma pegada fica mais funda do que outra?",
+    "he": "למה עקבה אחת עמוקה יותר מעקבה אחרת?"
+   },
+   {
+    "pt": "Quem pesa mais afunda mais na neve. Quando é que o jardineiro pesava mais?",
+    "he": "מי שכבד יותר שוקע יותר בשלג. מתי הגנן היה כבד יותר?"
+   }
+  ],
+  "answer": {
+   "pt": "Que ele voltou a carregar uma coisa pesada, por isso não voltou de mãos vazias.",
+   "he": "שבדרך חזרה הוא סחב משהו כבד, אז הוא לא חזר בידיים ריקות."
+  },
+  "why": {
+   "pt": "As botas são as mesmas e os passos também. A única coisa que mudou foi o peso. Na volta, ele afundava muito mais: levava uma coisa pesada. O saco de batatas deve estar no barracão.",
+   "he": "אותם מגפיים ואותם צעדים. הדבר היחיד שהשתנה הוא המשקל. בדרך חזרה הוא שקע הרבה יותר, כי סחב משהו כבד. כנראה ששק תפוחי האדמה נמצא במחסן."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "He was carrying something heavy on the way back (likely the sack of potatoes), so 'empty hands' is false.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedant: snow softening between trips could deepen prints, but on a short walk it is negligible."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 113
+ },
+ {
+  "id": "M14-melted-snowball",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "🏫",
+  "family": "melted-object",
+  "source": "original",
+  "title": {
+   "pt": "O objeto desaparecido",
+   "he": "החפץ שנעלם"
+  },
+  "q": {
+   "pt": "Na escola da serra, o recreio está coberto de neve. No intervalo, alguém parte uma janela da sala, de fora para dentro. No chão da sala há bocados de vidro e uma pequena poça de água. Mais nada: nem pedra, nem brinquedo, nem coisa nenhuma. Hoje não choveu. O que partiu a janela?",
+   "he": "בבית ספר בהרים, החצר מכוסה בשלג. בהפסקה מישהו שובר חלון של הכיתה, מבחוץ פנימה. על הרצפה בכיתה יש חתיכות זכוכית ושלולית קטנה של מים. שום דבר אחר: לא אבן, לא צעצוע, שום דבר. היום לא ירד גשם. מה שבר את החלון?"
+  },
+  "hints": [
+   {
+    "pt": "De onde pode ter vindo aquela água?",
+    "he": "מאיפה יכלו להגיע המים האלה?"
+   },
+   {
+    "pt": "Que coisa dura do recreio pode transformar-se em água?",
+    "he": "איזה דבר קשה מהחצר יכול להפוך למים?"
+   }
+  ],
+  "answer": {
+   "pt": "Uma bola de neve dura, ou um pedaço de gelo, que derreteu e virou poça.",
+   "he": "כדור שלג קשה, או חתיכת קרח, שנמס והפך לשלולית."
+  },
+  "why": {
+   "pt": "Procuramos uma coisa que ficou no chão, e não há nenhuma. Mas a poça é a pista: o objeto estava lá, só que mudou de forma. Uma bola de neve bem apertada parte vidros e depois desaparece.",
+   "he": "מחפשים חפץ שנשאר על הרצפה, ואין שום חפץ. אבל השלולית היא הרמז: החפץ היה שם, הוא רק שינה צורה. כדור שלג דחוס יכול לשבור זכוכית ואחר כך להיעלם."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "A snowball (or chunk of ice) that melted into the small puddle.",
+   "blindMatched": true,
+   "flawsFound": [
+    "'nem bola' / 'לא כדור' contradicts the answer 'bola de neve' / 'כדור שלג': a careful child would reject the right answer.",
+    "Portuguese title 'A arma desaparecida' uses 'arma' (weapon), against the brief.",
+    "Hint 2 adds a fact not in the question (a warm room) and nearly states the answer.",
+    "Known 'melting weapon' trope; source is closer to 'traditional, adapted'."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 8,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 8,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 114
+ },
+ {
+  "id": "M15-one-truth-vase",
+  "cat": "mystery",
+  "mech": "systematic-search",
+  "level": 5,
+  "sticker": "🏺",
+  "family": "one-truth-teller",
+  "source": "original",
+  "title": {
+   "pt": "Só uma verdade",
+   "he": "רק אמת אחת"
+  },
+  "q": {
+   "pt": "Um dos quatro amigos partiu a jarra. A Ana diz: «Foi o Bruno.» O Bruno diz: «Foi o Diogo.» A Carla diz: «Não fui eu.» O Diogo diz: «O Bruno está a mentir.» Só um deles está a dizer a verdade. Quem partiu a jarra?",
+   "he": "אחד מארבעת החברים שבר את האגרטל. עדי אומרת: זה היה בועז. בועז אומר: זה היה דן. כרמל אומרת: אני לא שברתי. דן אומר: בועז משקר. רק אחד מהם אומר את האמת. מי שבר את האגרטל?"
+  },
+  "hints": [
+   {
+    "pt": "Compara o que dizem o Bruno e o Diogo.",
+    "he": "תשווה בין מה שבועז אומר למה שדן אומר."
+   },
+   {
+    "pt": "Um deles, o Bruno ou o Diogo, diz de certeza a verdade. E a frase da Carla?",
+    "he": "אחד מהם, בועז או דן, בטוח אומר אמת. ומה עם המשפט של כרמל?"
+   }
+  ],
+  "answer": {
+   "pt": "A Carla.",
+   "he": "כרמל."
+  },
+  "why": {
+   "pt": "Parece que é preciso testar os quatro. Mas o Diogo diz que o Bruno mente, por isso um dos dois diz a verdade, de certeza. Por isso a Ana e a Carla têm de estar a mentir. Se a Carla mente ao dizer «não fui eu», foi ela! Confirma-se: só o Diogo diz a verdade.",
+   "he": "נראה שצריך לבדוק את כל הארבעה. אבל דן אומר שבועז משקר, אז אחד משניהם בטוח אומר אמת. לא נשארה אמת לעדי ולכרמל. אם כרמל משקרת כשהיא אומרת אני לא שברתי, זו היא! ובאמת, רק דן אומר אמת."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Carla. Bruno and Diogo contradict each other so exactly one is true; then Ana and Carla are false; Carla's 'not me' false means Carla did it (and Diogo is the truthful one).",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 'um diz sempre a verdade' / 'אחד תמיד אומר אמת' wrongly suggests a habitual truth-teller; it means 'certainly'."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 115
+ },
+ {
+  "id": "M19-fan-papers",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "🌀",
+  "family": "fan-papers-stay",
+  "source": "original",
+  "title": {
+   "pt": "A ventoinha teimosa",
+   "he": "המאוורר העקשן"
+  },
+  "q": {
+   "pt": "Só o senhor Jorge, o contínuo, tem a chave da sala. Ele diz: «Saí há uma hora e deixei a ventoinha ligada no máximo, virada para a secretária. Não voltei cá.» Quando abrem a porta, a ventoinha está a soprar no máximo. Mesmo à frente dela há folhas soltas, perfeitamente empilhadas. Porque é que não acreditas nele?",
+   "he": "רק לשרת, יוסי, יש מפתח לחדר. הוא אומר: יצאתי לפני שעה והשארתי את המאוורר דולק על הכי חזק, מכוון לשולחן. לא חזרתי לכאן. כשפותחים את הדלת, המאוורר נושב על הכי חזק. ממש מולו יש דפים חופשיים, בערימה מסודרת לגמרי. למה אתה לא מאמין לו?"
+  },
+  "hints": [
+   {
+    "pt": "O que faz um vento forte a folhas soltas?",
+    "he": "מה רוח חזקה עושה לדפים חופשיים?"
+   },
+   {
+    "pt": "Uma hora de vento no máximo. Como deviam estar as folhas agora?",
+    "he": "שעה שלמה של רוח הכי חזקה. איך הדפים היו צריכים להיראות עכשיו?"
+   }
+  ],
+  "answer": {
+   "pt": "Uma hora de ventoinha no máximo teria espalhado as folhas. Alguém esteve ali há pouco, e só ele tem a chave.",
+   "he": "שעה של מאוורר על הכי חזק הייתה מפזרת את הדפים. מישהו היה שם לפני רגע, ורק לו יש מפתח."
+  },
+  "why": {
+   "pt": "As folhas arrumadas parecem não dizer nada. Mas, com uma ventoinha a soprar nelas há uma hora, já deviam estar pelo chão. Ou a ventoinha foi ligada agora, ou alguém as arrumou agora. Nos dois casos, alguém entrou há pouco.",
+   "he": "דפים מסודרים לא נראים כמו רמז. אבל אם מאוורר נושב עליהם כבר שעה, הם היו צריכים להיות על הרצפה. או שהמאוורר הודלק עכשיו, או שמישהו סידר אותם עכשיו. בשני המקרים, מישהו נכנס ממש לא מזמן."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "A fan on maximum pointed at loose papers for an hour would have scattered them; they are neatly stacked, so he came back (he is the only one with the key) or lied about the fan.",
+   "blindMatched": true,
+   "flawsFound": [
+    "The question never says the fan is running now, so a child cannot tell if it was ever on.",
+    "If he only got the fan wrong, nobody came back; with the fan seen running, papers stacked in front of it prove a recent visit."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 8,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 8,
+    "age": 8,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 116
+ },
+ {
+  "id": "M20-bc-coin",
+  "cat": "mystery",
+  "mech": "contradiction",
+  "level": 5,
+  "sticker": "🪙",
+  "family": "anachronism-label",
+  "source": "original",
+  "title": {
+   "pt": "A moeda antiquíssima",
+   "he": "המטבע העתיק"
+  },
+  "q": {
+   "pt": "Na feira, um senhor vende uma moeda «muito antiga». Nela está gravado: «Ano 200 antes de Cristo», ou seja, duzentos anos antes de Jesus nascer. Ele jura que a moeda foi feita nesse mesmo ano. Tu sabes logo que é falsa. Porquê?",
+   "he": "ביריד, מוכר אחד מציע מטבע עתיק מאוד. כתוב עליו: שנת מאתיים לפני הספירה, כלומר מאתיים שנה לפני השנה הראשונה של הספירה שלנו. הוא נשבע שהמטבע נעשה בדיוק באותה שנה. אתה יודע מיד שהוא מזויף. למה?"
+  },
+  "hints": [
+   {
+    "pt": "Imagina que és a pessoa que fez a moeda nesse ano.",
+    "he": "תדמיין שאתה האיש שעשה את המטבע באותה שנה."
+   },
+   {
+    "pt": "Nesse ano, alguém podia saber o que ia acontecer duzentos anos depois?",
+    "he": "באותה שנה, מישהו יכול היה לדעת מה יקרה בעוד מאתיים שנה?"
+   }
+  ],
+  "answer": {
+   "pt": "Nesse ano ninguém sabia que Jesus ia nascer duzentos anos depois, por isso ninguém escrevia «antes de Cristo».",
+   "he": "באותה שנה אף אחד לא ידע שהספירה שלנו תתחיל בעוד מאתיים שנה, אז אף אחד לא יכול היה לכתוב לפני הספירה."
+  },
+  "why": {
+   "pt": "A inscrição parece antiga e séria. Mas quem vivia nesse tempo não podia adivinhar o futuro. Só muito mais tarde as pessoas começaram a contar os anos assim. A moeda foi feita por alguém do nosso tempo.",
+   "he": "הכתובת נראית עתיקה ורצינית. אבל מי שחי אז לא יכול היה לנחש את העתיד. רק הרבה אחר כך התחילו לספור את השנים ככה. את המטבע עשה מישהו מהזמן שלנו."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "In 200 BC nobody knew Jesus would be born or that years would be counted that way, so no coin could say 'before Christ'.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hebrew q says the year was '200 years before they started counting like today', which is false: the count was invented centuries later, only its year one is 200 years later.",
+    "Hebrew answer repeats the error ('יתחילו לספור מחדש').",
+    "Famous traditional riddle; source should be 'traditional, adapted'."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 8,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 8,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 117
+ },
+ {
+  "id": "M23-wet-paint-bench",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 3,
+  "sticker": "🪑",
+  "family": "fresh-paint-timing",
+  "source": "original",
+  "title": {
+   "pt": "Tinta fresca",
+   "he": "צבע טרי"
+  },
+  "q": {
+   "pt": "O banco do parque era castanho. Hoje às três pintaram-no de verde e puseram um aviso: «Tinta fresca». Às quatro, desapareceu a caixa do dinheiro dos gelados, junto ao banco. O Rui diz: «Sentei-me no banco à uma e fui-me embora às duas.» Mas as calças dele têm riscas de tinta verde fresca. O que é que isto prova?",
+   "he": "בפארק, הספסל היה חום. היום בשלוש אחר הצהריים צבעו אותו בירוק ושמו שלט: צבע טרי. בארבע נעלמה קופת הכסף של עגלת הגלידה, שעמדה ליד הספסל. עומרי אומר: ישבתי על הספסל באחת והלכתי בשתיים. אבל על המכנסיים שלו יש פסים של צבע ירוק טרי. מה זה מוכיח?"
+  },
+  "hints": [
+   {
+    "pt": "De que cor era o banco à uma da tarde?",
+    "he": "באיזה צבע היה הספסל באחת בצהריים?"
+   },
+   {
+    "pt": "Quando é que o banco podia sujar umas calças de verde?",
+    "he": "ממתי הספסל יכול ללכלך מכנסיים בירוק?"
+   }
+  ],
+  "answer": {
+   "pt": "Que o Rui se sentou no banco depois das três, quando já estava pintado. Mentiu sobre a hora.",
+   "he": "שעומרי ישב על הספסל אחרי שלוש, כשהוא כבר היה צבוע. הוא שיקר לגבי השעה."
+  },
+  "why": {
+   "pt": "A tinta funciona como um relógio. Antes das três o banco era castanho e seco, e não sujava ninguém. Se as calças têm tinta verde fresca, o Rui sentou-se lá depois das três, muito mais perto da hora do desaparecimento.",
+   "he": "הצבע עובד כמו שעון. לפני שלוש הספסל היה חום ויבש, ולא לכלך אף אחד. אם על המכנסיים יש צבע ירוק טרי, עומרי ישב שם אחרי שלוש, הרבה יותר קרוב לזמן שהקופה נעלמה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "The bench was painted at three; green fresh paint on his trousers means he sat on it after three, so he lied about leaving at two and was near the cash box around the time of the theft.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Fourth 'physical trace dates the act' riddle in the batch (with M08, M35, M40); distinct physics, but watch the mix.",
+    "Strictly proves contact after three, not necessarily sitting; fine for the age."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 118
+ },
+ {
+  "id": "M24-receipt-map",
+  "cat": "mystery",
+  "mech": "contradiction",
+  "level": 3,
+  "sticker": "🗺️",
+  "family": "paper-newer-than-claim",
+  "source": "original",
+  "title": {
+   "pt": "O mapa do bisavô",
+   "he": "המפה של סבא רבא"
+  },
+  "q": {
+   "pt": "No sótão, o Afonso mostra-te um mapa do tesouro: «Foi o meu bisavô que o desenhou, há sessenta anos!» Viras o papel. Nas costas está impresso um talão do supermercado da vila, com a data do ano passado. O mapa pode ter sessenta anos?",
+   "he": "בעליית הגג, יואב מראה לך מפת אוצר: סבא רבא שלי צייר אותה לפני שישים שנה! אתה הופך את הדף. מאחור מודפסת קבלה מהסופרמרקט של השכונה, עם תאריך מהשנה שעברה. המפה יכולה להיות בת שישים?"
+  },
+  "hints": [
+   {
+    "pt": "Lê bem o que está nas costas do mapa.",
+    "he": "תקרא טוב מה כתוב מאחורי המפה."
+   },
+   {
+    "pt": "Pode alguém desenhar num papel que ainda não existe?",
+    "he": "אפשר לצייר על נייר שעוד לא קיים?"
+   }
+  ],
+  "answer": {
+   "pt": "Não. O mapa foi desenhado num talão impresso no ano passado, por isso é recente.",
+   "he": "לא. המפה צוירה על קבלה שהודפסה בשנה שעברה, אז היא חדשה."
+  },
+  "why": {
+   "pt": "Olhamos para o desenho e esquecemos o papel. Mas o talão só foi impresso no ano passado. Há sessenta anos aquele papel não existia, por isso ninguém podia desenhar nele. Alguém fez o mapa há pouco tempo.",
+   "he": "מסתכלים על הציור ושוכחים את הנייר. אבל הקבלה הודפסה רק בשנה שעברה. לפני שישים שנה הנייר הזה לא היה קיים, אז אף אחד לא יכול היה לצייר עליו. מישהו הכין את המפה ממש לא מזמן."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "No: the paper has a receipt printed on it from last year, so the paper itself is at most about a year old.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedant: could be a recent copy of a real old map; but the claim is that this paper was drawn by the great-grandfather 60 years ago, so it fails."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 119
+ },
+ {
+  "id": "M25-secret-hiding-place",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 3,
+  "sticker": "🥐",
+  "family": "different-secret-each",
+  "source": "original",
+  "title": {
+   "pt": "A receita secreta",
+   "he": "המתכון הסודי"
+  },
+  "q": {
+   "pt": "A padeira quer descobrir quem não guarda segredos. Diz a cada ajudante, em segredo, um esconderijo diferente para a receita: ao Tiago, dentro do relógio; à Inês, debaixo do terceiro azulejo do chão; ao Rui, no cesto do gato. Mas a receita está no bolso dela. De manhã, só o terceiro azulejo foi levantado. Quem deixou escapar o segredo?",
+   "he": "האופה רוצה לגלות מי לא שומר סודות. היא אומרת לכל עוזר בסוד מקום מחבוא אחר למתכון הסודי: לאיתי, בתוך השעון. לשירה, מתחת לאריח השלישי ברצפה. לדניאל, בסל של החתול. בעצם, המתכון בכיס שלה. בבוקר, רק האריח השלישי הורם. מי הסגיר את הסוד?"
+  },
+  "hints": [
+   {
+    "pt": "Cada ajudante ouviu um esconderijo diferente.",
+    "he": "כל עוזר שמע על מחבוא אחר."
+   },
+   {
+    "pt": "Quem procurou foi direto a um sítio muito estranho. Quem conhecia esse sítio?",
+    "he": "מי שחיפש הלך ישר למקום מוזר מאוד. מי הכיר את המקום הזה?"
+   }
+  ],
+  "answer": {
+   "pt": "A Inês. Só ela sabia do terceiro azulejo: ou procurou lá, ou contou a alguém.",
+   "he": "שירה. רק היא ידעה על האריח השלישי: או שהיא חיפשה שם, או שסיפרה למישהו."
+  },
+  "why": {
+   "pt": "Ninguém levanta um azulejo do chão por acaso. Quem procurou sabia exatamente onde ir, e esse sítio só tinha sido dito à Inês. Mesmo que não tenha sido ela a procurar, foi dela que o segredo saiu. Um segredo diferente para cada um: truque de detetive!",
+   "he": "אף אחד לא מרים אריח מהרצפה סתם. מי שחיפש ידע בדיוק לאן ללכת, ואת המקום הזה סיפרו רק לשירה. גם אם היא לא חיפשה בעצמה, הסוד יצא ממנה. סוד אחר לכל אחד: טריק של בלשים!"
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Inês: only she was told about the third tile.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Without 'em segredo', someone could have overheard the baker telling Inês, so Inês need not be the leak."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 120
+ },
+ {
+  "id": "M27-falling-balloon",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 2,
+  "sticker": "🎈",
+  "family": "helium-rises",
+  "source": "original",
+  "title": {
+   "pt": "O balão fugitivo",
+   "he": "הבלון שברח"
+  },
+  "q": {
+   "pt": "Na festa da aldeia, a Matilde compra um balão de hélio novinho, daqueles que puxam o fio para cima. Pede ao Rui que o segure. Pouco depois, o Rui volta sem ele: «Escapou-me da mão e caiu dentro do poço!» Porque é que não acreditas no Rui?",
+   "he": "ביריד של הכפר, תמר קונה בלון הליום חדש לגמרי, מהסוג שמושך את החוט למעלה. היא מבקשת מעידו להחזיק אותו. קצת אחר כך עידו חוזר בלי הבלון: הוא ברח לי מהיד ונפל לתוך הבאר! למה אתה לא מאמין לעידו?"
+  },
+  "hints": [
+   {
+    "pt": "O que faz um balão destes quando o largamos?",
+    "he": "מה בלון כזה עושה כשעוזבים אותו?"
+   },
+   {
+    "pt": "O balão puxava o fio para cima ou para baixo?",
+    "he": "הבלון משך את החוט למעלה או למטה?"
+   }
+  ],
+  "answer": {
+   "pt": "Um balão de hélio que escapa da mão sobe para o céu, não cai num poço.",
+   "he": "בלון הליום שבורח מהיד עף לשמיים, הוא לא נופל לבאר."
+  },
+  "why": {
+   "pt": "«Caiu» é o que dizemos quase sempre quando largamos uma coisa. Mas um balão de hélio faz o contrário: sobe. Se tivesse escapado, teria ido para o céu. O Rui inventou o poço.",
+   "he": "נפל זה מה שאומרים כמעט תמיד כשמשהו בורח מהיד. אבל בלון הליום עושה את ההפך: הוא עולה. אם הוא היה בורח, הוא היה עף לשמיים. עידו המציא את הבאר."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "A helium balloon rises; if it escaped it would fly up, not fall into the well.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedant: a popped balloon falls, but Rui says it slipped from his hand and fell, so no."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 6,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 121
+ },
+ {
+  "id": "M28-kite-wind",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 4,
+  "sticker": "🪁",
+  "family": "wind-direction",
+  "source": "original",
+  "title": {
+   "pt": "O papagaio perdido",
+   "he": "העפיפון האבוד"
+  },
+  "q": {
+   "pt": "Na praia, toda a tarde, as bandeiras estiveram esticadas na direção da vila, sem nunca mudar. O Tiago aparece sem o papagaio de papel que pediu emprestado: «O fio partiu-se e o vento levou-o para longe, por cima do mar!» Como sabes que ele não está a dizer a verdade?",
+   "he": "בחוף, כל אחר הצהריים, הדגלים היו מתוחים לכיוון העיר, ולא שינו כיוון אף פעם. יואב חוזר בלי העפיפון ששאל: החוט נקרע והרוח לקחה אותו רחוק, מעל הים! איך אתה יודע שהוא לא אומר אמת?"
+  },
+  "hints": [
+   {
+    "pt": "Para onde apontavam as bandeiras?",
+    "he": "לאן הצביעו הדגלים?"
+   },
+   {
+    "pt": "Um papagaio solto vai para onde o vento o empurra. Para que lado empurrava o vento?",
+    "he": "עפיפון משוחרר הולך לאן שהרוח דוחפת אותו. לאיזה כיוון הרוח דחפה?"
+   }
+  ],
+  "answer": {
+   "pt": "O vento soprava do mar para a vila. Um papagaio solto teria ido para o lado da vila, nunca para o mar.",
+   "he": "הרוח נשבה מהים לעיר. עפיפון משוחרר היה עף לכיוון העיר, אף פעם לא לים."
+  },
+  "why": {
+   "pt": "As bandeiras mostram para onde vai o vento, e o vento levava tudo para a vila. Um papagaio solto iria atrás dele, por cima das casas. Ir para o mar, contra o vento, é impossível.",
+   "he": "הדגלים מראים לאן הרוח הולכת, והרוח לקחה הכל לכיוון העיר. עפיפון משוחרר היה עף איתה, מעל הבתים. לעוף לים, נגד הרוח, זה בלתי אפשרי."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "The wind blew from the sea toward town all afternoon, so a loose kite would be carried inland, not out over the sea.",
+   "blindMatched": true,
+   "flawsFound": [
+    "'O vento vinha do mar' / 'הרוח נשבה מהים' gives away the deduction from the flags; level 4 is then too high.",
+    "Same 'carried against the flow' trick as M44; this is the better one."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 122
+ },
+ {
+  "id": "M29-three-nights",
+  "cat": "mystery",
+  "mech": "intervals",
+  "level": 3,
+  "sticker": "⛺",
+  "family": "count-nights",
+  "source": "original",
+  "title": {
+   "pt": "Três noites no acampamento",
+   "he": "שלושה לילות במחנה"
+  },
+  "q": {
+   "pt": "Desapareceu a bicicleta do clube. O Rui diz: «Não fui eu. Parti para o acampamento na segunda-feira de manhã, dormi lá três noites e voltei na quarta-feira de manhã.» Fazes as contas e descobres que esta história não pode ser verdade. Porquê?",
+   "he": "האופניים של המועדון נעלמו. דניאל אומר: זה לא אני. יצאתי למחנה ביום שני בבוקר, ישנתי שם שלושה לילות וחזרתי ביום רביעי בבוקר. אתה עושה חשבון ומגלה שהסיפור הזה לא יכול להיות נכון. למה?"
+  },
+  "hints": [
+   {
+    "pt": "Conta as noites, uma a uma.",
+    "he": "תספור את הלילות, אחד אחד."
+   },
+   {
+    "pt": "Que noites há entre segunda de manhã e quarta de manhã?",
+    "he": "אילו לילות יש בין שני בבוקר לרביעי בבוקר?"
+   }
+  ],
+  "answer": {
+   "pt": "Entre segunda de manhã e quarta de manhã só há duas noites, a de segunda e a de terça.",
+   "he": "בין שני בבוקר לרביעי בבוקר יש רק שני לילות: של שני ושל שלישי."
+  },
+  "why": {
+   "pt": "Ouvimos «segunda, quarta» e parece que cabem três de tudo. Mas as noites são só a de segunda para terça e a de terça para quarta. Para dormir três noites, teria de voltar na quinta. Uma parte da história é falsa.",
+   "he": "שומעים שני ורביעי, ונדמה שיש שם שלושה מכל דבר. אבל יש רק לילה משני לשלישי ולילה משלישי לרביעי. כדי לישון שלושה לילות הוא היה צריך לחזור ביום חמישי. חלק מהסיפור לא נכון."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Monday morning to Wednesday morning is only two nights (Monday and Tuesday), not three.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 123
+ },
+ {
+  "id": "M33-wrong-window",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 3,
+  "sticker": "🚲",
+  "family": "impossible-view",
+  "source": "original",
+  "title": {
+   "pt": "A testemunha da janela",
+   "he": "העד מהחלון"
+  },
+  "q": {
+   "pt": "As janelas da sala dão todas para o campo de futebol, atrás da escola. O parque das bicicletas fica do outro lado do edifício, junto à rua. Durante a aula, desapareceu a bicicleta da Inês. O Tiago diz: «Eu vi tudo pela janela da sala! Um rapaz de casaco azul tirou-a do parque.» Porque é que isto não pode ser?",
+   "he": "כל החלונות בכיתה פונים למגרש הכדורגל, מאחורי בית הספר. חניית האופניים נמצאת בצד השני של הבניין, ליד הרחוב. בזמן השיעור, האופניים של נועה נעלמו. איתי אומר: ראיתי הכל מהחלון של הכיתה! ילד עם מעיל כחול לקח אותם מהחניה. למה זה לא יכול להיות?"
+  },
+  "hints": [
+   {
+    "pt": "Imagina a escola vista de cima. Onde ficam as janelas e onde ficam as bicicletas?",
+    "he": "תדמיין את בית הספר מלמעלה. איפה החלונות ואיפה האופניים?"
+   },
+   {
+    "pt": "O que se vê das janelas da sala?",
+    "he": "מה רואים מהחלונות של הכיתה?"
+   }
+  ],
+  "answer": {
+   "pt": "Das janelas da sala só se vê o campo de futebol. O parque das bicicletas está do outro lado do edifício.",
+   "he": "מהחלונות של הכיתה רואים רק את מגרש הכדורגל. חניית האופניים בצד השני של הבניין."
+  },
+  "why": {
+   "pt": "Uma testemunha com pormenores, como o casaco azul, parece muito segura. Mas as paredes não são transparentes: do sítio onde o Tiago diz que estava, as bicicletas não se veem. A descrição foi inventada.",
+   "he": "עד עם פרטים, כמו מעיל כחול, נשמע בטוח. אבל הקירות לא שקופים: מהמקום שאיתי אומר שהיה בו, אי אפשר לראות את האופניים. הוא המציא את התיאור."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "The classroom windows face the football field; the bike park is on the other side of the building, so he could not see it from the classroom window.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Alternative: the thief could ride the bike across the football field afterward, so 'vi tudo' might be partly possible.",
+    "Same trick family as M09 (rejected)."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 8,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 8,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 124
+ },
+ {
+  "id": "M35-chalk-after-rain",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "🖍️",
+  "family": "chalk-rain-timing",
+  "source": "original",
+  "title": {
+   "pt": "O foguetão de giz",
+   "he": "הטיל מגיר"
+  },
+  "q": {
+   "pt": "O concurso de desenho no recreio acabava na segunda-feira à tarde. A Matilde diz: «Fiz o meu foguetão a giz na segunda à tarde, a tempo!» Choveu muito toda a noite de segunda para terça, e o recreio não tem telhado. Na terça de manhã, o foguetão está perfeito, sem um borrão. Porque é que não acreditas nela?",
+   "he": "תחרות הציור בחצר הסתיימה ביום שני אחר הצהריים. תמר אומרת: ציירתי את הטיל שלי בגיר ביום שני אחר הצהריים, בזמן! כל הלילה, משני לשלישי, ירד גשם חזק, ולחצר אין גג. ביום שלישי בבוקר, הטיל מושלם, בלי שום מריחה. למה אתה לא מאמין לה?"
+  },
+  "hints": [
+   {
+    "pt": "O que aconteceu ao recreio durante a noite?",
+    "he": "מה קרה בחצר בלילה?"
+   },
+   {
+    "pt": "O que faz a chuva forte a um desenho de giz?",
+    "he": "מה גשם חזק עושה לציור בגיר?"
+   }
+  ],
+  "answer": {
+   "pt": "A chuva forte teria apagado o giz. O desenho foi feito depois da chuva, na terça de manhã.",
+   "he": "הגשם החזק היה מוחק את הגיר. הציור צויר אחרי הגשם, ביום שלישי בבוקר."
+  },
+  "why": {
+   "pt": "Um desenho bonito não parece pista nenhuma. Mas o giz desfaz-se com a água, e choveu a noite toda. Se o foguetão está perfeito, foi desenhado depois de a chuva parar, já fora do prazo.",
+   "he": "ציור יפה לא נראה כמו רמז. אבל גיר נמחק במים, והגשם ירד כל הלילה. אם הטיל מושלם, הוא צויר אחרי שהגשם הפסיק, כשהתחרות כבר נגמרה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Heavy rain all night would have washed chalk away; a perfect drawing Tuesday morning means it was drawn after the rain, i.e. Tuesday, too late.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hebrew adds 'עם צבעים חזקים', which is not in the Portuguese.",
+    "Pedant: she could have drawn it Monday, seen it washed away and redrawn it Tuesday; acceptable since the drawing on show was made late."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 125
+ },
+ {
+  "id": "M36-bus-trip",
+  "cat": "mystery",
+  "mech": "intervals",
+  "level": 3,
+  "sticker": "🚌",
+  "family": "time-does-not-fit",
+  "source": "original",
+  "title": {
+   "pt": "Uma ida rápida à praia",
+   "he": "קפיצה קטנה לחוף"
+  },
+  "q": {
+   "pt": "Da aldeia à praia só se vai de autocarro, e a viagem demora quarenta minutos para cada lado. O Rui diz: «Apanhei o autocarro às duas, estive meia hora na praia e às três já estava de volta à aldeia.» Faz as contas: é possível?",
+   "he": "מהכפר לחוף אפשר להגיע רק באוטובוס, והנסיעה לוקחת ארבעים דקות לכל כיוון. איתי אומר: עליתי לאוטובוס בשתיים, הייתי חצי שעה בחוף, ובשלוש כבר חזרתי לכפר. תעשה חשבון: זה אפשרי?"
+  },
+  "hints": [
+   {
+    "pt": "Soma todo o tempo que o Rui diz que gastou.",
+    "he": "תחבר את כל הזמן שאיתי אומר שהוא היה בדרך ובחוף."
+   },
+   {
+    "pt": "Ida e volta, quanto tempo dá? E ainda falta a meia hora na praia.",
+    "he": "הלוך וחזור, כמה זמן זה? ועוד חצי שעה בחוף."
+   }
+  ],
+  "answer": {
+   "pt": "Não. Só a ida e a volta demoram oitenta minutos, mais do que uma hora, e ainda há a meia hora na praia.",
+   "he": "לא. רק הנסיעה הלוך וחזור לוקחת שמונים דקות, יותר משעה, ועוד חצי שעה בחוף."
+  },
+  "why": {
+   "pt": "Das duas às três é uma hora. Mas quarenta mais quarenta são oitenta minutos, e com a praia são quase duas horas. A conta não fecha: o Rui nunca podia estar de volta às três.",
+   "he": "משתיים עד שלוש זו שעה אחת. אבל ארבעים ועוד ארבעים זה שמונים דקות, ועם החוף זה כמעט שעתיים. החשבון לא מסתדר: איתי לא יכול היה לחזור בשלוש."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "No: 40 + 30 + 40 = 110 minutes, so the earliest return is 3:50, not 3:00.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 126
+ },
+ {
+  "id": "M37-footprint-on-track",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 4,
+  "sticker": "🌳",
+  "family": "which-track-on-top",
+  "source": "original",
+  "title": {
+   "pt": "O cruzamento na lama",
+   "he": "ההצטלבות בבוץ"
+  },
+  "q": {
+   "pt": "No caminho de lama da floresta, o rasto da bicicleta da Inês e as pegadas das botas do Tiago cruzam-se num ponto. Ali, a pegada do Tiago está por cima do rasto da bicicleta e corta-o. O Tiago diz: «Só passei aqui uma vez, muito antes de a Inês passar de bicicleta.» Como sabes que não é verdade?",
+   "he": "בשביל הבוץ ביער, הסימן של האופניים של נועה והעקבות של המגפיים של עומרי נחתכים בנקודה אחת. שם, העקבה של עומרי נמצאת מעל הסימן של האופניים וחותכת אותו. עומרי אומר: עברתי פה רק פעם אחת, הרבה לפני שנועה עברה באופניים. איך אתה יודע שזה לא נכון?"
+  },
+  "hints": [
+   {
+    "pt": "Olha para o sítio onde as marcas se cruzam. Qual está por cima?",
+    "he": "תסתכל על המקום שבו הסימנים נחתכים. מי מהם למעלה?"
+   },
+   {
+    "pt": "Quando duas marcas se cruzam na lama, qual foi feita por último?",
+    "he": "כששני סימנים נחתכים בבוץ, איזה מהם נעשה אחרון?"
+   }
+  ],
+  "answer": {
+   "pt": "A marca que fica por cima foi feita depois. A pegada está por cima do rasto, por isso o Tiago passou depois da Inês.",
+   "he": "הסימן שלמעלה נעשה אחרון. העקבה מעל סימן האופניים, אז עומרי עבר אחרי נועה."
+  },
+  "why": {
+   "pt": "Na lama, cada marca nova apaga um bocadinho da antiga. Se o Tiago tivesse passado primeiro, a roda da bicicleta teria passado por cima da pegada dele. Foi ao contrário: ele passou depois.",
+   "he": "בבוץ, כל סימן חדש מוחק קצת את הסימן הישן. אם עומרי היה עובר ראשון, הגלגל של האופניים היה עובר מעל העקבה שלו. קרה ההפך: הוא עבר אחריה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "His bootprint is on top of the bike track and cuts it, so he stepped there after the bike passed, not before.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Print on top proves Tiago passed after Inês, not that he never passed before; 'passei aqui primeiro' could still be true if he passed twice."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 127
+ },
+ {
+  "id": "M38-toddler-note",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 1,
+  "sticker": "📝",
+  "family": "toddler-cannot-write",
+  "source": "original",
+  "title": {
+   "pt": "A confissão no frigorífico",
+   "he": "הווידוי על המקרר"
+  },
+  "q": {
+   "pt": "No frigorífico aparece um bilhete com letra bonita e certinha: «Fui eu que comi as bolachas todas. Assinado: Tomás.» O Tomás é o primo mais pequeno e tem dois anos. Foi mesmo o Tomás que escreveu o bilhete?",
+   "he": "על המקרר מופיע פתק בכתב יד יפה ומסודר: אני אכלתי את כל העוגיות. חתום: אלון. אלון הוא בן הדוד הכי קטן, והוא בן שנתיים. האם באמת אלון כתב את הפתק?"
+  },
+  "hints": [
+   {
+    "pt": "Pensa no que sabe fazer um menino de dois anos.",
+    "he": "תחשוב מה ילד בן שנתיים יודע לעשות."
+   },
+   {
+    "pt": "Um menino de dois anos já sabe escrever com letra certinha?",
+    "he": "ילד בן שנתיים כבר יודע לכתוב בכתב יד מסודר?"
+   }
+  ],
+  "answer": {
+   "pt": "Não. Um menino de dois anos ainda não sabe escrever. Alguém escreveu o bilhete para culpar o Tomás.",
+   "he": "לא. ילד בן שנתיים עוד לא יודע לכתוב. מישהו כתב את הפתק כדי להאשים את אלון."
+  },
+  "why": {
+   "pt": "Uma confissão assinada parece a prova perfeita. Mas o «autor» nem sabe segurar bem num lápis. Quem escreveu o bilhete queria culpar o mais pequeno, e assim acabou por se denunciar a si próprio.",
+   "he": "וידוי חתום נראה כמו הוכחה מושלמת. אבל הכותב בכלל לא יודע להחזיק עיפרון כמו שצריך. מי שכתב את הפתק רצה להאשים את הקטן, ובעצם הסגיר את עצמו."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "No: a two-year-old cannot write neat letters (or write at all); someone else wrote it, probably to frame him.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 6,
+    "clarity": 10,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 128
+ },
+ {
+  "id": "M39-ceiling-drip",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 2,
+  "sticker": "💧",
+  "family": "water-falls-down",
+  "source": "original",
+  "title": {
+   "pt": "Pingos do teto",
+   "he": "טיפות מהתקרה"
+  },
+  "q": {
+   "pt": "Está a pingar água do teto da cozinha. A casa tem duas casas de banho: a do Rui, no andar de cima, mesmo por cima da cozinha, e a da Leonor, no rés-do-chão, ao lado da cozinha. Não chove há semanas. O Rui diz: «É a torneira da casa de banho da Leonor!» Ele tem razão?",
+   "he": "מהתקרה של המטבח מטפטפים מים. בבית יש שני חדרי אמבטיה: של איתי, בקומה העליונה, בדיוק מעל המטבח, ושל מאיה, בקומת הקרקע, ליד המטבח. כבר שבועות לא ירד גשם. איתי אומר: זה הברז בחדר האמבטיה של מאיה! הוא צודק?"
+  },
+  "hints": [
+   {
+    "pt": "De onde vem a água que pinga do teto?",
+    "he": "מאיפה מגיעים מים שמטפטפים מהתקרה?"
+   },
+   {
+    "pt": "A água corre para cima ou para baixo? E o que fica por cima da cozinha?",
+    "he": "מים זורמים למעלה או למטה? ומה נמצא מעל המטבח?"
+   }
+  ],
+  "answer": {
+   "pt": "Não. A água que pinga do teto vem de cima, e a casa de banho da Leonor fica ao lado, no mesmo andar.",
+   "he": "לא. מים שמטפטפים מהתקרה באים מלמעלה, וחדר האמבטיה של מאיה נמצא ליד, באותה קומה."
+  },
+  "why": {
+   "pt": "A casa de banho da Leonor fica ao lado, no mesmo andar: se transbordasse, a água espalhava-se pelo chão, não caía do teto. Água que pinga do teto vem de cima. O mais certo é o problema estar na casa de banho do próprio Rui!",
+   "he": "חדר האמבטיה של מאיה נמצא ליד, באותה קומה: אם הוא היה מוצף, המים היו מתפזרים על הרצפה, לא נופלים מהתקרה. מים שמטפטפים מהתקרה באים מלמעלה. כנראה שהבעיה דווקא בחדר האמבטיה של איתי עצמו!"
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "No: water from the ceiling must come from above; Leonor's bathroom is on the ground floor beside the kitchen, while Rui's is directly above, so it is almost certainly Rui's bathroom.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Answer and why say it is Rui's bathroom, but a ceiling leak could be a pipe; only 'not Leonor's tap' is proven."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 129
+ },
+ {
+  "id": "M40-dust-rectangle",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "🎶",
+  "family": "dust-mark",
+  "source": "original",
+  "title": {
+   "pt": "O retângulo limpo",
+   "he": "המלבן הנקי"
+  },
+  "q": {
+   "pt": "A caixa de música do avô desapareceu. O Afonso diz: «Já não está aí desde o Natal, há meses!» A prateleira está coberta por uma camada grossa de pó, menos num retângulo limpinho, com o tamanho exato da caixa. Porque é que o Afonso não está a dizer a verdade?",
+   "he": "תיבת הנגינה של סבא נעלמה. דניאל אומר: היא לא שם כבר מחנוכה, כבר חודשים! המדף מכוסה בשכבה עבה של אבק, חוץ ממלבן נקי לגמרי, בדיוק בגודל של התיבה. למה דניאל לא אומר את האמת?"
+  },
+  "hints": [
+   {
+    "pt": "Porque é que aquele retângulo não tem pó?",
+    "he": "למה אין אבק במלבן הזה?"
+   },
+   {
+    "pt": "Se a caixa tivesse saído há meses, o que teria caído naquele sítio desde então?",
+    "he": "אם התיבה הייתה נעלמת לפני חודשים, מה היה נופל על המקום הזה מאז?"
+   }
+  ],
+  "answer": {
+   "pt": "Se a caixa tivesse saído há meses, o pó teria coberto aquele sítio. A caixa esteve lá até há muito pouco tempo.",
+   "he": "אם התיבה הייתה נעלמת לפני חודשים, האבק היה מכסה גם את המקום הזה. התיבה עמדה שם עד ממש לא מזמן."
+  },
+  "why": {
+   "pt": "O pó vai caindo devagar em tudo o que está à mostra. Debaixo da caixa ficou limpo porque ela o tapava. Se o retângulo ainda está limpo, a caixa saiu dali há muito pouco tempo, não há meses.",
+   "he": "אבק יורד לאט על כל מה שחשוף. מתחת לתיבה נשאר נקי כי היא כיסתה את המקום. אם המלבן עדיין נקי, התיבה נלקחה משם ממש לא מזמן, ולא לפני חודשים."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Thick dust everywhere but a clean rectangle the box's size means the box was there until very recently; if it had been gone since Christmas, dust would have covered that spot too.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedant: something else of the same size could have stood there; negligible."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 130
+ },
+ {
+  "id": "M41-train-ticket",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 3,
+  "sticker": "🎫",
+  "family": "timestamped-ticket",
+  "source": "original",
+  "title": {
+   "pt": "O bilhete picado",
+   "he": "הכרטיס שנבדק"
+  },
+  "q": {
+   "pt": "No comboio, desapareceu uma mala às dez e meia. Um passageiro diz: «Não fui eu, saí do comboio às nove e meia.» O revisor só pica bilhetes dentro do comboio, e a máquina dele imprime a hora em cada bilhete. No bilhete deste passageiro está impresso: dez e um quarto. O que descobres?",
+   "he": "ברכבת נעלם תיק בעשר וחצי. נוסע אחד אומר: זה לא אני, ירדתי מהרכבת בתשע וחצי. הכרטיסן בודק כרטיסים רק בתוך הרכבת, והמכונה שלו מדפיסה את השעה על כל כרטיס. על הכרטיס של הנוסע הזה מודפס: עשר ורבע. מה גילית?"
+  },
+  "hints": [
+   {
+    "pt": "Onde é que o revisor pica os bilhetes?",
+    "he": "איפה הכרטיסן בודק את הכרטיסים?"
+   },
+   {
+    "pt": "Onde estava o passageiro às dez e um quarto?",
+    "he": "איפה היה הנוסע בעשר ורבע?"
+   }
+  ],
+  "answer": {
+   "pt": "Às dez e um quarto ele ainda estava no comboio, por isso não saiu às nove e meia.",
+   "he": "בעשר ורבע הוא עוד היה ברכבת, אז הוא לא ירד בתשע וחצי."
+  },
+  "why": {
+   "pt": "O bilhete parece só um papel sem importância. Mas tem a hora impressa, e só podia ser picado dentro do comboio. Às dez e um quarto, o passageiro ainda lá estava, quarenta e cinco minutos depois da hora em que diz ter saído.",
+   "he": "כרטיס נראה כמו פיסת נייר לא חשובה. אבל מודפסת עליו השעה, ובודקים אותו רק בתוך הרכבת. בעשר ורבע הנוסע עוד היה שם, ארבעים וחמש דקות אחרי השעה שבה הוא אומר שירד."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "His ticket was punched on the train at 10:15, so he was still on the train after 9:30; he lied and was aboard close to the 10:30 theft.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedant: he might have re-boarded later; his 9:30 alibi fails either way."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 131
+ },
+ {
+  "id": "M42-weather-alibi",
+  "cat": "mystery",
+  "mech": "contradiction",
+  "level": 2,
+  "sticker": "🌦️",
+  "family": "alibis-do-not-match",
+  "source": "original",
+  "title": {
+   "pt": "Uma tarde, dois tempos",
+   "he": "אחר צהריים אחד, שני מזגי אוויר"
+  },
+  "q": {
+   "pt": "O Rui e o Tiago dizem que passaram a tarde de ontem juntos, a brincar no jardim do Tiago. Perguntas a cada um em separado. O Rui: «Choveu a tarde inteira, sem parar.» O Tiago: «Esteve sol a tarde toda, nem uma gota de chuva.» O que concluis?",
+   "he": "יואב ואיתי אומרים שבילו אתמול את כל אחר הצהריים ביחד, ושיחקו בגינה של איתי. אתה שואל כל אחד מהם בנפרד. יואב: ירד גשם כל אחר הצהריים, בלי הפסקה. איתי: היה שמש כל אחר הצהריים, אפילו לא טיפה של גשם. מה אתה מסיק?"
+  },
+  "hints": [
+   {
+    "pt": "Se estavam no mesmo jardim, à mesma hora, como era o tempo para cada um?",
+    "he": "אם הם היו באותה גינה, באותה שעה, איזה מזג אוויר היה לכל אחד?"
+   },
+   {
+    "pt": "Podem duas pessoas no mesmo sítio ter uma tarde de chuva e outra de sol?",
+    "he": "יכול להיות שבאותו מקום אחד קיבל גשם ואחד קיבל שמש?"
+   }
+  ],
+  "answer": {
+   "pt": "Não podem estar os dois a dizer a verdade. Pelo menos um mente, por isso o álibi de estarem juntos não vale.",
+   "he": "הם לא יכולים להגיד שניהם אמת. לפחות אחד משקר, אז האליבי שהם היו ביחד לא שווה כלום."
+  },
+  "why": {
+   "pt": "Uma história contada por dois parece duas vezes mais verdadeira. Mas quem esteve mesmo junto lembra-se do mesmo tempo. Chuva sem parar e sol sem uma gota não cabem na mesma tarde, no mesmo jardim.",
+   "he": "סיפור ששניים מספרים נשמע אמין פי שניים. אבל מי שבאמת היה ביחד זוכר את אותו מזג אוויר. גשם בלי הפסקה ושמש בלי טיפה לא יכולים להיות באותו אחר צהריים, באותה גינה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "They cannot both be right about the same afternoon in the same garden, so at least one is lying; their shared alibi is false and they probably were not together.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Answer says 'they were not together', which is not proven; only 'at least one is lying' is."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 132
+ },
+ {
+  "id": "M43-six-shoes",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 2,
+  "sticker": "👟",
+  "family": "count-feet",
+  "source": "original",
+  "title": {
+   "pt": "Sapatos debaixo da porta",
+   "he": "נעליים מתחת לדלת"
+  },
+  "q": {
+   "pt": "No intervalo, a sala de aula devia estar vazia. O contínuo passa pela porta fechada e, pela frincha de baixo, vê seis sapatos a andar de um lado para o outro. Mais tarde, o Rui e a Inês dizem: «Estávamos só nós os dois na sala.» Como sabes que isso não é verdade?",
+   "he": "בהפסקה הכיתה הייתה אמורה להיות ריקה. השרת עובר ליד הדלת הסגורה, ודרך הרווח שמתחת לדלת הוא רואה שש נעליים הולכות הלוך ושוב. אחר כך עומרי ונועה אומרים: היינו רק שנינו בכיתה. איך אתה יודע שזה לא נכון?"
+  },
+  "hints": [
+   {
+    "pt": "Conta os sapatos que o contínuo viu.",
+    "he": "תספור את הנעליים שהשרת ראה."
+   },
+   {
+    "pt": "Quantos sapatos usa cada pessoa?",
+    "he": "כמה נעליים נועל כל אחד?"
+   }
+  ],
+  "answer": {
+   "pt": "Seis sapatos a andar são três pessoas. Havia mais alguém na sala.",
+   "he": "שש נעליים שהולכות הן שלושה אנשים. היה עוד מישהו בכיתה."
+  },
+  "why": {
+   "pt": "Duas pessoas têm quatro pés, não seis. Os dois amigos estão a esconder alguém. Agora a pergunta do detetive é: quem era o terceiro?",
+   "he": "לשני אנשים יש ארבע רגליים, לא שש. שני החברים מסתירים מישהו. עכשיו השאלה של הבלש היא: מי היה השלישי?"
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Six shoes walking means three people (two shoes each), so there was at least one more person than Rui and Inês.",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 7,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 133
+ },
+ {
+  "id": "M45-handprint-outside",
+  "cat": "mystery",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "🖐️",
+  "family": "which-side-of-glass",
+  "source": "original",
+  "title": {
+   "pt": "A mãozinha de lama",
+   "he": "היד הקטנה מבוץ"
+  },
+  "q": {
+   "pt": "A avó lavou as janelas de manhã. À tarde, há uma mãozinha de lama no vidro da janela do jardim. Ninguém de fora entrou no jardim. O Rui, o único miúdo em casa, diz: «Não saí. Só encostei a mão ao vidro, cá dentro.» A avó limpa por dentro: a marca fica. Limpa por fora: desaparece. O que descobriste?",
+   "he": "סבתא שטפה את החלונות בבוקר. אחר הצהריים יש על החלון של הגינה סימן של יד קטנה מבוץ. אף אחד מבחוץ לא נכנס לגינה. יואב, הילד היחיד בבית, אומר: לא יצאתי. רק נגעתי בזכוכית מבפנים. סבתא מנגבת מבפנים: הסימן נשאר. מנגבת מבחוץ: הסימן נעלם. מה גילית?"
+  },
+  "hints": [
+   {
+    "pt": "Um vidro tem dois lados. De que lado estava a marca?",
+    "he": "לזכוכית יש שני צדדים. באיזה צד היה הסימן?"
+   },
+   {
+    "pt": "Para deixar uma marca por fora, onde tinha de estar a mão?",
+    "he": "כדי להשאיר סימן בצד החיצוני, איפה היד הייתה צריכה להיות?"
+   }
+  ],
+  "answer": {
+   "pt": "A marca estava do lado de fora do vidro, por isso o Rui esteve lá fora, no jardim.",
+   "he": "הסימן היה בצד החיצוני של הזכוכית, אז יואב היה בחוץ, בגינה."
+  },
+  "why": {
+   "pt": "Uma marca num vidro parece igual dos dois lados. Mas só sai quando se limpa o lado certo. Saiu por fora, por isso a mão tocou por fora. O único miúdo em casa era o Rui: ele foi brincar para a lama.",
+   "he": "סימן על זכוכית נראה אותו דבר משני הצדדים. אבל הוא יורד רק כשמנגבים את הצד הנכון. הוא ירד מבחוץ, אז היד נגעה מבחוץ. הילד היחיד בבית היה יואב: הוא יצא לשחק בבוץ."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "The mark is on the outside of the glass, so the hand touched it from the garden side; Rui's 'I only touched it from inside' is false, he did go out.",
+   "blindMatched": true,
+   "flawsFound": [
+    "'O único miúdo em casa' does not exclude a neighbour's child in the garden; the mark proves the hand was outside, not that it was Rui's."
+   ],
+   "scores": {
+    "validity": 8,
+    "fairness": 8,
+    "surprise": 8,
+    "originality": 8,
+    "clarity": 8,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 134
+ },
+ {
+  "id": "M47-missing-puzzle-piece",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 2,
+  "sticker": "🧩",
+  "family": "missing-piece",
+  "source": "original",
+  "title": {
+   "pt": "O puzzle completo",
+   "he": "הפאזל השלם"
+  },
+  "q": {
+   "pt": "A Inês levou uma peça do puzzle de cem peças para a escola, para mostrar às amigas, e só voltou à noite. A peça esteve no bolso dela o dia todo. À noite, o Rui diz: «Hoje à tarde fiz o puzzle inteiro, as cem peças todas, e depois desmanchei-o.» O que está errado?",
+   "he": "נועה לקחה חלק אחד מהפאזל של מאה חלקים לבית הספר, כדי להראות לחברות, וחזרה רק בערב. החלק היה בכיס שלה כל היום. בערב דניאל אומר: היום אחר הצהריים הרכבתי את כל הפאזל, את כל מאה החלקים, ואחר כך פירקתי אותו. מה לא בסדר?"
+  },
+  "hints": [
+   {
+    "pt": "Onde estavam as cem peças à tarde?",
+    "he": "איפה היו כל מאה החלקים אחר הצהריים?"
+   },
+   {
+    "pt": "Quantas peças havia em casa enquanto a Inês estava na escola?",
+    "he": "כמה חלקים היו בבית כשנועה הייתה בבית הספר?"
+   }
+  ],
+  "answer": {
+   "pt": "Faltava uma peça, que estava no bolso da Inês. Ninguém podia completar o puzzle.",
+   "he": "חסר חלק אחד, שהיה בכיס של נועה. אף אחד לא יכול היה להשלים את הפאזל."
+  },
+  "why": {
+   "pt": "O Rui ainda desmanchou o puzzle para não haver provas! Mas em casa só havia noventa e nove peças. Um puzzle a que falta uma peça nunca fica inteiro.",
+   "he": "דניאל אפילו פירק את הפאזל כדי שלא יהיו הוכחות! אבל בבית היו רק תשעים ותשעה חלקים. פאזל שחסר בו חלק אף פעם לא נהיה שלם."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "One piece was in Inês's pocket at school all day, so the puzzle could not be completed with all 100 pieces that afternoon.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedant: a second copy of the puzzle; negligible."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 135
+ },
+ {
+  "id": "M48-visitor-book",
+  "cat": "mystery",
+  "mech": "use-given-info",
+  "level": 3,
+  "sticker": "🖋️",
+  "family": "order-in-list",
+  "source": "original",
+  "title": {
+   "pt": "O livro de visitas",
+   "he": "ספר המבקרים"
+  },
+  "q": {
+   "pt": "No museu, cada visitante assina o livro de visitas à entrada, na linha a seguir à anterior. A Inês viu o gato de bronze durante a visita dela, e depois ele desapareceu. O Rui diz: «Eu visitei o museu antes da Inês.» No livro, a Inês assinou na linha cinco e o Rui na linha seis. O que descobres?",
+   "he": "במוזיאון, כל מבקר חותם בספר המבקרים בכניסה, בשורה שאחרי הקודמת. נועה ראתה את חתול הארד בזמן הביקור שלה, ואחר כך הוא נעלם. איתי אומר: ביקרתי במוזיאון לפני נועה. בספר, נועה חתמה בשורה חמש ואיתי בשורה שש. מה גילית?"
+  },
+  "hints": [
+   {
+    "pt": "Como é que o livro mostra quem chegou primeiro?",
+    "he": "איך הספר מראה מי הגיע קודם?"
+   },
+   {
+    "pt": "Quem assina na linha seis chegou antes ou depois de quem assina na linha cinco?",
+    "he": "מי שחותם בשורה שש הגיע לפני או אחרי מי שחתם בשורה חמש?"
+   }
+  ],
+  "answer": {
+   "pt": "O Rui assinou depois da Inês, por isso visitou o museu depois dela. Mentiu.",
+   "he": "איתי חתם אחרי נועה, אז הוא ביקר במוזיאון אחריה. הוא שיקר."
+  },
+  "why": {
+   "pt": "O livro funciona como uma fila: cada nome vem a seguir ao anterior. O Rui queria parecer inocente dizendo que veio antes, quando o gato ainda lá estava. Mas a linha seis vem depois da cinco.",
+   "he": "הספר עובד כמו תור: כל שם בא אחרי הקודם. איתי רצה להיראות חף מפשע ואמר שהגיע קודם, כשהחתול עוד היה שם. אבל שורה שש באה אחרי שורה חמש."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Rui signed after Inês (line 6 after 5), so he visited after her - after she saw the cat - which contradicts his claim and puts him there when it could have disappeared.",
+   "blindMatched": true,
+   "flawsFound": [
+    "Not stated when visitors sign: Rui could have arrived first and signed on the way out, after Inês.",
+    "Hebrew 'חתול הנחושת' (copper) does not match 'bronze' ('ארד')."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 8,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 8,
+    "age": 8,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": false,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 136
+ }
+]

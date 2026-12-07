@@ -126,5 +126,181 @@
    "pt 'cada um com coisas diferentes à sua volta' is vague; the picture just has a dark-to-light background."
   ],
   "note": "Same 'looks different, actually equal' trick as V06; if a brightness illusion is wanted instead of V06, this one could replace it."
+ },
+ {
+  "id": "G07-three-coins-one-weighing",
+  "batch": "D",
+  "why": [
+   "Same family and core insight as G06 (balance has three outcomes; the item left out is tested too). Duplicate trick."
+  ],
+  "note": "Duplicate trick of G06 (the left-out item is also tested); G06 is the richer version."
+ },
+ {
+  "id": "G12-sawing-the-log",
+  "batch": "D",
+  "why": [
+   "Same family and core trick as G02 and G24 (count the gaps, not the items). Duplicate."
+  ],
+  "note": "Duplicate count-the-gaps trick of G02 (cuts vs pieces); G02 kept."
+ },
+ {
+  "id": "G14-sum-equals-product",
+  "batch": "D",
+  "why": [
+   "The first triple a child tries (1, 2, 3) is the answer; no false assumption to overcome, low surprise.",
+   "Hint 2's justification ('multiplying by 1 grows nothing') is hand-wavy."
+  ],
+  "note": "Far too obvious: the first three numbers anyone tries are the answer; no trick."
+ },
+ {
+  "id": "G17-leap-day-birthdays",
+  "batch": "D",
+  "why": [
+   "The question explicitly says 'after the day she was born ... counting that day', so the stated trap (counting 2012) is already defused; what remains is listing 2016, 2020, 2024.",
+   "Long, fiddly wording for a 9 year old; low surprise.",
+   "he 'עד היום שבו היא חגגה 12' (celebrated) is not the same as pt 'fez 12 anos' (turned 12); a party can be on another day."
+  ],
+  "note": "No real trick: the wording itself defuses the trap, leaving a listing exercise."
+ },
+ {
+  "id": "G22-day-after-tomorrow",
+  "batch": "D",
+  "why": [
+   "No trick: just stepping days forward; the 'why' itself only says it is easy to lose track. Low surprise and satisfaction (drill)."
+  ],
+  "note": "A vocabulary/tracking drill with no false assumption or aha."
+ },
+ {
+  "id": "G24-stairs-to-sixth-floor",
+  "batch": "D",
+  "why": [
+   "Same family and core trick as G02 and G12. Duplicate.",
+   "pt hint/why use 'lanços': in Portugal there are often two flights (lanços) per floor, so '2 lanços from 1st to 3rd' is factually shaky."
+  ],
+  "note": "Duplicate count-the-gaps trick of G02; G02 kept."
+ },
+ {
+  "id": "G29-twice-as-old",
+  "batch": "D",
+  "why": [
+   "Essentially an equation (x+2 = 2(x-5)) solved by trial; the brief forbids drills.",
+   "Overlaps the age-gap theme of G13 (the 7-year span equals the earlier age)."
+  ],
+  "note": "An algebra word problem with weak aha; drill-like and close to G13's age-gap theme."
+ },
+ {
+  "id": "G36-everyone-has-brother-and-sister",
+  "batch": "D",
+  "why": [
+   "Core insight identical to G20 (hint 1 of both is 'nobody counts themselves / is their own brother'). Duplicate trick under a different family slug."
+  ],
+  "note": "Duplicate trick of G20 (nobody is their own sibling); G20 kept."
+ },
+ {
+  "id": "M02-frozen-ice-cream",
+  "batch": "C",
+  "why": [
+   "Far too obvious: three hours in the August sun with an ice cream needs no thinking.",
+   "Same core trick as M13 (dry after rain) and M35 (chalk after rain); M35 is the better version."
+  ],
+  "note": "Far too obvious, and the same 'should have been changed by the weather' trick as M13 and M35."
+ },
+ {
+  "id": "M09-sleeping-witness",
+  "batch": "C",
+  "why": [
+   "Far too obvious: the contradiction is stated outright one sentence earlier.",
+   "Same core trick as M33 (witness who could not have seen)."
+  ],
+  "note": "Trivial (the question states he never woke) and the same impossible-witness trick as M33, which survives after its fix."
+ },
+ {
+  "id": "M13-dry-in-rain",
+  "batch": "C",
+  "why": [
+   "Far too obvious: question states no umbrella, no hood and dry hair back to back.",
+   "Duplicate trick with M02 and M35.",
+   "Hebrew 'כובע' is a hat, not a hood ('ברדס')."
+  ],
+  "note": "Far too obvious, and the same 'unaffected by the weather' trick as M02 and M35 (M35 kept)."
+ },
+ {
+  "id": "M16-one-liar-cookies",
+  "batch": "C",
+  "why": [
+   "Duplicate trick: same 'find the contradicting pair, then the rest follows' insight as M15, the stronger one."
+  ],
+  "note": "Logic is correct (Inês, unique), but its key insight, a pair of statements that cancel out, duplicates M15."
+ },
+ {
+  "id": "M26-floating-ball",
+  "batch": "C",
+  "why": [
+   "Duplicate trick with M27 (thing goes the opposite way to what floating/helium does).",
+   "Two contradictions: 'there is no ball anywhere in the pool' already refutes him, so the 'balls float' aha is redundant and muddled."
+  ],
+  "note": "Same buoyancy trick as M27, and the visible-absence clue makes the physics unnecessary."
+ },
+ {
+  "id": "M30-first-guest",
+  "batch": "C",
+  "why": [
+   "People say 'I was the first to arrive' loosely; Afonso may have come early to help or slept over, so it is not a real impossibility.",
+   "Unsatisfying: the contradiction does not help find who took the cherry."
+  ],
+  "note": "Weak payoff: proves only a loose phrase was wrong, and says nothing about the missing cherry."
+ },
+ {
+  "id": "M31-thirteen-chimes",
+  "batch": "C",
+  "why": [
+   "Far too obvious: the question states the maximum is twelve.",
+   "Duplicate trick with M05 (a value that cannot exist)."
+  ],
+  "note": "The rule 'at most twelve' is given in the question, so nothing is left to solve; same impossible-value trick as M05."
+ },
+ {
+  "id": "M32-cancelled-match",
+  "batch": "C",
+  "why": [
+   "Far too obvious; same 'claims an event the story says did not happen' idea as M34 and M06."
+  ],
+  "note": "Level 1 with zero inference: the cancellation is stated two sentences before the alibi."
+ },
+ {
+  "id": "M34-cat-alibi",
+  "batch": "C",
+  "why": [
+   "Far too obvious.",
+   "'O que concluis?' also allows 'Rui saw another cat and is mistaken'."
+  ],
+  "note": "Funny, but the cat's absence is stated outright, so it is solved instantly; duplicates M32's idea."
+ },
+ {
+  "id": "M44-river-bottle",
+  "batch": "C",
+  "why": [
+   "Duplicate trick with M28.",
+   "Science: a river close to the sea can be tidal and carry things upstream.",
+   "The question says 'rio acima', which nearly solves it."
+  ],
+  "note": "Same 'carried against the flow' trick as M28 (kept); also a tidal river near the sea can flow upstream."
+ },
+ {
+  "id": "M46-equal-sweets",
+  "batch": "C",
+  "why": [
+   "The brief forbids drills; nothing to discover beyond the division."
+  ],
+  "note": "An arithmetic drill (12 divided by 4) dressed as a mystery; no trick."
+ },
+ {
+  "id": "M49-sealed-fish-food",
+  "batch": "C",
+  "why": [
+   "Far too obvious; weak payoff.",
+   "Duplicate idea with M47."
+  ],
+  "note": "Trivial (the intact seal is stated) and the same 'used something that was unavailable' idea as M47, which is kept."
  }
 ]

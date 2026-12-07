@@ -257,5 +257,5 @@ export function schemaCompatible(b, supported) {
 
 // Hebrew without vowel points, for the "no nikud" setting.
 export function stripNikud(s) {
-  return String(s ?? '').replace(/[֑-ׇ]/g, '');
+  return String(s ?? '').replace(/[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]/g, '');
 }

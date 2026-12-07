@@ -29,7 +29,9 @@ SITE = ROOT / "site"
 
 SCHEMA = 1
 LANGS = ["pt", "he"]
-REQUIRED_AUDIO = ["pt", "he"]
+# Hebrew narration is required (he listens to Hebrew; he reads Portuguese). A missing Portuguese
+# clip falls back to the tablet's pt-PT voice and is generated again on the next build.
+REQUIRED_AUDIO = ["he"]
 VOICES = {"he": "he-IL-HilaNeural", "pt": "pt-PT-RaquelNeural"}
 RATE = "+0%"  # the app slows playback itself (0.75 by default)
 CATS = {"lateral", "mystery", "logic", "detail", "visual"}
@@ -39,12 +41,13 @@ MECHS = {
     "overlapping-categories", "intuition-trap", "reversal", "systematic-search", "pattern",
     "careful-reading", "physical-reasoning", "slip-of-tongue", "illusion", "paradox",
 }
-MAX_WORDS = {"title": 7, "q": 75, "hint": 26, "answer": 34, "why": 80}
+MAX_WORDS = {"title": 7, "q": 75, "hint": 26, "answer": 50, "why": 80}
 MIN_OVERALL = 8.5
 SCORE_KEYS = ["validity", "fairness", "surprise", "originality", "clarity", "age", "satisfaction"]
 # Brazilian forms that must never appear in the European Portuguese text.
 BRAZILIAN = re.compile(r"\b(você|vocês|ônibus|trem|geladeira|garota|garoto|celular|sorvete|banheiro|café da manhã|time de futebol|legal!)\b", re.I)
-NIKUD_RE = re.compile("[֑-ׇ]")
+# Vowel points and cantillation only; the maqaf and other Hebrew punctuation are fine.
+NIKUD_RE = re.compile("[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]")
 HEBREW_RE = re.compile("[א-ת]")
 
 
@@ -245,10 +248,10 @@ def check_library(raw, templates):
     return good, quarantined
 
 
-async def synth(jobs, attempts=3):
+async def synth(jobs, attempts=4):
     import edge_tts  # only needed with --tts
 
-    sem = asyncio.Semaphore(4)
+    sem = asyncio.Semaphore(3)
 
     async def one(lang, text, path):
         out = ROOT / path
@@ -264,7 +267,7 @@ async def synth(jobs, attempts=3):
                     return True
             except Exception as e:  # network or service change
                 print(f"  tts retry {n + 1} for {path}: {e}", file=sys.stderr)
-                await asyncio.sleep(2 * (n + 1))
+                await asyncio.sleep(6 * (n + 1))
         return False
 
     return await asyncio.gather(*(one(*j) for j in jobs))

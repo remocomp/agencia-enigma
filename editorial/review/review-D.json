@@ -1,0 +1,914 @@
+[
+ {
+  "id": "G01-dark-drawer-socks",
+  "blindMatched": true,
+  "flaws": [
+   "Very well known (low originality); hint 2 is strong but still leaves the last step."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean worst-case classic; good trap answers 11 and 2."
+ },
+ {
+  "id": "G02-tower-clock-strikes",
+  "blindMatched": true,
+  "flaws": [
+   "Assumes the strikes themselves take no time; standard and harmless."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.9,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Best of the count-the-gaps group (G02/G12/G24); keep this one."
+ },
+ {
+  "id": "G03-only-child-photo",
+  "blindMatched": true,
+  "flaws": [
+   "Minor: in Hebrew the name 'גיל' is also the word for 'age'; heard aloud 'לגיל אין אחים' could trip a listener for a second. Context makes it clear."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic family knot, fair and tight ('no brothers nor sisters' closes half-sibling holes)."
+ },
+ {
+  "id": "G04-river-dog-goat-cabbage",
+  "blindMatched": true,
+  "flaws": [
+   "'o cão assusta a cabra' / 'מפחיד' is a weak threat: a pedantic child can ask why a scared goat is a problem and leave them together, breaking the puzzle.",
+   "Hint 1 already reveals the first move (start with the goat); acceptable but strong for a first nudge.",
+   "Very famous puzzle; low originality."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Um agricultor tem de levar um cão, uma cabra e uma couve para o outro lado do rio. O barco só leva o agricultor e mais uma coisa. Se ficarem sozinhos sem ele, o cão persegue a cabra e a cabra come a couve. O cão não liga à couve. Como é que ele passa tudo?",
+    "he": "חקלאי צריך להעביר כלב, עז וכרוב לצד השני של הנהר. בסירה יש מקום רק לחקלאי ועוד דבר אחד. אם הם נשארים לבד בלעדיו, הכלב רודף אחרי העז והעז אוכלת את הכרוב. לכלב לא אכפת מהכרוב. איך הוא מעביר את הכול?"
+   }
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic crossing; 'scares' replaced with 'chases' so the forbidden pair is a clear problem."
+ },
+ {
+  "id": "G05-jugs-four-litres",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 2 hands over the first two steps; strong but leaves the rest.",
+   "Far-fetched loophole (tilting a cylindrical jug to measure halves) not worth closing."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Solid classic; both standard sequences accepted via alts."
+ },
+ {
+  "id": "G06-nine-marbles-two-weighings",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 10
+  },
+  "overall": 9.1,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Best of the balance-three-groups pair (G06/G07); keep this one."
+ },
+ {
+  "id": "G07-three-coins-one-weighing",
+  "blindMatched": true,
+  "flaws": [
+   "Same family and core insight as G06 (balance has three outcomes; the item left out is tested too). Duplicate trick."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 6,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 7
+  },
+  "overall": 7.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Duplicate trick of G06 (the left-out item is also tested); G06 is the richer version."
+ },
+ {
+  "id": "G08-snail-in-the-well",
+  "blindMatched": true,
+  "flaws": [
+   "pt 'um poço com 10 metros de altura' is unnatural for a well; a well has 'profundidade' (he already says 'בעומק')."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Um caracol está no fundo de um poço com 10 metros de profundidade. Durante o dia sobe 3 metros. Durante a noite escorrega 2 metros. Assim que chega lá acima, sai do poço. Em que dia é que sai?",
+    "he": "שבלול נמצא בתחתית של באר בעומק 10 מטרים. במשך היום הוא מטפס 3 מטרים. במשך הלילה הוא מחליק 2 מטרים למטה. ברגע שהוא מגיע למעלה, הוא יוצא מהבאר. באיזה יום הוא יוצא?"
+   }
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic last-day trap; pt wording of the well's depth corrected."
+ },
+ {
+  "id": "G09-water-lilies-half",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 1 ('don't divide 30 by two') names the trap outright; acceptable.",
+   "he 'כתם של שושני מים' is slightly odd ('stain') but understandable."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic doubling-backwards trap; clean in both languages."
+ },
+ {
+  "id": "G10-notebook-and-pencil",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 1 states the trap answer (10 cents); fine since hints are on request."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 5,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Bat-and-ball in euros; strong trap, self-checking answer."
+ },
+ {
+  "id": "G11-elves-wrapping-presents",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good rate trap (100 vs 5); clear."
+ },
+ {
+  "id": "G12-sawing-the-log",
+  "blindMatched": true,
+  "flaws": [
+   "Same family and core trick as G02 and G24 (count the gaps, not the items). Duplicate."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 7
+  },
+  "overall": 7.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Duplicate count-the-gaps trick of G02 (cuts vs pieces); G02 kept."
+ },
+ {
+  "id": "G13-sister-half-age",
+  "blindMatched": true,
+  "flaws": [
+   "Pedantic: with whole-year ages and birthdays, 36 or 38 are technically possible; standard for age riddles and invisible to a 9 year old.",
+   "he adds 'בדיוק' (exactly), pt does not; negligible difference."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good constant-gap trap (20 vs 37)."
+ },
+ {
+  "id": "G14-sum-equals-product",
+  "blindMatched": true,
+  "flaws": [
+   "The first triple a child tries (1, 2, 3) is the answer; no false assumption to overcome, low surprise.",
+   "Hint 2's justification ('multiplying by 1 grows nothing') is hand-wavy."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 5,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 6
+  },
+  "overall": 7.4,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Far too obvious: the first three numbers anyone tries are the answer; no trick."
+ },
+ {
+  "id": "G15-eight-eights-make-1000",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 2 gives the first term (888); strong but fine.",
+   "he title 'שמונה שמוניות' is colloquial but natural enough."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Satisfying search with a unique answer (verified)."
+ },
+ {
+  "id": "G16-birthday-at-new-year",
+  "blindMatched": true,
+  "flaws": [
+   "Ultra-pedantic: born late on 30 December could also fit by the hour; not worth closing.",
+   "he hint 2 says 'חגגה 10' (celebrated) where 'turned' is meant; harmless."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 9,
+   "fairness": 9,
+   "surprise": 10,
+   "originality": 6,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 10
+  },
+  "overall": 9.0,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Excellent 'impossible' riddle; unique answer verified by code."
+ },
+ {
+  "id": "G17-leap-day-birthdays",
+  "blindMatched": true,
+  "flaws": [
+   "The question explicitly says 'after the day she was born ... counting that day', so the stated trap (counting 2012) is already defused; what remains is listing 2016, 2020, 2024.",
+   "Long, fiddly wording for a 9 year old; low surprise.",
+   "he 'עד היום שבו היא חגגה 12' (celebrated) is not the same as pt 'fez 12 anos' (turned 12); a party can be on another day."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 8,
+   "surprise": 5,
+   "originality": 6,
+   "clarity": 7,
+   "age": 8,
+   "satisfaction": 6
+  },
+  "overall": 7.0,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "No real trick: the wording itself defuses the trap, leaving a listing exercise."
+ },
+ {
+  "id": "G18-island-i-am-a-liar",
+  "blindMatched": true,
+  "flaws": [
+   "Loophole (quoting someone, acting) is outside the spirit."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Short, real paradox, perfect for this age."
+ },
+ {
+  "id": "G19-bridge-and-torch",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 2 is strong (puts the two slow ones together); still leaves who returns.",
+   "Equally good plan with Inês returning first and Rui second also gives 17; answer is the time, so fine."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 10
+  },
+  "overall": 9.0,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Great optimisation puzzle; 17 verified as minimum."
+ },
+ {
+  "id": "G20-as-many-brothers-as-sisters",
+  "blindMatched": true,
+  "flaws": [
+   "Hard (level 5) but hints make it reachable."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Kept as the self-exclusion sibling riddle (G36 rejected as duplicate)."
+ },
+ {
+  "id": "G21-handshakes",
+  "blindMatched": true,
+  "flaws": [
+   "Well known; small numbers make direct counting easy, so surprise is modest."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Simple double-counting trap; fine for the age."
+ },
+ {
+  "id": "G22-day-after-tomorrow",
+  "blindMatched": true,
+  "flaws": [
+   "No trick: just stepping days forward; the 'why' itself only says it is easy to lose track. Low surprise and satisfaction (drill)."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 4,
+   "originality": 4,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 6
+  },
+  "overall": 7.3,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "A vocabulary/tracking drill with no false assumption or aha."
+ },
+ {
+  "id": "G23-heads-and-legs",
+  "blindMatched": true,
+  "flaws": [
+   "Borderline drill; saved by the elegant imagine-all-chickens trick."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Classic with a nice 'all chickens' method; good for a clever 9 year old."
+ },
+ {
+  "id": "G24-stairs-to-sixth-floor",
+  "blindMatched": true,
+  "flaws": [
+   "Same family and core trick as G02 and G12. Duplicate.",
+   "pt hint/why use 'lanços': in Portugal there are often two flights (lanços) per floor, so '2 lanços from 1st to 3rd' is factually shaky."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 9,
+   "fairness": 8,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 8,
+   "age": 9,
+   "satisfaction": 7
+  },
+  "overall": 7.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Duplicate count-the-gaps trick of G02; G02 kept."
+ },
+ {
+  "id": "G25-coin-has-no-memory",
+  "blindMatched": true,
+  "flaws": [
+   "pt title 'A sexta moeda' says 'the sixth coin', but there is only one coin thrown six times (he title correctly says 'the sixth throw').",
+   "Pedantic Bayesian loophole (five heads suggests a biased coin) is closed by 'moeda normal'."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "title": {
+    "pt": "O sexto lançamento",
+    "he": "הזריקה השישית"
+   }
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Useful intuition trap; pt title corrected."
+ },
+ {
+  "id": "G26-three-pancakes",
+  "blindMatched": true,
+  "flaws": [
+   "Hint 2 is very strong, nearly the full plan; still acceptable."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 10,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 10
+  },
+  "overall": 9.0,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Excellent aha (never leave the pan half empty); verified."
+ },
+ {
+  "id": "G27-ice-cream-queue",
+  "blindMatched": true,
+  "flaws": [
+   "If 'à frente da Inês' were read as 'immediately in front' there would be no solution; the contrast with 'logo atrás' makes the loose reading clear."
+  ],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 7,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.6,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Clean ordering puzzle, unique solution verified."
+ },
+ {
+  "id": "G29-twice-as-old",
+  "blindMatched": true,
+  "flaws": [
+   "Essentially an equation (x+2 = 2(x-5)) solved by trial; the brief forbids drills.",
+   "Overlaps the age-gap theme of G13 (the 7-year span equals the earlier age)."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 6,
+   "originality": 5,
+   "clarity": 8,
+   "age": 8,
+   "satisfaction": 7
+  },
+  "overall": 7.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "An algebra word problem with weak aha; drill-like and close to G13's age-gap theme."
+ },
+ {
+  "id": "G30-three-wrong-labels",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 8,
+   "satisfaction": 10
+  },
+  "overall": 9.0,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Excellent classic; unique choice verified."
+ },
+ {
+  "id": "G31-flip-two-cups",
+  "blindMatched": true,
+  "flaws": [
+   "he 'עם הפה למעלה / למטה' is a calque of pt 'boca'; natural Hebrew is 'עומדת רגיל' / 'הפוכה' (or 'הפתח')."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Em cima da mesa há três copos: dois de boca para cima e um de boca para baixo. Em cada jogada tens de virar exatamente dois copos diferentes. Consegues, com as jogadas que quiseres, deixar os três copos de boca para cima?",
+    "he": "על השולחן יש שלוש כוסות: שתיים עומדות רגיל, עם הפתח למעלה, ואחת הפוכה, עם הפתח למטה. בכל תור אתה חייב להפוך בדיוק שתי כוסות שונות. אתה יכול, בכמה תורות שתרצה, לגרום לכך ששלוש הכוסות יעמדו עם הפתח למעלה?"
+   },
+   "hints": [
+    {
+     "pt": "Conta quantos copos ficam de boca para baixo depois de cada jogada.",
+     "he": "תספור כמה כוסות הפוכות יש אחרי כל תור."
+    },
+    {
+     "pt": "Começas com um copo para baixo, um número ímpar. Uma jogada consegue torná-lo par?",
+     "he": "מתחילים עם כוס הפוכה אחת, מספר אי־זוגי. תור אחד יכול לשנות אותו לזוגי?"
+    }
+   ]
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 8,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Nice original parity puzzle; Hebrew cup wording made natural."
+ },
+ {
+  "id": "G32-knockout-tournament",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 10,
+   "surprise": 9,
+   "originality": 6,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 10
+  },
+  "overall": 9.1,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Great perspective switch; byes clearly handled."
+ },
+ {
+  "id": "G33-brick-and-a-half",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Short classic with a strong trap (1.5 kg)."
+ },
+ {
+  "id": "G34-train-through-tunnel",
+  "blindMatched": true,
+  "flaws": [
+   "pt 'até o último vagão sair' is Brazilian-leaning; European Portuguese uses 'até ao'."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "q": {
+    "pt": "Um comboio com 200 metros de comprimento entra num túnel com 200 metros. O comboio anda 200 metros por minuto. Quanto tempo passa desde que a frente do comboio entra no túnel até ao último vagão sair de lá todo?",
+    "he": "רכבת באורך 200 מטרים נכנסת למנהרה באורך 200 מטרים. הרכבת נוסעת 200 מטרים בדקה. כמה זמן עובר מהרגע שהחזית של הרכבת נכנסת למנהרה ועד שהקרון האחרון יוצא ממנה לגמרי?"
+   }
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.7,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Good length-counts trap; pt construction made European."
+ },
+ {
+  "id": "G35-even-out-the-marbles",
+  "blindMatched": true,
+  "flaws": [
+   "pt title 'Berlindes à mesma' is unnatural ('à mesma' means 'unchanged'); he 'גולות שוות' is flat."
+  ],
+  "verdict": "fix",
+  "fix": {
+   "title": {
+    "pt": "Quantos berlindes dar?",
+    "he": "כמה גולות לתת?"
+   }
+  },
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 8,
+   "originality": 6,
+   "clarity": 9,
+   "age": 10,
+   "satisfaction": 8
+  },
+  "overall": 8.5,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Simple but effective trap (6 vs 3); title fixed."
+ },
+ {
+  "id": "G36-everyone-has-brother-and-sister",
+  "blindMatched": true,
+  "flaws": [
+   "Core insight identical to G20 (hint 1 of both is 'nobody counts themselves / is their own brother'). Duplicate trick under a different family slug."
+  ],
+  "verdict": "reject",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 7,
+   "originality": 5,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 7
+  },
+  "overall": 7.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Duplicate trick of G20 (nobody is their own sibling); G20 kept."
+ },
+ {
+  "id": "G37-folded-rope-cut",
+  "blindMatched": true,
+  "flaws": [],
+  "verdict": "pass",
+  "scores": {
+   "validity": 10,
+   "fairness": 9,
+   "surprise": 9,
+   "originality": 8,
+   "clarity": 9,
+   "age": 9,
+   "satisfaction": 9
+  },
+  "overall": 8.8,
+  "pass": {
+   "logic": true,
+   "fairness": true,
+   "translation": true
+  },
+  "note": "Nice hands-on puzzle, can be tried with a string; verified."
+ }
+]

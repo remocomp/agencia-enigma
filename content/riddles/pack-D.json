@@ -1,0 +1,2025 @@
+[
+ {
+  "id": "G01-dark-drawer-socks",
+  "cat": "logic",
+  "mech": "worst-case",
+  "level": 2,
+  "sticker": "🧦",
+  "family": "worst-case-pair",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "A gaveta às escuras",
+   "he": "המגירה החשוכה"
+  },
+  "q": {
+   "pt": "Numa gaveta há 10 meias pretas e 10 meias brancas, todas misturadas. A luz está apagada e não vês nada. Quantas meias tens de tirar, no mínimo, para teres a certeza de que ficas com duas da mesma cor?",
+   "he": "במגירה יש 10 גרביים שחורים ו־10 גרביים לבנים, כולם מעורבבים. האור כבוי ואתה לא רואה כלום. כמה גרביים אתה צריך להוציא לפחות, כדי להיות בטוח שיש לך שניים באותו צבע?"
+  },
+  "hints": [
+   {
+    "pt": "Pensa no maior azar possível nas primeiras meias que tiras.",
+    "he": "תחשוב על המזל הכי רע שיכול להיות לך בגרביים הראשונים."
+   },
+   {
+    "pt": "Só há duas cores. Se as duas primeiras forem diferentes, o que acontece com a seguinte?",
+    "he": "יש רק שני צבעים. אם שני הגרביים הראשונים שונים, מה קורה עם הגרב הבא?"
+   }
+  ],
+  "answer": {
+   "pt": "Três meias.",
+   "he": "שלושה גרביים."
+  },
+  "why": {
+   "pt": "Muitos pensam em 11, ou em 2. Mas, com azar, as duas primeiras são de cores diferentes. A terceira só pode ser preta ou branca, por isso faz sempre par com uma delas.",
+   "he": "הרבה חושבים על 11, או על 2. אבל במזל רע, שני הראשונים בצבעים שונים. השלישי יכול להיות רק שחור או לבן, אז הוא תמיד מתאים לאחד מהם."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "3",
+   "blindMatched": true,
+   "flawsFound": [
+    "Very well known (low originality); hint 2 is strong but still leaves the last step."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 77
+ },
+ {
+  "id": "G02-tower-clock-strikes",
+  "cat": "logic",
+  "mech": "intervals",
+  "level": 3,
+  "sticker": "🕰️",
+  "family": "count-the-gaps",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "As badaladas da torre",
+   "he": "הצלצולים של המגדל"
+  },
+  "q": {
+   "pt": "Às seis horas, o relógio da torre dá 6 badaladas. Da primeira à última badalada passam 5 segundos, e o espaço entre badaladas é sempre igual. Ao meio-dia dá 12 badaladas. Quanto tempo passa, então, da primeira à última?",
+   "he": "בשעה שש, שעון המגדל מצלצל 6 צלצולים. מהצלצול הראשון עד האחרון עוברות 5 שניות, וההפסקה בין הצלצולים תמיד שווה. בשתים עשרה בצהריים הוא מצלצל 12 צלצולים. כמה זמן עובר אז מהצלצול הראשון עד האחרון?"
+  },
+  "hints": [
+   {
+    "pt": "Não contes as badaladas. Conta os espaços entre elas.",
+    "he": "אל תספור את הצלצולים. תספור את ההפסקות ביניהם."
+   },
+   {
+    "pt": "Com 6 badaladas há só 5 espaços. Quanto dura cada espaço?",
+    "he": "ב־6 צלצולים יש רק 5 הפסקות. כמה זמן נמשכת כל הפסקה?"
+   }
+  ],
+  "answer": {
+   "pt": "11 segundos.",
+   "he": "11 שניות."
+  },
+  "why": {
+   "pt": "A resposta rápida é 10 segundos, mas está errada. Entre 6 badaladas há só 5 espaços, de 1 segundo cada. Entre 12 badaladas há 11 espaços, por isso são 11 segundos.",
+   "he": "התשובה המהירה היא 10 שניות, אבל היא לא נכונה. בין 6 צלצולים יש רק 5 הפסקות, של שנייה אחת כל אחת. בין 12 צלצולים יש 11 הפסקות, אז זה 11 שניות."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "11 seconds (5 gaps of 1 s at six; 11 gaps at noon)",
+   "blindMatched": true,
+   "flawsFound": [
+    "Assumes the strikes themselves take no time; standard and harmless."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.9,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 78
+ },
+ {
+  "id": "G03-only-child-photo",
+  "cat": "logic",
+  "mech": "relationships",
+  "level": 4,
+  "sticker": "🖼️",
+  "family": "only-child-photo",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "O homem da fotografia",
+   "he": "האיש בתמונה"
+  },
+  "q": {
+   "pt": "O Pedro não tem irmãos nem irmãs. Ele olha para a fotografia de um homem e diz: «O pai deste homem é o filho do meu pai.» Quem é o homem da fotografia?",
+   "he": "לגיל אין אחים ואין אחיות. הוא מסתכל על תמונה של איש ואומר: \"אבא של האיש הזה הוא הבן של אבא שלי.\" מי האיש בתמונה?"
+  },
+  "hints": [
+   {
+    "pt": "Começa pelo fim da frase: quem é o filho do pai do Pedro?",
+    "he": "תתחיל מהסוף של המשפט: מי הבן של אבא של גיל?"
+   },
+   {
+    "pt": "O Pedro não tem irmãos. Então o único filho do pai dele é alguém que já conheces.",
+    "he": "לגיל אין אחים. אז הבן היחיד של אבא שלו הוא מישהו שאתה כבר מכיר."
+   }
+  ],
+  "answer": {
+   "pt": "É o filho do Pedro.",
+   "he": "זה הבן של גיל."
+  },
+  "why": {
+   "pt": "Parece um nó, mas desfaz-se pelo fim. O filho do pai do Pedro é o próprio Pedro, porque ele é filho único. Então o pai do homem da fotografia é o Pedro, e o homem é filho dele.",
+   "he": "זה נשמע מסובך, אבל פותרים מהסוף. הבן של אבא של גיל הוא גיל עצמו, כי אין לו אחים. אז אבא של האיש בתמונה הוא גיל, והאיש הוא הבן שלו."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Pedro's son (in he: Gil's son)",
+   "blindMatched": true,
+   "flawsFound": [
+    "Minor: in Hebrew the name 'גיל' is also the word for 'age'; heard aloud 'לגיל אין אחים' could trip a listener for a second. Context makes it clear."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 8,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 79
+ },
+ {
+  "id": "G04-river-dog-goat-cabbage",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 4,
+  "sticker": "⛵",
+  "family": "river-crossing-three",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Um barco muito pequeno",
+   "he": "סירה קטנה מדי"
+  },
+  "q": {
+   "pt": "Um agricultor tem de levar um cão, uma cabra e uma couve para o outro lado do rio. O barco só leva o agricultor e mais uma coisa. Se ficarem sozinhos sem ele, o cão persegue a cabra e a cabra come a couve. O cão não liga à couve. Como é que ele passa tudo?",
+   "he": "חקלאי צריך להעביר כלב, עז וכרוב לצד השני של הנהר. בסירה יש מקום רק לחקלאי ועוד דבר אחד. אם הם נשארים לבד בלעדיו, הכלב רודף אחרי העז והעז אוכלת את הכרוב. לכלב לא אכפת מהכרוב. איך הוא מעביר את הכול?"
+  },
+  "hints": [
+   {
+    "pt": "Há um dos três que se dá mal com os outros dois. Começa por ele.",
+    "he": "אחד מהשלושה לא מסתדר עם שני האחרים. תתחיל ממנו."
+   },
+   {
+    "pt": "O barco também pode trazer uma coisa de volta para trás.",
+    "he": "הסירה יכולה גם להחזיר משהו בחזרה לצד הראשון."
+   }
+  ],
+  "answer": {
+   "pt": "Leva a cabra. Volta sozinho. Leva o cão. Traz a cabra de volta. Leva a couve. Volta sozinho. Leva a cabra.",
+   "he": "מעביר את העז. חוזר לבד. מעביר את הכלב. מחזיר את העז. מעביר את הכרוב. חוזר לבד. מעביר את העז."
+  },
+  "why": {
+   "pt": "A cabra é o problema: não pode ficar sozinha nem com o cão nem com a couve. O truque é trazê-la de volta a meio. Parece andar para trás, mas sem isso não há solução.",
+   "he": "העז היא הבעיה: אסור להשאיר אותה לבד עם הכלב או עם הכרוב. הטריק הוא להחזיר אותה באמצע. זה נראה כמו צעד אחורה, אבל בלי זה אין פתרון."
+  },
+  "alts": [
+   {
+    "pt": "Leva a cabra. Volta sozinho. Leva a couve. Traz a cabra de volta. Leva o cão. Volta sozinho. Leva a cabra.",
+    "he": "מעביר את העז. חוזר לבד. מעביר את הכרוב. מחזיר את העז. מעביר את הכלב. חוזר לבד. מעביר את העז."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Take goat over; return alone; take dog (or cabbage) over; bring goat back; take cabbage (or dog) over; return alone; take goat over (7 crossings)",
+   "blindMatched": true,
+   "flawsFound": [
+    "'o cão assusta a cabra' / 'מפחיד' is a weak threat: a pedantic child can ask why a scared goat is a problem and leave them together, breaking the puzzle.",
+    "Hint 1 already reveals the first move (start with the goat); acceptable but strong for a first nudge.",
+    "Very famous puzzle; low originality."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 80
+ },
+ {
+  "id": "G05-jugs-four-litres",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 4,
+  "sticker": "🫗",
+  "family": "two-jugs-measure",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Quatro litros sem marcas",
+   "he": "ארבעה ליטר בלי סימנים"
+  },
+  "q": {
+   "pt": "Tens uma torneira, um jarro de 3 litros e um jarro de 5 litros. Os jarros não têm marcas. Podes enchê-los, despejá-los no lava-loiça e passar água de um para o outro. Como consegues ficar com exatamente 4 litros num jarro?",
+   "he": "יש לך ברז, כד של 3 ליטר וכד של 5 ליטר. אין על הכדים שום סימנים. מותר למלא אותם, לשפוך אותם לכיור ולמזוג מים מכד לכד. איך תשיג בדיוק 4 ליטר בכד אחד?"
+  },
+  "hints": [
+   {
+    "pt": "Encher e despejar não chega. O segredo está no que sobra quando passas água de um jarro para o outro.",
+    "he": "למלא ולשפוך זה לא מספיק. הסוד הוא במה שנשאר כשמוזגים מכד לכד."
+   },
+   {
+    "pt": "Enche o de 5 e passa para o de 3 até ele ficar cheio. Quanto sobra no de 5?",
+    "he": "תמלא את הכד של 5 ותמזוג ממנו לכד של 3 עד שהוא מלא. כמה נשאר בכד של 5?"
+   }
+  ],
+  "answer": {
+   "pt": "Enche o de 5 e passa para o de 3: ficam 2 no de 5. Despeja o de 3 e põe lá esses 2. Enche outra vez o de 5 e acaba de encher o de 3, que só leva mais 1. Ficam 4 no de 5.",
+   "he": "ממלאים את הכד של 5 ומוזגים לכד של 3: נשארים 2 בכד של 5. שופכים את הכד של 3 ומעבירים אליו את ה־2. ממלאים שוב את הכד של 5 וממלאים עד הסוף את הכד של 3, שמקבל רק עוד 1. נשארים 4 בכד של 5."
+  },
+  "why": {
+   "pt": "Só a encher e despejar, nunca sais do 3 e do 5. Mas quando passas água de um jarro cheio para outro, o que sobra é uma medida nova, como o 2. Com essas sobras chegas ao 4.",
+   "he": "אם רק ממלאים ושופכים, יש רק 3 ו־5. אבל כשמוזגים מכד מלא לכד אחר, מה שנשאר הוא מידה חדשה, כמו 2. עם השאריות האלה מגיעים ל־4."
+  },
+  "alts": [
+   {
+    "pt": "Enche o de 3 e passa para o de 5, duas vezes: da segunda vez sobra 1 no de 3. Despeja o de 5, põe lá esse 1 e junta mais 3. Ficam 4 no de 5.",
+    "he": "ממלאים את הכד של 3 ומוזגים לכד של 5, פעמיים: בפעם השנייה נשאר 1 בכד של 3. שופכים את הכד של 5, מעבירים אליו את ה־1 ומוסיפים עוד 3. נשארים 4 בכד של 5."
+   }
+  ],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Fill 5, pour into 3 (2 left in 5), empty 3, pour the 2 into 3, fill 5, top up the 3 (uses 1) -> 4 litres in the 5-litre jug",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 hands over the first two steps; strong but leaves the rest.",
+    "Far-fetched loophole (tilting a cylindrical jug to measure halves) not worth closing."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 81
+ },
+ {
+  "id": "G06-nine-marbles-two-weighings",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 5,
+  "sticker": "⚖️",
+  "family": "balance-three-groups",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Duas pesagens apenas",
+   "he": "רק שתי שקילות"
+  },
+  "q": {
+   "pt": "Tens 9 berlindes que parecem iguais, mas um deles é um pouco mais pesado. Tens uma balança de dois pratos, sem pesos. Só a podes usar duas vezes. Como descobres o berlinde pesado?",
+   "he": "יש לך 9 גולות שנראות אותו דבר, אבל אחת מהן קצת יותר כבדה. יש לך מאזניים עם שתי כפות, בלי משקולות. מותר לך להשתמש בהם רק פעמיים. איך תמצא את הגולה הכבדה?"
+  },
+  "hints": [
+   {
+    "pt": "A balança não tem só dois resultados. Também pode ficar equilibrada.",
+    "he": "למאזניים אין רק שתי תוצאות. הם יכולים גם להישאר מאוזנים."
+   },
+   {
+    "pt": "Divide os berlindes em três grupos iguais.",
+    "he": "תחלק את הגולות לשלוש קבוצות שוות."
+   }
+  ],
+  "answer": {
+   "pt": "Faz três grupos de 3 e pesa um grupo contra outro. O pesado está no grupo que desce, ou no grupo de fora se ficarem iguais. Desse grupo, pesa um berlinde contra outro: o que desce é o pesado; se ficarem iguais, é o terceiro.",
+   "he": "עושים שלוש קבוצות של 3 ושוקלים קבוצה מול קבוצה. הגולה הכבדה בקבוצה שיורדת, ואם יש איזון, היא בקבוצה שבחוץ. מהקבוצה הזאת שוקלים גולה מול גולה: זו שיורדת היא הכבדה, ואם יש איזון, זו השלישית."
+  },
+  "why": {
+   "pt": "Quase todos dividem em duas metades, mas assim precisas de mais pesagens. A balança tem três respostas: esquerda, direita ou igual. Por isso cada pesagem divide os suspeitos em três: de 9 passas a 3, e de 3 a 1.",
+   "he": "כמעט כולם מחלקים לשני חצאים, אבל אז צריך יותר שקילות. למאזניים יש שלוש תשובות: שמאל, ימין או איזון. לכן כל שקילה מחלקת את החשודות לשלוש: מ־9 ל־3, ומ־3 לאחת."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Split into 3 groups of 3; weigh group A vs B; heavier side (or C if balanced) has it; from that group weigh 1 vs 1; heavier one, or the third if balanced",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 10
+   },
+   "overall": 9.1,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 82
+ },
+ {
+  "id": "G08-snail-in-the-well",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 4,
+  "sticker": "🐌",
+  "family": "snail-well-last-day",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "O caracol no poço",
+   "he": "השבלול בבאר"
+  },
+  "q": {
+   "pt": "Um caracol está no fundo de um poço com 10 metros de profundidade. Durante o dia sobe 3 metros. Durante a noite escorrega 2 metros. Assim que chega lá acima, sai do poço. Em que dia é que sai?",
+   "he": "שבלול נמצא בתחתית של באר בעומק 10 מטרים. במשך היום הוא מטפס 3 מטרים. במשך הלילה הוא מחליק 2 מטרים למטה. ברגע שהוא מגיע למעלה, הוא יוצא מהבאר. באיזה יום הוא יוצא?"
+  },
+  "hints": [
+   {
+    "pt": "Não faças só a conta de um metro por dia. Olha com atenção para o último dia.",
+    "he": "אל תחשב רק מטר אחד ליום. תסתכל טוב על היום האחרון."
+   },
+   {
+    "pt": "No dia em que sai, já não escorrega à noite. A que altura tem de estar nessa manhã?",
+    "he": "ביום שבו הוא יוצא, הוא כבר לא מחליק בלילה. באיזה גובה הוא צריך להיות באותו בוקר?"
+   }
+  ],
+  "answer": {
+   "pt": "No oitavo dia.",
+   "he": "ביום השמיני."
+  },
+  "why": {
+   "pt": "Muitos dizem 10 dias, porque o caracol avança 1 metro por dia. Mas depois de sete dias e sete noites está a 7 metros. No oitavo dia sobe 3, chega aos 10 e sai antes de vir a noite.",
+   "he": "הרבה אומרים 10 ימים, כי השבלול מתקדם מטר אחד ביממה. אבל אחרי שבעה ימים ושבעה לילות הוא בגובה 7 מטרים. ביום השמיני הוא מטפס 3, מגיע ל־10 ויוצא לפני שמגיע הלילה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Day 8 (reaches 7 m by end of night 7, climbs 3 m on day 8)",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt 'um poço com 10 metros de altura' is unnatural for a well; a well has 'profundidade' (he already says 'בעומק')."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 83
+ },
+ {
+  "id": "G09-water-lilies-half",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 3,
+  "sticker": "🪷",
+  "family": "doubling-backwards",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Metade do lago",
+   "he": "חצי אגם"
+  },
+  "q": {
+   "pt": "Num lago há uma mancha de nenúfares que fica com o dobro do tamanho todos os dias. Ao fim de 30 dias, o lago está todo coberto. Em que dia é que o lago estava coberto até metade?",
+   "he": "באגם יש כתם של שושני מים, והוא גדל פי שניים כל יום. אחרי 30 יום כל האגם מכוסה. באיזה יום חצי מהאגם היה מכוסה?"
+  },
+  "hints": [
+   {
+    "pt": "Não dividas o 30 por dois. Anda para trás a partir do último dia.",
+    "he": "אל תחלק את 30 בשתיים. תלך אחורה מהיום האחרון."
+   },
+   {
+    "pt": "Se a mancha duplica de um dia para o outro, como estava ela no dia antes?",
+    "he": "אם הכתם גדל פי שניים מיום ליום, איך הוא היה ביום שלפני?"
+   }
+  ],
+  "answer": {
+   "pt": "No dia 29.",
+   "he": "ביום ה־29."
+  },
+  "why": {
+   "pt": "A cabeça quer dizer 15, a meio do tempo. Mas a mancha duplica todos os dias: se no dia 30 cobre o lago todo, no dia antes cobria metade.",
+   "he": "הראש רוצה להגיד 15, באמצע הזמן. אבל הכתם גדל פי שניים כל יום: אם ביום ה־30 הוא מכסה את כל האגם, יום לפני הוא כיסה חצי."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Day 29",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 1 ('don't divide 30 by two') names the trap outright; acceptable.",
+    "he 'כתם של שושני מים' is slightly odd ('stain') but understandable."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 84
+ },
+ {
+  "id": "G10-notebook-and-pencil",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 4,
+  "sticker": "📓",
+  "family": "difference-not-price",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "O preço do lápis",
+   "he": "המחיר של העיפרון"
+  },
+  "q": {
+   "pt": "Um caderno e um lápis custam, juntos, 1 euro e 10 cêntimos. O caderno custa mais 1 euro do que o lápis. Quanto custa o lápis?",
+   "he": "מחברת ועיפרון עולים ביחד 1 אירו ו־10 סנט. המחברת עולה 1 אירו יותר מהעיפרון. כמה עולה העיפרון?"
+  },
+  "hints": [
+   {
+    "pt": "A primeira resposta que te vem à cabeça é 10 cêntimos. Confirma-a antes de a dizeres.",
+    "he": "התשובה הראשונה שקופצת לראש היא 10 סנט. תבדוק אותה לפני שאתה אומר אותה."
+   },
+   {
+    "pt": "Se o lápis custasse 10 cêntimos, o caderno custava 1 euro e 10. Quanto dava junto?",
+    "he": "אם העיפרון היה עולה 10 סנט, המחברת הייתה עולה 1 אירו ו־10 סנט. כמה זה ביחד?"
+   }
+  ],
+  "answer": {
+   "pt": "5 cêntimos.",
+   "he": "5 סנט."
+  },
+  "why": {
+   "pt": "Com 10 cêntimos, o total seria 1 euro e 20, demasiado. Com 5 cêntimos, o caderno custa 1 euro e 5. Juntos dá 1 euro e 10, e a diferença é exatamente 1 euro.",
+   "he": "עם 10 סנט, הסכום היה 1 אירו ו־20 סנט, יותר מדי. עם 5 סנט, המחברת עולה 1 אירו ו־5 סנט. ביחד זה 1 אירו ו־10 סנט, וההפרש הוא בדיוק 1 אירו."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "5 cents (notebook 1.05 euros)",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 1 states the trap answer (10 cents); fine since hints are on request."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 5,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 85
+ },
+ {
+  "id": "G11-elves-wrapping-presents",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 4,
+  "sticker": "🎁",
+  "family": "same-rate-workers",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "A oficina dos duendes",
+   "he": "הסדנה של הגמדים"
+  },
+  "q": {
+   "pt": "Cinco duendes embrulham cinco presentes em cinco minutos. Todos trabalham sempre ao mesmo ritmo. Quantos duendes são precisos para embrulhar 100 presentes em 100 minutos?",
+   "he": "חמישה גמדים עוטפים חמש מתנות בחמש דקות. כולם עובדים תמיד באותו קצב. כמה גמדים צריך כדי לעטוף 100 מתנות ב־100 דקות?"
+  },
+  "hints": [
+   {
+    "pt": "Descobre primeiro quanto tempo um duende sozinho demora a embrulhar um presente.",
+    "he": "תגלה קודם כמה זמן לוקח לגמד אחד לבד לעטוף מתנה אחת."
+   },
+   {
+    "pt": "Em 100 minutos, quantos presentes embrulha um só duende?",
+    "he": "כמה מתנות גמד אחד עוטף ב־100 דקות?"
+   }
+  ],
+  "answer": {
+   "pt": "Cinco duendes.",
+   "he": "חמישה גמדים."
+  },
+  "why": {
+   "pt": "Os números grandes enganam, e dá vontade de dizer 100. Mas cada duende embrulha um presente em 5 minutos. Em 100 minutos, cada um embrulha 20. Cinco duendes embrulham 100.",
+   "he": "המספרים הגדולים מבלבלים, ובא להגיד 100. אבל כל גמד עוטף מתנה אחת בחמש דקות. ב־100 דקות כל אחד עוטף 20. חמישה גמדים עוטפים 100."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "5 elves",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 86
+ },
+ {
+  "id": "G13-sister-half-age",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 3,
+  "sticker": "🎂",
+  "family": "age-gap-constant",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Metade da idade",
+   "he": "חצי מהגיל"
+  },
+  "q": {
+   "pt": "O tio Rui diz: «Quando eu tinha 6 anos, a minha irmã tinha metade da minha idade. Agora tenho 40 anos.» Quantos anos tem agora a irmã dele?",
+   "he": "הדוד איתי אומר: \"כשהייתי בן 6, אחותי הייתה בדיוק בחצי מהגיל שלי. עכשיו אני בן 40.\" בת כמה אחותו עכשיו?"
+  },
+  "hints": [
+   {
+    "pt": "A irmã não fica sempre com metade da idade dele. O que é que nunca muda entre os dois?",
+    "he": "האחות לא נשארת תמיד בחצי מהגיל שלו. מה אף פעם לא משתנה ביניהם?"
+   },
+   {
+    "pt": "Quantos anos de diferença tinham quando ele tinha 6?",
+    "he": "מה היה ההפרש ביניהם כשהוא היה בן 6?"
+   }
+  ],
+  "answer": {
+   "pt": "37 anos.",
+   "he": "בת 37."
+  },
+  "why": {
+   "pt": "A armadilha é dizer 20, metade de 40. Quando ele tinha 6, ela tinha 3: são 3 anos de diferença. Os dois fazem anos ao mesmo ritmo, por isso a diferença é sempre 3.",
+   "he": "המלכודת היא להגיד 20, חצי מ־40. כשהוא היה בן 6 היא הייתה בת 3, הפרש של 3 שנים. שניהם מתבגרים באותו קצב, אז ההפרש תמיד 3."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "37",
+   "blindMatched": true,
+   "flawsFound": [
+    "Pedantic: with whole-year ages and birthdays, 36 or 38 are technically possible; standard for age riddles and invisible to a 9 year old.",
+    "he adds 'בדיוק' (exactly), pt does not; negligible difference."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 87
+ },
+ {
+  "id": "G15-eight-eights-make-1000",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 4,
+  "sticker": "✏️",
+  "family": "eight-eights",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Oito oitos",
+   "he": "שמונה שמוניות"
+  },
+  "q": {
+   "pt": "Escreve o algarismo 8 exatamente oito vezes. Podes pôr oitos lado a lado para fazer números como 88 ou 888, e só podes usar o sinal de mais. Como chegas a 1000?",
+   "he": "תכתוב את הספרה 8 בדיוק שמונה פעמים. מותר לכתוב כמה ספרות 8 צמודות, כדי ליצור מספרים כמו 88 או 888, ומותר להשתמש רק בפלוס. איך תגיע ל־1000?"
+  },
+  "hints": [
+   {
+    "pt": "Começa pelo maior número feito só de oitos que não passa de 1000.",
+    "he": "תתחיל מהמספר הכי גדול שעשוי רק מ־8 ולא עובר את 1000."
+   },
+   {
+    "pt": "Começa com 888. Quanto falta para 1000, e quantos oitos te sobram?",
+    "he": "תתחיל עם 888. כמה חסר עד 1000, וכמה ספרות 8 נשארו לך?"
+   }
+  ],
+  "answer": {
+   "pt": "888 mais 88 mais 8 mais 8 mais 8.",
+   "he": "888 ועוד 88 ועוד 8 ועוד 8 ועוד 8."
+  },
+  "why": {
+   "pt": "Com oitos sozinhos nunca chegas perto de 1000. O 888 usa três oitos e faltam 112. O 88 usa mais dois e faltam 24. Os últimos três oitos dão exatamente 24.",
+   "he": "עם ספרות 8 בודדות לא מתקרבים ל־1000. 888 משתמש בשלוש ספרות, וחסר 112. 88 משתמש בעוד שתיים, וחסר 24. שלוש ספרות ה־8 האחרונות נותנות בדיוק 24."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "888 + 88 + 8 + 8 + 8 = 1000",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 gives the first term (888); strong but fine.",
+    "he title 'שמונה שמוניות' is colloquial but natural enough."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 88
+ },
+ {
+  "id": "G16-birthday-at-new-year",
+  "cat": "logic",
+  "mech": "use-given-info",
+  "level": 5,
+  "sticker": "📅",
+  "family": "new-year-birthday",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Uma idade impossível",
+   "he": "גיל בלתי אפשרי"
+  },
+  "q": {
+   "pt": "A Leonor diz: «Anteontem eu tinha 9 anos, e para o ano vou fazer 12.» Ela está a dizer a verdade. Em que dia do ano disse isto, e quando faz ela anos?",
+   "he": "מאיה אומרת: \"שלשום הייתי בת 9, ובשנה הבאה יהיה לי יום הולדת 12.\" היא אומרת את האמת. באיזה יום בשנה היא אמרה את זה, ומתי יום ההולדת שלה?"
+  },
+  "hints": [
+   {
+    "pt": "Pensa em dias especiais do calendário, como a passagem de ano.",
+    "he": "תחשוב על ימים מיוחדים בלוח השנה, כמו המעבר משנה לשנה."
+   },
+   {
+    "pt": "Ontem ela fez 10 anos, e este ano ainda vai fazer 11. Que dia pode ter sido ontem?",
+    "he": "אתמול היא חגגה 10, והשנה היא עוד תחגוג 11. איזה יום יכול להיות אתמול?"
+   }
+  ],
+  "answer": {
+   "pt": "Disse-o a 1 de janeiro. Ela faz anos a 31 de dezembro.",
+   "he": "היא אמרה את זה ב־1 בינואר. יום ההולדת שלה ב־31 בדצמבר."
+  },
+  "why": {
+   "pt": "Parece impossível: três anos a mais em tão pouco tempo. A 30 de dezembro tinha 9. A 31 fez 10. Este ano, a 31 de dezembro, faz 11. E no ano seguinte faz 12.",
+   "he": "זה נראה בלתי אפשרי: שלוש שנים בזמן כל כך קצר. ב־30 בדצמבר היא הייתה בת 9. ב־31 היא חגגה 10. השנה, ב־31 בדצמבר, היא תחגוג 11. ובשנה שאחרי היא תחגוג 12."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Said on 1 January; birthday is 31 December",
+   "blindMatched": true,
+   "flawsFound": [
+    "Ultra-pedantic: born late on 30 December could also fit by the hour; not worth closing.",
+    "he hint 2 says 'חגגה 10' (celebrated) where 'turned' is meant; harmless."
+   ],
+   "scores": {
+    "validity": 9,
+    "fairness": 9,
+    "surprise": 10,
+    "originality": 6,
+    "clarity": 8,
+    "age": 8,
+    "satisfaction": 10
+   },
+   "overall": 9.0,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 89
+ },
+ {
+  "id": "G18-island-i-am-a-liar",
+  "cat": "logic",
+  "mech": "paradox",
+  "level": 4,
+  "sticker": "🏝️",
+  "family": "liar-self-claim",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "A ilha da verdade",
+   "he": "האי של האמת"
+  },
+  "q": {
+   "pt": "Numa ilha, cada pessoa ou diz sempre a verdade ou mente sempre. Um habitante da ilha olha para ti e diz: «Eu sou mentiroso.» Isto pode acontecer?",
+   "he": "באי מסוים, כל אחד או תמיד אומר אמת או תמיד משקר. אחד מתושבי האי מסתכל עליך ואומר: \"אני שקרן.\" זה יכול לקרות?"
+  },
+  "hints": [
+   {
+    "pt": "Experimenta as duas hipóteses: ele diz sempre a verdade, ou mente sempre.",
+    "he": "תבדוק את שתי האפשרויות: הוא תמיד אומר אמת, או תמיד משקר."
+   },
+   {
+    "pt": "Se ele mentisse sempre, a frase «Eu sou mentiroso» seria verdade ou mentira?",
+    "he": "אם הוא תמיד משקר, המשפט \"אני שקרן\" הוא אמת או שקר?"
+   }
+  ],
+  "answer": {
+   "pt": "Não, ninguém dessa ilha pode dizer isso.",
+   "he": "לא, אף אחד מתושבי האי לא יכול להגיד את זה."
+  },
+  "why": {
+   "pt": "Quem diz sempre a verdade não ia dizer uma mentira sobre si próprio. Quem mente sempre também não, porque «sou mentiroso» seria uma verdade. Nenhum dos dois pode dizer a frase.",
+   "he": "מי שתמיד אומר אמת לא יגיד שקר על עצמו. וגם מי שתמיד משקר לא, כי \"אני שקרן\" יהיה אצלו אמת. אף אחד מהם לא יכול להגיד את המשפט הזה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "No - a truth-teller would be lying and a liar would be telling the truth",
+   "blindMatched": true,
+   "flawsFound": [
+    "Loophole (quoting someone, acting) is outside the spirit."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 90
+ },
+ {
+  "id": "G19-bridge-and-torch",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 5,
+  "sticker": "🔦",
+  "family": "bridge-torch",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "A ponte de noite",
+   "he": "הגשר בלילה"
+  },
+  "q": {
+   "pt": "De noite, quatro pessoas têm de atravessar uma ponte. Só há uma lanterna e ninguém atravessa sem ela. Passam no máximo duas de cada vez, ao ritmo da mais lenta. O Rui demora 1 minuto, a Inês 2, o Tiago 5 e o avô 10. Qual é o tempo mínimo para passarem todos?",
+   "he": "בלילה, ארבעה אנשים צריכים לעבור גשר. יש רק פנס אחד, ואף אחד לא עובר בלי הפנס. עוברים לכל היותר שניים בכל פעם, בקצב של האיטי מביניהם. לאיתי לוקח דקה אחת, לנועה 2, ליואב 5 ולסבא 10. מה הזמן הכי קצר שבו כולם יכולים לעבור?"
+  },
+  "hints": [
+   {
+    "pt": "Os dois mais lentos não devem gastar tempo em travessias separadas.",
+    "he": "שני האיטיים לא צריכים לבזבז זמן על שני מעברים נפרדים."
+   },
+   {
+    "pt": "Põe o Tiago e o avô a passar juntos. Quem deve estar já do outro lado para trazer a lanterna?",
+    "he": "תעביר את יואב וסבא ביחד. מי צריך כבר לחכות בצד השני כדי להחזיר את הפנס?"
+   }
+  ],
+  "answer": {
+   "pt": "17 minutos. O Rui e a Inês passam: 2. O Rui volta: 1. O Tiago e o avô passam: 10. A Inês volta: 2. O Rui e a Inês passam: 2.",
+   "he": "17 דקות. איתי ונועה עוברים: 2. איתי חוזר: 1. יואב וסבא עוברים: 10. נועה חוזרת: 2. איתי ונועה עוברים: 2."
+  },
+  "why": {
+   "pt": "A ideia normal é o Rui levar cada um e voltar sempre: dá 19 minutos. O truque é pôr os dois mais lentos a passar juntos, para os 5 minutos do Tiago ficarem escondidos dentro dos 10 do avô.",
+   "he": "הרעיון הרגיל הוא שאיתי ילווה כל אחד ויחזור כל פעם: זה יוצא 19 דקות. הטריק הוא להעביר את שני האיטיים ביחד, כך שחמש הדקות של יואב מתחבאות בתוך עשר הדקות של סבא."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "17 minutes (1+2 go, 1 back, 5+10 go, 2 back, 1+2 go)",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 is strong (puts the two slow ones together); still leaves who returns.",
+    "Equally good plan with Inês returning first and Rui second also gives 17; answer is the time, so fine."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 10
+   },
+   "overall": 9.0,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 91
+ },
+ {
+  "id": "G20-as-many-brothers-as-sisters",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 5,
+  "sticker": "🏠",
+  "family": "brothers-sisters-count",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Irmãos e irmãs",
+   "he": "אחים ואחיות"
+  },
+  "q": {
+   "pt": "O Rui diz: «Tenho tantos irmãos como irmãs.» A irmã dele, a Inês, diz: «Eu tenho o dobro de irmãos do que de irmãs.» Quantos rapazes e quantas raparigas há nesta família?",
+   "he": "איתי אומר: \"יש לי אותו מספר של אחים ושל אחיות.\" אחותו נועה אומרת: \"יש לי פי שניים אחים מאשר אחיות.\" כמה בנים וכמה בנות יש במשפחה הזאת?"
+  },
+  "hints": [
+   {
+    "pt": "Ninguém se conta a si próprio. O Rui não é irmão de si mesmo.",
+    "he": "אף אחד לא סופר את עצמו. איתי הוא לא אח של עצמו."
+   },
+   {
+    "pt": "Para o Rui ter tantos irmãos como irmãs, há mais um rapaz ou mais uma rapariga na família?",
+    "he": "כדי שלאיתי יהיה אותו מספר אחים ואחיות, יש במשפחה בן אחד יותר או בת אחת יותר?"
+   }
+  ],
+  "answer": {
+   "pt": "4 rapazes e 3 raparigas: 7 filhos.",
+   "he": "4 בנים ו־3 בנות: 7 ילדים."
+  },
+  "why": {
+   "pt": "O segredo é que ninguém se conta a si próprio. O Rui vê 3 irmãos e 3 irmãs. A Inês vê 4 irmãos e só 2 irmãs, porque não se conta: 4 é o dobro de 2.",
+   "he": "הסוד הוא שאף אחד לא סופר את עצמו. איתי רואה 3 אחים ו־3 אחיות. נועה רואה 4 אחים ורק 2 אחיות, כי היא לא סופרת את עצמה: 4 זה פי שניים מ־2."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "4 boys and 3 girls",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hard (level 5) but hints make it reachable."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 92
+ },
+ {
+  "id": "G21-handshakes",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 3,
+  "sticker": "🤝",
+  "family": "handshakes-count-once",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Apertos de mão",
+   "he": "לחיצות ידיים"
+  },
+  "q": {
+   "pt": "Quatro amigos encontram-se no parque. Cada um aperta a mão a cada um dos outros, uma vez só. Quantos apertos de mão há ao todo?",
+   "he": "ארבעה חברים נפגשים בפארק. כל אחד לוחץ יד לכל אחד מהאחרים, רק פעם אחת. כמה לחיצות ידיים יש בסך הכול?"
+  },
+  "hints": [
+   {
+    "pt": "Um aperto de mão tem duas pessoas. Cuidado para não o contares duas vezes.",
+    "he": "בלחיצת יד יש שני אנשים. תיזהר לא לספור אותה פעמיים."
+   },
+   {
+    "pt": "O primeiro aperta 3 mãos. O segundo já apertou a do primeiro. Quantas lhe faltam?",
+    "he": "הראשון לוחץ 3 ידיים. השני כבר לחץ יד לראשון. כמה נשארו לו?"
+   }
+  ],
+  "answer": {
+   "pt": "6 apertos de mão.",
+   "he": "6 לחיצות ידיים."
+  },
+  "why": {
+   "pt": "Muitos dizem 12: quatro amigos vezes três mãos. Mas assim cada aperto é contado duas vezes, uma por cada pessoa. Contando bem: 3 mais 2 mais 1 dá 6.",
+   "he": "הרבה אומרים 12: ארבעה חברים כפול שלוש לחיצות. אבל ככה כל לחיצה נספרת פעמיים, פעם לכל אחד. בספירה נכונה: 3 ועוד 2 ועוד 1, זה 6."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "6",
+   "blindMatched": true,
+   "flawsFound": [
+    "Well known; small numbers make direct counting easy, so surprise is modest."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 93
+ },
+ {
+  "id": "G23-heads-and-legs",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 4,
+  "sticker": "🐇",
+  "family": "heads-and-legs",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Cabeças e patas",
+   "he": "ראשים ורגליים"
+  },
+  "q": {
+   "pt": "Num quintal há galinhas e coelhos. Contei 10 cabeças e 28 patas. Quantas galinhas e quantos coelhos há no quintal?",
+   "he": "בחצר יש תרנגולות וארנבים. ספרתי 10 ראשים ו־28 רגליים. כמה תרנגולות וכמה ארנבים יש בחצר?"
+  },
+  "hints": [
+   {
+    "pt": "Imagina que os 10 animais eram todos galinhas. Quantas patas havia?",
+    "he": "תדמיין שכל 10 החיות הן תרנגולות. כמה רגליים היו?"
+   },
+   {
+    "pt": "Com 10 galinhas havia 20 patas. Cada coelho no lugar de uma galinha junta mais 2.",
+    "he": "עם 10 תרנגולות יש 20 רגליים. כל ארנב במקום תרנגולת מוסיף עוד 2."
+   }
+  ],
+  "answer": {
+   "pt": "6 galinhas e 4 coelhos.",
+   "he": "6 תרנגולות ו־4 ארנבים."
+  },
+  "why": {
+   "pt": "Em vez de tentar ao calhas, imagina só galinhas: 10 cabeças dão 20 patas. Faltam 8 patas. Cada coelho tem mais 2 patas do que uma galinha, por isso são 4 coelhos e 6 galinhas.",
+   "he": "במקום לנחש, תדמיין רק תרנגולות: 10 ראשים זה 20 רגליים. חסרות 8 רגליים. לכל ארנב יש 2 רגליים יותר מלתרנגולת, אז יש 4 ארנבים ו־6 תרנגולות."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "6 chickens and 4 rabbits",
+   "blindMatched": true,
+   "flawsFound": [
+    "Borderline drill; saved by the elegant imagine-all-chickens trick."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 94
+ },
+ {
+  "id": "G25-coin-has-no-memory",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 4,
+  "sticker": "🍀",
+  "family": "coin-no-memory",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "O sexto lançamento",
+   "he": "הזריקה השישית"
+  },
+  "q": {
+   "pt": "Atiras uma moeda normal ao ar cinco vezes, e sai sempre cara. Agora vais atirá-la mais uma vez. O que é mais provável desta vez: cara, coroa, ou é igual?",
+   "he": "אתה זורק מטבע רגיל חמש פעמים, ובכל הפעמים יוצא עץ. עכשיו אתה זורק אותו עוד פעם. מה יותר סביר הפעם: עץ, פלי, או שזה שווה?"
+  },
+  "hints": [
+   {
+    "pt": "Será que a moeda se lembra do que saiu antes?",
+    "he": "האם המטבע זוכר מה יצא קודם?"
+   },
+   {
+    "pt": "Cada lançamento é um lançamento novo, com a mesma moeda normal de sempre.",
+    "he": "כל זריקה היא זריקה חדשה, עם אותו מטבע רגיל."
+   }
+  ],
+  "answer": {
+   "pt": "É igual: cara e coroa continuam a ter a mesma probabilidade.",
+   "he": "זה שווה: לעץ ולפלי יש אותו סיכוי."
+  },
+  "why": {
+   "pt": "Parece que já está na altura de sair coroa, ou que a cara está com sorte. Mas a moeda não tem memória. Em cada lançamento, cara e coroa têm sempre a mesma hipótese, metade cada uma.",
+   "he": "נדמה שכבר הגיע הזמן שייצא פלי, או שלעץ יש מזל. אבל למטבע אין זיכרון. בכל זריקה, לעץ ולפלי יש תמיד אותו סיכוי, חצי לכל אחד."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "Equal",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt title 'A sexta moeda' says 'the sixth coin', but there is only one coin thrown six times (he title correctly says 'the sixth throw').",
+    "Pedantic Bayesian loophole (five heads suggests a biased coin) is closed by 'moeda normal'."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 95
+ },
+ {
+  "id": "G26-three-pancakes",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 5,
+  "sticker": "🥞",
+  "family": "pancakes-no-empty-slot",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Panquecas à pressa",
+   "he": "פנקייקים במהירות"
+  },
+  "q": {
+   "pt": "Na frigideira só cabem duas panquecas de cada vez. Cada lado de uma panqueca demora 1 minuto a fazer. Queres fazer 3 panquecas, dos dois lados. Virar e trocar panquecas não demora nada. Qual é o tempo mínimo?",
+   "he": "במחבת יש מקום רק לשני פנקייקים בכל פעם. כל צד של פנקייק לוקח דקה אחת. אתה רוצה להכין 3 פנקייקים, משני הצדדים. להפוך ולהחליף פנקייקים לא לוקח זמן בכלל. מה הזמן הכי קצר?"
+  },
+  "hints": [
+   {
+    "pt": "Não é obrigatório acabar uma panqueca antes de começar outra.",
+    "he": "לא חייבים לגמור פנקייק אחד לפני שמתחילים אחר."
+   },
+   {
+    "pt": "Depois do primeiro minuto, não vires as duas. Vira uma e troca a outra pela terceira.",
+    "he": "אחרי הדקה הראשונה, אל תהפוך את שניהם. תהפוך אחד, ותחליף את השני בשלישי."
+   }
+  ],
+  "answer": {
+   "pt": "3 minutos: primeiro, um lado da panqueca 1 e da 2. Depois, o outro lado da 1 e um lado da 3. Por fim, o outro lado da 2 e da 3.",
+   "he": "3 דקות: קודם צד אחד של פנקייק 1 ושל פנקייק 2. אחר כך הצד השני של 1 וצד אחד של 3. בסוף, הצד השני של 2 ושל 3."
+  },
+  "why": {
+   "pt": "A forma normal leva 4 minutos: duas panquecas inteiras e depois a terceira sozinha, com um lugar vazio. Há 6 lados e cabem 2 de cada vez. Se a frigideira nunca ficar meio vazia, chegam 3 minutos.",
+   "he": "הדרך הרגילה לוקחת 4 דקות: שני פנקייקים שלמים ואז השלישי לבד, עם מקום ריק. יש 6 צדדים, ונכנסים 2 בכל פעם. אם המחבת אף פעם לא חצי ריקה, מספיקות 3 דקות."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "3 minutes (A1+B1, A2+C1, B2+C2)",
+   "blindMatched": true,
+   "flawsFound": [
+    "Hint 2 is very strong, nearly the full plan; still acceptable."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 10,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 10
+   },
+   "overall": 9.0,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 96
+ },
+ {
+  "id": "G27-ice-cream-queue",
+  "cat": "logic",
+  "mech": "systematic-search",
+  "level": 3,
+  "sticker": "🍦",
+  "family": "queue-order-clues",
+  "source": "original",
+  "title": {
+   "pt": "A fila dos gelados",
+   "he": "התור לגלידה"
+  },
+  "q": {
+   "pt": "Cinco amigos estão numa fila para os gelados. A Inês está no meio da fila. O Rui não é o primeiro nem o último. A Leonor está à frente da Inês. A Marta está logo atrás do Tiago. Qual é a ordem da fila, do primeiro ao último?",
+   "he": "חמישה חברים עומדים בתור לגלידה. נועה עומדת באמצע התור. איתי לא ראשון ולא אחרון. מאיה עומדת לפני נועה. תמר עומדת מיד אחרי יואב. מה הסדר בתור, מהראשון עד האחרון?"
+  },
+  "hints": [
+   {
+    "pt": "Começa pela Inês, que já sabes onde está. Depois pensa no Tiago e na Marta, que estão colados.",
+    "he": "תתחיל מנועה, אתה כבר יודע איפה היא. אחר כך תחשוב על יואב ותמר, שעומדים צמוד."
+   },
+   {
+    "pt": "Se o Tiago e a Marta estivessem à frente da Inês, onde ficava a Leonor?",
+    "he": "אם יואב ותמר היו לפני נועה, איפה הייתה עומדת מאיה?"
+   }
+  ],
+  "answer": {
+   "pt": "Leonor, Rui, Inês, Tiago e Marta.",
+   "he": "מאיה, איתי, נועה, יואב ותמר."
+  },
+  "why": {
+   "pt": "A Inês está em terceiro. O Tiago e a Marta precisam de dois lugares seguidos. Se fossem os dois primeiros, a Leonor não tinha lugar à frente da Inês. Então são quarto e quinto. O Rui não é o primeiro, por isso fica em segundo.",
+   "he": "נועה שלישית. יואב ותמר צריכים שני מקומות צמודים. אם הם היו בשני המקומות הראשונים, למאיה לא היה מקום לפני נועה. אז הם רביעי וחמישי. איתי לא ראשון, אז הוא שני, ומאיה ראשונה."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "Leonor, Rui, Inês, Tiago, Marta (he: מאיה, איתי, נועה, יואב, תמר)",
+   "blindMatched": true,
+   "flawsFound": [
+    "If 'à frente da Inês' were read as 'immediately in front' there would be no solution; the contrast with 'logo atrás' makes the loose reading clear."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 7,
+    "originality": 7,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.6,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 97
+ },
+ {
+  "id": "G30-three-wrong-labels",
+  "cat": "logic",
+  "mech": "use-given-info",
+  "level": 4,
+  "sticker": "📦",
+  "family": "wrong-labels-boxes",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Etiquetas trocadas",
+   "he": "שלטים מבולבלים"
+  },
+  "q": {
+   "pt": "Há três caixas fechadas: uma só com maçãs, uma só com bananas e uma com maçãs e bananas. As etiquetas dizem «maçãs», «bananas» e «maçãs e bananas», mas nenhuma está certa. Podes tirar uma fruta de uma caixa, sem espreitar. De que caixa tiras, para depois acertares todas as etiquetas?",
+   "he": "יש שלוש קופסאות סגורות: באחת יש רק תפוחים, בשנייה רק בננות, ובשלישית תפוחים ובננות. על הקופסאות כתוב \"תפוחים\", \"בננות\" ו\"תפוחים ובננות\", אבל אף שלט לא נכון. מותר לך להוציא פרי אחד מקופסה אחת, בלי להציץ. מאיזו קופסה תוציא, כדי לתקן אחר כך את כל השלטים?"
+  },
+  "hints": [
+   {
+    "pt": "Procura a caixa onde uma só fruta te diz de certeza o que está lá dentro.",
+    "he": "תחפש את הקופסה שבה פרי אחד יגלה לך בטוח מה יש בתוכה."
+   },
+   {
+    "pt": "Lembra-te: a caixa com a etiqueta «maçãs e bananas» não tem as duas frutas.",
+    "he": "תזכור: בקופסה שכתוב עליה \"תפוחים ובננות\" אין את שני הפירות."
+   }
+  ],
+  "answer": {
+   "pt": "Da caixa que diz «maçãs e bananas». Se sair uma maçã, é a caixa das maçãs, a que diz «bananas» é a das duas frutas e a que diz «maçãs» é a das bananas. Se sair uma banana, é ao contrário.",
+   "he": "מהקופסה שכתוב עליה \"תפוחים ובננות\". אם יוצא תפוח, זו קופסת התפוחים, הקופסה שכתוב עליה \"בננות\" היא של שני הפירות, והקופסה שכתוב עליה \"תפוחים\" היא של הבננות. אם יוצאת בננה, זה הפוך."
+  },
+  "why": {
+   "pt": "De outra caixa, uma maçã podia vir da caixa das maçãs ou da mistura, e ficavas na dúvida. A caixa «maçãs e bananas» de certeza não é a mistura, por isso a fruta diz logo o que tem. As outras duas resolvem-se sozinhas.",
+   "he": "מקופסה אחרת, תפוח יכול לבוא מקופסת התפוחים או מהתערובת, והיית נשאר בספק. הקופסה \"תפוחים ובננות\" בטוח לא התערובת, אז הפרי מגלה מיד מה יש בה. שתי האחרות כבר מסתדרות לבד."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "From the box labelled 'maçãs e bananas' (apples and bananas)",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 9,
+    "age": 8,
+    "satisfaction": 10
+   },
+   "overall": 9.0,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 98
+ },
+ {
+  "id": "G31-flip-two-cups",
+  "cat": "logic",
+  "mech": "pattern",
+  "level": 4,
+  "sticker": "🥛",
+  "family": "parity-invariant-flips",
+  "source": "original",
+  "title": {
+   "pt": "Copos às avessas",
+   "he": "כוסות הפוכות"
+  },
+  "q": {
+   "pt": "Em cima da mesa há três copos: dois de boca para cima e um de boca para baixo. Em cada jogada tens de virar exatamente dois copos diferentes. Consegues, com as jogadas que quiseres, deixar os três copos de boca para cima?",
+   "he": "על השולחן יש שלוש כוסות: שתיים עומדות רגיל, עם הפתח למעלה, ואחת הפוכה, עם הפתח למטה. בכל תור אתה חייב להפוך בדיוק שתי כוסות שונות. אתה יכול, בכמה תורות שתרצה, לגרום לכך ששלוש הכוסות יעמדו עם הפתח למעלה?"
+  },
+  "hints": [
+   {
+    "pt": "Conta quantos copos ficam de boca para baixo depois de cada jogada.",
+    "he": "תספור כמה כוסות הפוכות יש אחרי כל תור."
+   },
+   {
+    "pt": "Começas com um copo para baixo, um número ímpar. Uma jogada consegue torná-lo par?",
+    "he": "מתחילים עם כוס הפוכה אחת, מספר אי־זוגי. תור אחד יכול לשנות אותו לזוגי?"
+   }
+  ],
+  "answer": {
+   "pt": "Não, é impossível.",
+   "he": "לא, זה בלתי אפשרי."
+  },
+  "why": {
+   "pt": "Parece que basta experimentar mais vezes. Mas cada jogada muda o número de copos virados para baixo em 2, ou não o muda. Começa em 1, por isso fica sempre ímpar: 1 ou 3. Nunca chega a 0.",
+   "he": "נראה שצריך רק לנסות עוד. אבל כל תור משנה את מספר הכוסות ההפוכות ב־2, או לא משנה אותו. מתחילים מ־1, אז המספר נשאר תמיד אי־זוגי: 1 או 3. הוא אף פעם לא מגיע ל־0."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "No - the number of upside-down cups always stays odd",
+   "blindMatched": true,
+   "flawsFound": [
+    "he 'עם הפה למעלה / למטה' is a calque of pt 'boca'; natural Hebrew is 'עומדת רגיל' / 'הפוכה' (or 'הפתח')."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 8,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 99
+ },
+ {
+  "id": "G32-knockout-tournament",
+  "cat": "logic",
+  "mech": "unusual-perspective",
+  "level": 3,
+  "sticker": "⚽",
+  "family": "one-loser-per-game",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Até ao campeão",
+   "he": "עד האלופה"
+  },
+  "q": {
+   "pt": "Num torneio de futebol entram 25 equipas. Em cada jogo, quem perde vai para casa e quem ganha continua. Não há empates. Se numa ronda uma equipa ficar sem adversário, passa à ronda seguinte sem jogar. Quantos jogos são precisos até haver um campeão?",
+   "he": "בטורניר כדורגל משתתפות 25 קבוצות. בכל משחק, הקבוצה שמפסידה הולכת הביתה והקבוצה שמנצחת ממשיכה. אין תיקו. אם בסיבוב מסוים לקבוצה אין יריבה, היא עולה לסיבוב הבא בלי לשחק. כמה משחקים צריך עד שיש אלופה?"
+  },
+  "hints": [
+   {
+    "pt": "Não contes ronda a ronda. Conta as equipas que vão para casa.",
+    "he": "אל תספור סיבוב אחרי סיבוב. תספור את הקבוצות שהולכות הביתה."
+   },
+   {
+    "pt": "Cada jogo manda exatamente uma equipa para casa. Quantas têm de ir?",
+    "he": "כל משחק שולח הביתה בדיוק קבוצה אחת. כמה קבוצות צריכות ללכת הביתה?"
+   }
+  ],
+  "answer": {
+   "pt": "24 jogos.",
+   "he": "24 משחקים."
+  },
+  "why": {
+   "pt": "Contar ronda a ronda, com equipas à espera, é uma confusão. Mas cada jogo elimina exatamente uma equipa. No fim fica só o campeão, por isso saíram 24 equipas, em 24 jogos.",
+   "he": "לספור סיבוב אחרי סיבוב, עם קבוצות שמחכות, זה בלגן. אבל כל משחק מוציא בדיוק קבוצה אחת. בסוף נשארת רק האלופה, אז יצאו 24 קבוצות, ב־24 משחקים."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "24 games",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 10,
+    "surprise": 9,
+    "originality": 6,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 10
+   },
+   "overall": 9.1,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 100
+ },
+ {
+  "id": "G33-brick-and-a-half",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 3,
+  "sticker": "🧱",
+  "family": "brick-plus-half",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "Meio tijolo",
+   "he": "חצי לבנה"
+  },
+  "q": {
+   "pt": "Um tijolo pesa 1 quilo mais meio tijolo. Quanto pesa um tijolo inteiro?",
+   "he": "לבנה שוקלת 1 קילו ועוד חצי לבנה. כמה שוקלת לבנה שלמה?"
+  },
+  "hints": [
+   {
+    "pt": "Um quilo e meio parece certo. Experimenta pôr esse número na frase.",
+    "he": "קילו וחצי נשמע נכון. תנסה לשים את המספר הזה במשפט."
+   },
+   {
+    "pt": "O tijolo inteiro é meio tijolo mais 1 quilo. Quanto pesa então a outra metade?",
+    "he": "הלבנה השלמה היא חצי לבנה ועוד 1 קילו. אז כמה שוקל החצי השני?"
+   }
+  ],
+  "answer": {
+   "pt": "2 quilos.",
+   "he": "2 קילו."
+  },
+  "why": {
+   "pt": "Dá vontade de dizer quilo e meio, mas então meio tijolo pesava três quartos de quilo e a frase não batia certo. O tijolo é meio tijolo mais 1 quilo, por isso cada metade pesa 1 quilo: 2 quilos.",
+   "he": "מתחשק להגיד קילו וחצי, אבל אז חצי לבנה היה שוקל שלושה רבעי קילו, והמשפט לא מסתדר. הלבנה היא חצי לבנה ועוד 1 קילו, אז כל חצי שוקל 1 קילו: 2 קילו."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "2 kg",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 101
+ },
+ {
+  "id": "G34-train-through-tunnel",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 4,
+  "sticker": "🚆",
+  "family": "train-length-counts",
+  "source": "traditional, adapted",
+  "title": {
+   "pt": "O comboio no túnel",
+   "he": "הרכבת במנהרה"
+  },
+  "q": {
+   "pt": "Um comboio com 200 metros de comprimento entra num túnel com 200 metros. O comboio anda 200 metros por minuto. Quanto tempo passa desde que a frente do comboio entra no túnel até ao último vagão sair de lá todo?",
+   "he": "רכבת באורך 200 מטרים נכנסת למנהרה באורך 200 מטרים. הרכבת נוסעת 200 מטרים בדקה. כמה זמן עובר מהרגע שהחזית של הרכבת נכנסת למנהרה ועד שהקרון האחרון יוצא ממנה לגמרי?"
+  },
+  "hints": [
+   {
+    "pt": "Não olhes só para a frente do comboio. Segue o fim do último vagão.",
+    "he": "אל תסתכל רק על החזית של הרכבת. תעקוב אחרי הסוף של הקרון האחרון."
+   },
+   {
+    "pt": "Quando a frente sai do túnel, onde está o último vagão?",
+    "he": "כשהחזית יוצאת מהמנהרה, איפה הקרון האחרון?"
+   }
+  ],
+  "answer": {
+   "pt": "2 minutos.",
+   "he": "2 דקות."
+  },
+  "why": {
+   "pt": "Parece 1 minuto, o tempo de andar 200 metros. Mas quando a frente sai, o comboio inteiro ainda está dentro do túnel. A frente tem de andar mais 200 metros até o último vagão sair. Ao todo são 400 metros: 2 minutos.",
+   "he": "נראה שזו דקה, הזמן לנסוע 200 מטרים. אבל כשהחזית יוצאת, כל הרכבת עדיין במנהרה. החזית צריכה לנסוע עוד 200 מטרים עד שהקרון האחרון יוצא. בסך הכול 400 מטרים: 2 דקות."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "2 minutes (front must travel 400 m)",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt 'até o último vagão sair' is Brazilian-leaning; European Portuguese uses 'até ao'."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 5,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.7,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 102
+ },
+ {
+  "id": "G35-even-out-the-marbles",
+  "cat": "logic",
+  "mech": "intuition-trap",
+  "level": 2,
+  "sticker": "🔵",
+  "family": "share-the-difference",
+  "source": "original",
+  "title": {
+   "pt": "Quantos berlindes dar?",
+   "he": "כמה גולות לתת?"
+  },
+  "q": {
+   "pt": "A Inês tem mais 6 berlindes do que o Rui. Quantos berlindes tem ela de dar ao Rui para os dois ficarem com o mesmo número?",
+   "he": "לנועה יש 6 גולות יותר מאשר לאיתי. כמה גולות היא צריכה לתת לאיתי כדי שלשניהם יהיה אותו מספר?"
+  },
+  "hints": [
+   {
+    "pt": "Quando ela dá um berlinde, em quanto muda a diferença entre os dois?",
+    "he": "כשהיא נותנת גולה אחת, בכמה משתנה ההפרש ביניהם?"
+   },
+   {
+    "pt": "Com cada berlinde que dá, ela fica com menos um e ele com mais um.",
+    "he": "עם כל גולה שהיא נותנת, לה יש אחת פחות ולו אחת יותר."
+   }
+  ],
+  "answer": {
+   "pt": "3 berlindes.",
+   "he": "3 גולות."
+  },
+  "why": {
+   "pt": "Quase todos dizem 6. Mas se ela der 6, o Rui passa a ter mais 6 do que ela. Cada berlinde dado aproxima-os 2: ela perde um e ele ganha um. Com 3 berlindes, a diferença de 6 desaparece.",
+   "he": "כמעט כולם אומרים 6. אבל אם היא תיתן 6, לאיתי יהיו 6 יותר ממנה. כל גולה מקרבת אותם ב־2: לה יורדת אחת ולו נוספת אחת. עם 3 גולות, ההפרש של 6 נעלם."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "fix",
+   "blindAnswer": "3",
+   "blindMatched": true,
+   "flawsFound": [
+    "pt title 'Berlindes à mesma' is unnatural ('à mesma' means 'unchanged'); he 'גולות שוות' is flat."
+   ],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 8,
+    "originality": 6,
+    "clarity": 9,
+    "age": 10,
+    "satisfaction": 8
+   },
+   "overall": 8.5,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 103
+ },
+ {
+  "id": "G37-folded-rope-cut",
+  "cat": "logic",
+  "mech": "physical-reasoning",
+  "level": 3,
+  "sticker": "✂️",
+  "family": "folded-rope-cut",
+  "source": "original",
+  "title": {
+   "pt": "A corda dobrada",
+   "he": "החבל המקופל"
+  },
+  "q": {
+   "pt": "Dobras uma corda ao meio, de forma que as duas pontas fiquem juntas. Depois, com uma tesoura, dás um só corte a meio caminho entre a dobra e as pontas, cortando as duas partes ao mesmo tempo. Com quantos pedaços de corda ficas?",
+   "he": "אתה מקפל חבל לשניים, כך ששני הקצוות נפגשים. אחר כך, עם מספריים, אתה גוזר פעם אחת בדיוק באמצע בין הקיפול לקצוות, דרך שני החלקים ביחד. כמה חתיכות חבל יש לך?"
+  },
+  "hints": [
+   {
+    "pt": "Um só corte atravessa a corda em dois sítios ao mesmo tempo.",
+    "he": "גזירה אחת חותכת את החבל בשני מקומות בבת אחת."
+   },
+   {
+    "pt": "Desdobra a corda na cabeça e marca os dois sítios cortados. O bocado com a dobra ficou inteiro?",
+    "he": "תפתח את החבל בדמיון ותסמן את שני המקומות שנחתכו. החלק עם הקיפול נשאר שלם?"
+   }
+  ],
+  "answer": {
+   "pt": "3 pedaços.",
+   "he": "3 חתיכות."
+  },
+  "why": {
+   "pt": "Dá vontade de dizer 2, ou 4 porque cortas duas partes. Mas na corda esticada há dois cortes. O pedaço do meio, com a dobra, fica inteiro, e sobram as duas pontas: 3 pedaços.",
+   "he": "מתחשק להגיד 2, או 4 כי חותכים שני חלקים. אבל בחבל הפתוח יש שני חתכים. החתיכה האמצעית, עם הקיפול, נשארת שלמה, ועוד שני הקצוות: 3 חתיכות."
+  },
+  "alts": [],
+  "visual": null,
+  "review": {
+   "verdict": "pass",
+   "blindAnswer": "3 pieces (two short ends and one middle loop)",
+   "blindMatched": true,
+   "flawsFound": [],
+   "scores": {
+    "validity": 10,
+    "fairness": 9,
+    "surprise": 9,
+    "originality": 8,
+    "clarity": 9,
+    "age": 9,
+    "satisfaction": 9
+   },
+   "overall": 8.8,
+   "pass": {
+    "logic": true,
+    "fairness": true,
+    "translation": true
+   },
+   "codeCheck": true,
+   "reviewer": "separate AI reviewer: blind solve first, then adversarial review",
+   "editorNote": null,
+   "date": "2026-12-07"
+  },
+  "schema": 1,
+  "age": [
+   8,
+   11
+  ],
+  "v": 1,
+  "status": "published",
+  "n": 104
+ }
+]
